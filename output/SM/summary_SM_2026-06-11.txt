@@ -1,0 +1,64 @@
+========================================================================
+  TICKER SUMMARY: SM  |  Q1'26  |  20 quarters
+  Generated: 2026-06-11  |  Score: 22/100 [F] Cyclical Peak Risk
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.19 pp/qtr  (NEGATIVE)
+  OM Level:     -20.1%
+  Rev Growth:   +10.4% avg YoY  (R2=0.11, CV=3.50)
+  EPS Growth:   +9.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.11  [#.........]  (30%)
+  Growth Positivity      0.33  [###.......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.13  [#.........]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 107pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Op Margin Declining (-0.19 pp/qtr)
+  ! EPS Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [PASS] FCF Conversion >= 80%:     979%
+  [N/A]  Op Leverage Factor > 1.5x: no EBITDA data
+  [FAIL] ROIC Rebounding:           4.2% (was 14.1%)
+  [FAIL] DSO Trending Down:         56 days
+  [FAIL] WC Turnover Rebounding:    0.4x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +75.0% YoY
+  [N/A]     Leverage Collapse
+  [TRIGGERED] Margin Compression
+  >> Key Factors: 1/3 passing | Sell Signals: 0/3 triggered
+
+  ROLLING & INSTITUTIONAL METRICS (8Q)
+  ----------------------------------------
+      EPS:  RollYoY=-29.6% | Slope=-6.52%/q | CV=1.017 | Beat=0(35%) | R²=0.557 | Skew=-0.20/-1.95 | BREAK=2023-09-30
+           Season: Q1=0.32→Q3=1.34 | MAE: 4Q=42.4%, 8Q=38.5% (best:8Q)
+  Revenue:  RollYoY=+26.8% | Slope=+3.33%/q | CV=0.319 | Beat=1(59%) | R²=0.426 | Skew=+1.40/+1.61 | BREAK=2024-09-30
+           Season: Q4=1.00→Q1=1.14 | MAE: 4Q=17.6%, 8Q=19.5% (best:4Q)
+  Quality:  MARGIN-EROSION  (EPS -29.6% / Rev +26.8%, roll YoY, ratio=-1.11x)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

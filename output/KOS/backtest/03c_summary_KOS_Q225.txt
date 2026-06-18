@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: KOS  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 27/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.03 pp/qtr  (ACCELERATING)
+  OM Level:     -16.2%
+  Rev Growth:   +28.3% avg YoY  (R2=0.25, CV=2.97)
+  EPS Growth:   -66.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.15  [#.........]  (30%)
+  Growth Positivity      0.47  [####......]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.79  [#######...]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 133pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

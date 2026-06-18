@@ -1,0 +1,35 @@
+========================================================================
+  TICKER SUMMARY: LINC  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 49/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.33 pp/qtr  (NEGATIVE)
+  OM Level:     4.5%
+  Rev Growth:   +12.6% avg YoY  (R2=0.84, CV=0.54)
+  EPS Growth:   -82.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.43  [####......]  (30%)
+  Growth Positivity      0.21  [##........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.66  [######....]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Op Margin Declining (-0.33 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

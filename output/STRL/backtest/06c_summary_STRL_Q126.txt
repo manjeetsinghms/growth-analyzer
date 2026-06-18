@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: STRL  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 58/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.53 pp/qtr  (ACCELERATING)
+  OM Level:     16.7%
+  GM Level:     23.5%  (slope: +0.52 pp/qtr)
+  Rev Growth:   +21.9% avg YoY  (R2=0.03, CV=1.35)
+  EPS Growth:   +56.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.67  [######....]  (30%)
+  Growth Positivity      0.86  [########..]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.35  [###.......]  (15%)
+  Cyclicality            0.38  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

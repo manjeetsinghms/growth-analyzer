@@ -1,0 +1,34 @@
+========================================================================
+  TICKER SUMMARY: MTZ  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 56/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Level:     1.3%
+  Rev Growth:   +17.6% avg YoY  (R2=0.16, CV=1.01)
+  EPS Growth:   +208.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.48  [####......]  (30%)
+  Growth Positivity      0.79  [#######...]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.62  [######....]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

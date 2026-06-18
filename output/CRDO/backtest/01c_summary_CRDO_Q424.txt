@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: CRDO  |  Q4'24  |  15 quarters
+  Generated: 2026-05-20  |  Score: 49/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.78 pp/qtr  (ACCELERATING)
+  OM Level:     -11.7%
+  GM Level:     63.2%  (slope: +0.46 pp/qtr)
+  Rev Growth:   +76.8% avg YoY  (R2=0.26, CV=1.37)
+  EPS Growth:   +72.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.39  [###.......]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.66  [######....]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 108pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

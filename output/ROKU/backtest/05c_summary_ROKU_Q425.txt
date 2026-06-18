@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: ROKU  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 23/100 [F] Cyclical Peak Risk
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.23 pp/qtr  (NEGATIVE)
+  OM Level:     4.7%
+  GM Level:     43.5%  (slope: -0.49 pp/qtr)
+  Rev Growth:   +14.7% avg YoY  (R2=0.01, CV=0.47)
+  EPS Growth:   -140.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.43  [####......]  (30%)
+  Growth Positivity      0.25  [##........]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.42  [####......]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.49 pp/qtr)
+  ! Op Margin Declining (-0.23 pp/qtr)
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

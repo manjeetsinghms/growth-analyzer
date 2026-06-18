@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: SEZL  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 69/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +5.92 pp/qtr  (ACCELERATING)
+  OM Level:     36.6%
+  Rev Growth:   +52.7% avg YoY  (R2=0.07, CV=0.81)
+  EPS Growth:   +700.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.46  [####......]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.57  [#####.....]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +5.92pp with OM at 36.6% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 142pp
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

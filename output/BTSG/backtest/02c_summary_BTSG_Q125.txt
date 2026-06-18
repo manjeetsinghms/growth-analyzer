@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: BTSG  |  Q1'25  |  9 quarters
+  Generated: 2026-05-20  |  Score: 40/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.03 pp/qtr  (POSITIVE)
+  OM Level:     1.8%
+  GM Level:     11.8%  (slope: -0.56 pp/qtr)
+  Rev Growth:   +37.6% avg YoY  (R2=0.21, CV=1.26)
+  EPS Growth:   -58.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.48  [####......]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.68  [######....]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.56 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

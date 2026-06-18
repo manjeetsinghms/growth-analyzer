@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: SUN  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 46/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.10 pp/qtr  (NEGATIVE)
+  OM Level:     4.5%
+  GM Level:     8.0%  (slope: -0.41 pp/qtr)
+  Rev Growth:   +26.9% avg YoY  (R2=0.52, CV=1.56)
+  EPS Growth:   -10.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.30  [##........]  (30%)
+  Growth Positivity      0.45  [####......]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.95  [#########.]  (15%)
+  Cyclicality            0.55  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.41 pp/qtr)
+  ! Op Margin Declining (-0.10 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

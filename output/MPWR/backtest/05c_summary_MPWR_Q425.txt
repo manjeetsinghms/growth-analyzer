@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: MPWR  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 53/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.14 pp/qtr  (POSITIVE)
+  OM Level:     26.6%
+  GM Level:     55.2%  (slope: -0.14 pp/qtr)
+  Rev Growth:   +24.9% avg YoY  (R2=0.07, CV=0.81)
+  EPS Growth:   +96.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.50  [#####.....]  (30%)
+  Growth Positivity      0.92  [#########.]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.69  [######....]  (15%)
+  Cyclicality            0.33  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.14 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

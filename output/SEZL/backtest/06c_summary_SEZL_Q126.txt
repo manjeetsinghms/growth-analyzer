@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: SEZL  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 52/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +6.49 pp/qtr  (ACCELERATING)
+  OM Level:     50.9%
+  Rev Growth:   +45.8% avg YoY  (R2=0.36, CV=0.74)
+  EPS Growth:   +140.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.58  [#####.....]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.52  [#####.....]  (15%)
+  Cyclicality            0.47  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R10 - OM slope still strongly accelerating. HOLD/ADD.
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +6.49pp with OM at 50.9% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 145pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

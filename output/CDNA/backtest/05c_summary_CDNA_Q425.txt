@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: CDNA  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 40/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.80 pp/qtr  (ACCELERATING)
+  OM Level:     -5.6%
+  Rev Growth:   +7.6% avg YoY  (R2=0.12, CV=2.24)
+  EPS Growth:   +292.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.35  [###.......]  (30%)
+  Growth Positivity      0.63  [######....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.53  [#####.....]  (15%)
+  Cyclicality            0.42  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 284pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

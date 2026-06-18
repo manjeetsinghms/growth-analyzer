@@ -1,0 +1,55 @@
+========================================================================
+  TICKER SUMMARY: RELY  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 54/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.28 pp/qtr  (ACCELERATING)
+  OM Level:     11.9%
+  Rev Growth:   +36.4% avg YoY  (R2=0.66, CV=0.21)
+  EPS Growth:   -33.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.69  [######....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.41  [####......]  (15%)
+  Cyclicality            0.49  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.28pp with OM at 11.9% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [PASS] FCF Conversion >= 80%:     941%
+  [PASS] Op Leverage Factor > 1.5x: 46.04x
+  [PASS] ROIC Rebounding:           36.4% (was -2.2%)
+  [N/A]  DSO Trending Down:         no AR data
+  [FAIL] WC Turnover Rebounding:    0.6x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +25.2% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression
+  >> Key Factors: 3/3 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

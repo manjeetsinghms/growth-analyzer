@@ -1,0 +1,32 @@
+========================================================================
+  TICKER SUMMARY: WDC  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 45/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.13 pp/qtr  (POSITIVE)
+  OM Level:     33.1%
+  GM Level:     39.8%  (slope: +0.35 pp/qtr)
+  Rev Growth:   -21.1% avg YoY  (R2=0.00, CV=3.40)
+  EPS Growth:   -390.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.18  [#.........]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.79  [#######...]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: KLIC  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 57/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.99 pp/qtr  (NEGATIVE)
+  OM Level:     52.2%
+  GM Level:     52.4%  (slope: -0.24 pp/qtr)
+  Rev Growth:   +18.5% avg YoY  (R2=0.43, CV=4.20)
+  EPS Growth:   +135.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.28  [##........]  (30%)
+  Growth Positivity      0.81  [########..]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.74  [#######...]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 113pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.24 pp/qtr)
+  ! Op Margin Declining (-0.99 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

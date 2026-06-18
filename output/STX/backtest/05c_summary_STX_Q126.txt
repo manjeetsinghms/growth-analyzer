@@ -1,0 +1,35 @@
+========================================================================
+  TICKER SUMMARY: STX  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 35/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.66 pp/qtr  (ACCELERATING)
+  OM Level:     29.8%
+  Rev Growth:   +0.3% avg YoY  (R2=0.52, CV=nan)
+  EPS Growth:   -178.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.27  [##........]  (30%)
+  Growth Positivity      0.01  [..........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.64  [######....]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

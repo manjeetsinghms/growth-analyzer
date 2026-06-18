@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: ACMR  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 38/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.46 pp/qtr  (POSITIVE)
+  OM Level:     14.7%
+  GM Level:     48.5%  (slope: +0.44 pp/qtr)
+  Rev Growth:   +48.0% avg YoY  (R2=0.15, CV=0.78)
+  EPS Growth:   -7.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.63  [######....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.57  [#####.....]  (15%)
+  Cyclicality            0.47  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

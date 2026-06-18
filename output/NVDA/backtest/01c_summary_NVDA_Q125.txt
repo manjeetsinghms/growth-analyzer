@@ -1,0 +1,42 @@
+========================================================================
+  TICKER SUMMARY: NVDA  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 36/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +2.10 pp/qtr  (ACCELERATING)
+  OM Level:     61.1%
+  GM Level:     73.0%  (slope: +0.79 pp/qtr)
+  Rev Growth:   +86.4% avg YoY  (R2=0.20, CV=1.04)
+  EPS Growth:   -36.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.39  [###.......]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.50  [####......]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R10 - OM slope still strongly accelerating. HOLD/ADD.
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R4   BUY          Quality decel: OM 61% + slope +2.10pp but score 36
+  R10  HOLD/ADD     OM slope +2.10pp with OM at 61.1% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

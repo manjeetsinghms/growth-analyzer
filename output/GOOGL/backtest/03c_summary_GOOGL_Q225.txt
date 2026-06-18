@@ -1,0 +1,34 @@
+========================================================================
+  TICKER SUMMARY: GOOGL  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 47/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.61 pp/qtr  (ACCELERATING)
+  OM Level:     32.4%
+  EPS Growth:   -0.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.73  [#######...]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           0.25  [##........]  (20%)
+  Peak Zscore            0.81  [########..]  (15%)
+  Cyclicality            0.53  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

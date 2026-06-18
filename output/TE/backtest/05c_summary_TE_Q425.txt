@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: TE  |  Q4'25  |  12 quarters
+  Generated: 2026-05-20  |  Score: 43/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Level:     -23.7%
+  GM Level:     -4.5%  (slope: -12.79 pp/qtr)
+  EPS Growth:   +248.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.54  [#####.....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.25  [##........]  (20%)
+  Peak Zscore            0.61  [######....]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range infpp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-12.79 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

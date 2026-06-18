@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: KOS  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 22/100 [F] Cyclical Peak Risk
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -3.72 pp/qtr  (NEGATIVE)
+  OM Level:     -65.0%
+  Rev Growth:   +3.8% avg YoY  (R2=0.13, CV=12.60)
+  EPS Growth:   -162.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.23  [##........]  (30%)
+  Growth Positivity      0.06  [..........]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.68  [######....]  (15%)
+  Cyclicality            0.43  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 198pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Op Margin Declining (-3.72 pp/qtr)
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

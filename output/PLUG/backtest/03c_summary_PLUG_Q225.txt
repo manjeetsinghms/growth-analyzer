@@ -1,0 +1,42 @@
+========================================================================
+  TICKER SUMMARY: PLUG  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 35/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -14.41 pp/qtr  (NEGATIVE)
+  OM Level:     -101.7%
+  GM Level:     -30.7%  (slope: -5.68 pp/qtr)
+  Rev Growth:   +7.0% avg YoY  (R2=0.01, CV=8.05)
+  EPS Growth:   +26.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.13  [#.........]  (30%)
+  Growth Positivity      0.56  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.85  [########..]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 833pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-5.68 pp/qtr)
+  ! Op Margin Declining (-14.41 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: LSCC  |  Q2'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 41/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -1.51 pp/qtr  (NEGATIVE)
+  OM Level:     15.3%
+  GM Level:     68.8%  (slope: +0.18 pp/qtr)
+  Rev Growth:   +4.4% avg YoY  (R2=0.04, CV=6.04)
+  EPS Growth:   +5.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.13  [#.........]  (30%)
+  Growth Positivity      0.16  [#.........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.80  [########..]  (15%)
+  Cyclicality            0.44  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Op Margin Declining (-1.51 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

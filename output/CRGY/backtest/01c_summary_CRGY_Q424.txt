@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: CRGY  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 39/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +3.77 pp/qtr  (ACCELERATING)
+  OM Level:     -3.1%
+  Rev Growth:   +57.0% avg YoY  (R2=0.39, CV=1.27)
+  EPS Growth:   +8.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.34  [###.......]  (30%)
+  Growth Positivity      0.64  [######....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.37  [###.......]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +3.77pp with OM at -3.1% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 339pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

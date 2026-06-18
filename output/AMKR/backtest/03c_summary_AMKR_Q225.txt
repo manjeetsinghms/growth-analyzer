@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: AMKR  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 38/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.40 pp/qtr  (NEGATIVE)
+  OM Level:     6.1%
+  GM Level:     12.0%  (slope: -0.42 pp/qtr)
+  Rev Growth:   +4.3% avg YoY  (R2=0.49, CV=3.03)
+  EPS Growth:   -1.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.41  [####......]  (30%)
+  Growth Positivity      0.07  [..........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.78  [#######...]  (15%)
+  Cyclicality            0.50  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.42 pp/qtr)
+  ! Op Margin Declining (-0.40 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

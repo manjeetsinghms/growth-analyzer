@@ -1,0 +1,31 @@
+========================================================================
+  TICKER SUMMARY: GOOG  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 70/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.27 pp/qtr  (POSITIVE)
+  OM Level:     36.1%
+  Rev Growth:   +31.8% avg YoY  (R2=0.55, CV=0.52)
+  EPS Growth:   +22.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.65  [######....]  (30%)
+  Growth Positivity      0.87  [########..]  (20%)
+  Deceleration           0.75  [#######...]  (20%)
+  Peak Zscore            0.70  [#######...]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

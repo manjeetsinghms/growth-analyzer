@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: SM  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 35/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +3.12 pp/qtr  (ACCELERATING)
+  OM Level:     30.4%
+  Rev Growth:   +23.1% avg YoY  (R2=0.10, CV=2.34)
+  EPS Growth:   -4.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.15  [#.........]  (30%)
+  Growth Positivity      0.39  [###.......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.87  [########..]  (15%)
+  Cyclicality            0.42  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +3.12pp with OM at 30.4% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 128pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

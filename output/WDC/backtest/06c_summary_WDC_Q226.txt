@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: WDC  |  Q2'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 42/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.43 pp/qtr  (ACCELERATING)
+  OM Level:     35.7%
+  GM Level:     50.2%  (slope: +1.06 pp/qtr)
+  Rev Growth:   -17.5% avg YoY  (R2=0.24, CV=4.21)
+  EPS Growth:   -285.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.22  [##........]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.46  [####......]  (15%)
+  Cyclicality            0.55  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.43pp with OM at 35.7% - expansion runway
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

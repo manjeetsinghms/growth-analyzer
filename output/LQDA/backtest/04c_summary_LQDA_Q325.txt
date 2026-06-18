@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: LQDA  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 36/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -2.13 pp/qtr  (NEGATIVE)
+  OM Level:     3.3%
+  Rev Growth:   +104.9% avg YoY  (R2=0.09, CV=2.72)
+  EPS Growth:   +50.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.24  [##........]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.23  [##........]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 2155pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! Op Margin Declining (-2.13 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

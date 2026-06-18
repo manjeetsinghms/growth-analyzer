@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: SUN  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 34/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.07 pp/qtr  (FLAT)
+  OM Level:     3.8%
+  GM Level:     8.0%  (slope: -0.76 pp/qtr)
+  Rev Growth:   +18.5% avg YoY  (R2=0.66, CV=2.00)
+  EPS Growth:   -3.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.34  [###.......]  (30%)
+  Growth Positivity      0.31  [###.......]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.91  [#########.]  (15%)
+  Cyclicality            0.50  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.76 pp/qtr)
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

@@ -1,0 +1,35 @@
+========================================================================
+  TICKER SUMMARY: SM  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 57/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +4.00 pp/qtr  (ACCELERATING)
+  OM Level:     37.2%
+  Rev Growth:   +32.1% avg YoY  (R2=0.26, CV=2.04)
+  EPS Growth:   -13.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.27  [##........]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.83  [########..]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +4.00pp with OM at 37.2% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 128pp
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

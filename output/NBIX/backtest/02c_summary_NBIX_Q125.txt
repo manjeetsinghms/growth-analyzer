@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: NBIX  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 42/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.57 pp/qtr  (ACCELERATING)
+  OM Level:     4.1%
+  Rev Growth:   +23.8% avg YoY  (R2=0.02, CV=0.42)
+  EPS Growth:   -196.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.47  [####......]  (30%)
+  Growth Positivity      0.40  [###.......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.70  [######....]  (15%)
+  Cyclicality            0.43  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

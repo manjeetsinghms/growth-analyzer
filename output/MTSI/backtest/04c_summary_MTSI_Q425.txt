@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: MTSI  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 37/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.20 pp/qtr  (NEGATIVE)
+  OM Level:     15.2%
+  GM Level:     54.5%  (slope: -0.22 pp/qtr)
+  Rev Growth:   +13.6% avg YoY  (R2=0.30, CV=1.29)
+  EPS Growth:   -100.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.36  [###.......]  (30%)
+  Growth Positivity      0.23  [##........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.58  [#####.....]  (15%)
+  Cyclicality            0.45  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.22 pp/qtr)
+  ! Op Margin Declining (-0.20 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

@@ -1,0 +1,55 @@
+========================================================================
+  TICKER SUMMARY: INV  |  Q1'26  |  10 quarters
+  Generated: 2026-05-21  |  Score: 40/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -1085.32 pp/qtr  (NEGATIVE)
+  OM Level:     -1891.7%
+  Rev Growth:   +145.5% avg YoY  (R2=0.48, CV=1.37)
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.46  [####......]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.75  [#######...]  (20%)
+  Peak Zscore            0.44  [####......]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 114715pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! Op Margin Declining (-1085.32 pp/qtr)
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [FAIL] Op Leverage Factor > 1.5x: -0.19x
+  [PASS] ROIC Rebounding:           -99.6% (was -103.0%)
+  [FAIL] DSO Trending Down:         53 days
+  [FAIL] WC Turnover Rebounding:    0.1x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +544.2% YoY
+  [TRIGGERED] Leverage Collapse:       EBITDA lag 2Q
+  [TRIGGERED] Margin Compression
+  >> Key Factors: 1/2 passing | Sell Signals: 1/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

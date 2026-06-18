@@ -1,0 +1,35 @@
+========================================================================
+  TICKER SUMMARY: STX  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 37/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.07 pp/qtr  (FLAT)
+  OM Level:     20.0%
+  Rev Growth:   +0.4% avg YoY  (R2=0.04, CV=nan)
+  EPS Growth:   -156.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.22  [##........]  (30%)
+  Growth Positivity      0.01  [..........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.86  [########..]  (15%)
+  Cyclicality            0.45  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

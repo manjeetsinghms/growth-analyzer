@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: LITE  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 37/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -3.62 pp/qtr  (NEGATIVE)
+  OM Level:     -8.9%
+  GM Level:     28.8%  (slope: -1.49 pp/qtr)
+  Rev Growth:   -0.9% avg YoY  (R2=0.02, CV=nan)
+  EPS Growth:   +587.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.29  [##........]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.94  [#########.]  (15%)
+  Cyclicality            0.53  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-1.49 pp/qtr)
+  ! Op Margin Declining (-3.62 pp/qtr)
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

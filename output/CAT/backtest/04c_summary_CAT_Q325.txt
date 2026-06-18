@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: CAT  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 41/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.38 pp/qtr  (POSITIVE)
+  OM Level:     17.3%
+  GM Level:     24.8%
+  Rev Growth:   +8.0% avg YoY  (R2=0.59, CV=1.37)
+  EPS Growth:   +29.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.63  [######....]  (30%)
+  Growth Positivity      0.62  [######....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.68  [######....]  (15%)
+  Cyclicality            0.45  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

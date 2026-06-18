@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: PLTR  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 73/100 [A] Genuine Growth Compounder
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +3.43 pp/qtr  (ACCELERATING)
+  OM Level:     46.2%
+  GM Level:     86.8%  (slope: +0.33 pp/qtr)
+  Rev Growth:   +34.4% avg YoY  (R2=0.72, CV=0.62)
+  EPS Growth:   +122.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.80  [########..]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.11  [#.........]  (15%)
+  Cyclicality            0.49  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R10 - OM slope still strongly accelerating. HOLD/ADD.
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +3.43pp with OM at 46.2% - expansion runway
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: ESPR  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 40/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +18.53 pp/qtr  (ACCELERATING)
+  OM Level:     -8.2%
+  Rev Growth:   +76.9% avg YoY  (R2=0.02, CV=1.58)
+  EPS Growth:   -77.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.63  [######....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.78  [#######...]  (15%)
+  Cyclicality            0.43  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +18.53pp with OM at -8.2% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 439pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

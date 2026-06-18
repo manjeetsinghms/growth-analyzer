@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: AIP  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 38/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.40 pp/qtr  (POSITIVE)
+  OM Level:     -40.5%
+  GM Level:     85.8%  (slope: -0.14 pp/qtr)
+  Rev Growth:   +16.5% avg YoY  (R2=0.04, CV=0.91)
+  EPS Growth:   -2.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.45  [####......]  (30%)
+  Growth Positivity      0.27  [##........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.28  [##........]  (15%)
+  Cyclicality            0.40  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Pre-Profit Ambiguous (RDW/RKLB pattern)
+  Signal: WATCH (R8) - wait for GM confirmation
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.14 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does GM hold above 20% for 2+ consecutive quarters?
+  - Does OM slope re-accelerate above +2.0 pp/qtr?
+
+========================================================================

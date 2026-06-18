@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: MCHP  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 20/100 [F] Cyclical Peak Risk
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.14 pp/qtr  (POSITIVE)
+  OM Level:     3.0%
+  GM Level:     54.7%  (slope: -0.14 pp/qtr)
+  Rev Growth:   +2.3% avg YoY  (R2=0.68, CV=12.81)
+  EPS Growth:   -70.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.35  [###.......]  (30%)
+  Growth Positivity      0.04  [..........]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.48  [####......]  (15%)
+  Cyclicality            0.53  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.14 pp/qtr)
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: RSI  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 56/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.96 pp/qtr  (ACCELERATING)
+  OM Level:     8.8%
+  Rev Growth:   +23.6% avg YoY  (R2=0.13, CV=0.30)
+  EPS Growth:   -38.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.86  [########..]  (30%)
+  Growth Positivity      0.39  [###.......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.41  [####......]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.96pp with OM at 8.8% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

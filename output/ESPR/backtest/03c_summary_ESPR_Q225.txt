@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: ESPR  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 46/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +61.97 pp/qtr  (ACCELERATING)
+  OM Level:     8.6%
+  Rev Growth:   +91.6% avg YoY  (R2=0.00, CV=1.42)
+  EPS Growth:   -63.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.65  [######....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.63  [######....]  (15%)
+  Cyclicality            0.44  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R2   BUY          Margin Inflection: OM crossed positive at 8.6%
+  R10  HOLD/ADD     OM slope +61.97pp with OM at 8.6% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 2154pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

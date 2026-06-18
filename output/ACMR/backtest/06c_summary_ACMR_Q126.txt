@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: ACMR  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 52/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.24 pp/qtr  (POSITIVE)
+  OM Level:     15.6%
+  GM Level:     46.4%  (slope: +0.04 pp/qtr)
+  Rev Growth:   +43.6% avg YoY  (R2=0.36, CV=0.75)
+  EPS Growth:   +20.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.57  [#####.....]  (30%)
+  Growth Positivity      0.84  [########..]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.78  [#######...]  (15%)
+  Cyclicality            0.43  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

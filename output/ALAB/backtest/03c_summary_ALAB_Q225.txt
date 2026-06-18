@@ -1,0 +1,43 @@
+========================================================================
+  TICKER SUMMARY: ALAB  |  Q2'25  |  10 quarters
+  Generated: 2026-05-20  |  Score: 42/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +14.54 pp/qtr  (ACCELERATING)
+  OM Level:     20.7%
+  GM Level:     75.8%  (slope: +2.60 pp/qtr)
+  Rev Growth:   +261.3% avg YoY  (R2=0.37, CV=0.69)
+  EPS Growth:   -76.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.74  [#######...]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.64  [######....]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +14.54pp with OM at 20.7% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 186pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

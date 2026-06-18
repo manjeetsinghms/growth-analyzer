@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: FN  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 66/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.11 pp/qtr  (POSITIVE)
+  OM Level:     9.0%
+  GM Level:     11.7%  (slope: +0.03 pp/qtr)
+  Rev Growth:   +16.6% avg YoY  (R2=0.28, CV=0.37)
+  EPS Growth:   +27.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.97  [#########.]  (30%)
+  Growth Positivity      0.73  [#######...]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.48  [####......]  (15%)
+  Cyclicality            0.43  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: NVT  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 34/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.78 pp/qtr  (ACCELERATING)
+  OM Level:     16.1%
+  GM Level:     38.8%  (slope: +0.13 pp/qtr)
+  Rev Growth:   +25.0% avg YoY  (R2=0.01, CV=2.46)
+  EPS Growth:   +96.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.27  [##........]  (30%)
+  Growth Positivity      0.92  [#########.]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.47  [####......]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

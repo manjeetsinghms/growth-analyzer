@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: BUSE  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 25/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -5.04 pp/qtr  (NEGATIVE)
+  OM Level:     32.6%
+  EPS Growth:   -13.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.36  [###.......]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           0.25  [##........]  (20%)
+  Peak Zscore            0.64  [######....]  (15%)
+  Cyclicality            0.51  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Op Margin Declining (-5.04 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

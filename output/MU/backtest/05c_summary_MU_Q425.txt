@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: MU  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 42/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.23 pp/qtr  (POSITIVE)
+  OM Level:     45.0%
+  GM Level:     56.0%  (slope: +0.10 pp/qtr)
+  Rev Growth:   +21.0% avg YoY  (R2=0.37, CV=2.40)
+  EPS Growth:   +28.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.21  [##........]  (30%)
+  Growth Positivity      0.82  [########..]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.22  [##........]  (15%)
+  Cyclicality            0.39  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R4   BUY          Quality decel: OM 45% + slope +0.23pp but score 42
+  R12  EXCLUDE      Commodity proxy: OM range 107pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

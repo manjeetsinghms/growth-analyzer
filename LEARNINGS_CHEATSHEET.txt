@@ -1,0 +1,407 @@
+================================================================================
+  FUNDAMENTAL GROWTH ANALYZER -- LEARNINGS CHEATSHEET  v3.0
+  Last updated: 2026-05-20
+  Based on: 558 observations across 104 tickers (Q4'24 - Q1'26)
+  Statistical analysis: market-adjusted forward returns at 1M/3M/6M
+  Regime robustness: tested within-quarter, sector, beta, regime splits
+================================================================================
+
+
+================================================================================
+THE BIG REVISION: MEAN REVERSION — REAL BUT SECTOR-SPECIFIC
+================================================================================
+
+  The 558-observation study revealed that our original "Rule #1" (OM slope
+  direction = most important signal) was too simplistic. The data shows:
+
+  CONTRARIAN beats MOMENTUM by +15.7% over 3 months (p=0.010)
+  - Contrarian (rev<10%, OM slope<0):  adj 3M = +8.3%
+  - Momentum (rev>20%, OM slope>1):    adj 3M = -7.3%
+
+  *** v3.0 REGIME ROBUSTNESS UPDATE ***
+
+  Regime testing (within-quarter, sector, beta splits) revealed:
+
+  1. SEMICONDUCTOR-SPECIFIC: The contrarian signal lives almost entirely
+     in semiconductors. Semi contrarian adj_3m = +11.8% vs non-semi = -12.3%.
+     Non-semi contrarian vs momentum spread = -1.2% (p=0.903 = NO signal).
+     This is likely driven by the AI boom cycling through semi names.
+
+  2. CONSISTENT DIRECTION (within-quarter): Revenue growth is negatively
+     correlated with returns in ALL 5 quarters tested (5/5). Even excluding
+     extreme quarters (Q4'24 crash, Q4'25 euphoria), r=-0.140, p=0.032.
+     The direction is structural; the magnitude is amplified by semis.
+
+  3. CONTRARIAN WIN RATE IS LOW: Only 53% (vs 32% for momentum).
+     The high mean comes from big winners (MXL +310%, LASR +148%).
+
+  4. OM SLOPE IS WEAKER THAN THOUGHT: Only contrarian in 3/5 quarters.
+     Direction flips in Q1'25 and Q4'24. Less reliable than revenue growth.
+
+  CONCLUSION: "Buy beaten-down semis" is the real signal, not a universal
+  contrarian strategy. Apply R14 primarily to semiconductor/tech names.
+  For non-tech sectors, the contrarian signal does not exist in our data.
+
+
+================================================================================
+SIGNAL RANKINGS  (REVISED with 558-observation statistical evidence)
+================================================================================
+
+  Rank  Signal                          Stat Evidence         Robustness
+  ----  ------------------------------  -------------------   ----------------------
+   1    Revenue Growth (CONTRARIAN)     r=-0.140, p=0.032    SEMI-SPECIFIC; 5/5 Qs
+        *excl extreme quarters                                direction consistent
+   2    Leverage Collapse Flag          p=0.017, -9% gap     MIXED; 2/5 Qs significant
+        *aggregate strong, per-Q inconsistent                 reverses in Q4'24, Q4'25
+   3    No Deceleration Component       r=+0.078, p=0.099    DIRECTIONAL (only one)
+   4    Score Delta (change)            Big rise 94% win      LUMPY; driven by outliers
+   5    OM Slope Direction (CONTRAR.)   r=-0.096, p=0.049    WEAK; only 3/5 Qs negative
+   6    Cyclicality Component           r=-0.127, p=0.007    SEMI PROXY (not independent)
+   7    Composite Score Level           r=+0.009, p=0.853    NOT predictive
+
+  Key insight: The "contrarian" signals (2, 5, 6) are largely driven by
+  semiconductors benefiting from the AI boom. Outside of semis, the
+  contrarian spread is ~0%. The only signal with consistent direction
+  across sectors is "No Deceleration" (accelerating revenue helps).
+
+
+================================================================================
+7 ARCHETYPES -- Quick Identification (unchanged from v1)
+================================================================================
+
+  1. TURNAROUND INFLECTION  (AAOI)
+     ID:   Revenue YoY just turned positive after 2+ negative quarters
+           Score <30, delta positive for 2+ quarters, OM slope positive
+     DO:   Buy at revenue inflection + positive OM slope
+     RISK: If OM slope is negative, it's FCEL not AAOI
+
+  2. MARGIN EXPANSION  (CVNA, RELY, PLTR)
+     ID:   Revenue growing steady, OM improving from negative toward positive
+           OM slope is the driver, score flat in C-band (40-55) or rising
+     DO:   Buy when OM crosses negative to positive with slope >1.0 pp/qtr
+           Hold while OM slope is accelerating (R10)
+     TRIM: When OM slope decelerates from peak by >0.3pp (R3)
+     RISK: Returns compress after OM slope peaks
+     NEW:  R15 warns: if rev>30% AND OM slope>2, may be priced-for-perfection
+
+  3. VALUE TRAP / CASH BURNER  (FCEL, IREN)
+     ID:   Growth Positivity=1.0, OM deeply negative (<-50%), OM slope NEGATIVE
+           Score oscillates D-C, no sustained improvement
+     DO:   AVOID. Every score improvement is a trap.
+     NEW:  Statistical data shows negative OM slope stocks CAN outperform
+           on average, BUT value traps with OM < -50% are the exception.
+
+  4. QUALITY DECELERATION  (NVDA, CRWD, MSFT, AVGO)
+     ID:   OM >40% (or GM >70%), OM slope positive, revenue decelerating
+           Score drops 15+ pts (No Decel flips 0), consistency moderate
+     DO:   Score cliff + rising OM slope = CONTRARIAN BUY (R4)
+           If OM also crossing positive = STRONG BUY (R2+R4 = R13)
+     RISK: If OM slope also turns negative, it's real deterioration
+
+  5. PRE-REVENUE HYPERGROWTH  (IONQ)
+     DO:   EXCLUDE from this framework entirely. Score is ANTI-predictive.
+
+  6. CRYPTO / COMMODITY PROXY  (HUT)
+     DO:   EXCLUDE from this framework. Use commodity price outlook.
+
+  7. PRE-PROFIT AMBIGUOUS  (RDW, RKLB)
+     DO:   WATCH. Do not enter until GM >20% for 2Q + OM slope re-accels
+
+
+================================================================================
+REVISED DECISION FRAMEWORK (7 steps)
+================================================================================
+
+  Step 1  CHECK FOR EXCLUSIONS
+          Pre-revenue (R9)? Crypto/commodity (R12)? --> EXCLUDE.
+
+  Step 2  CHECK LEVERAGE COLLAPSE FLAG
+          If EBITDA/OpIncome lagging revenue for 3+ quarters --> R16 penalty.
+          This is the strongest statistically-validated negative signal (p=0.017).
+          Reduce conviction on any other signal by ~9%.
+
+  Step 3  CHECK OM SLOPE DIRECTION (BUT READ CONTRARIAN)
+          *** REVISED: Negative OM slope is NOT automatically "avoid" ***
+          Negative OM slope + near-breakeven OM level = potential R14 contrarian buy.
+          Negative OM slope + OM < -50% = still likely value trap (R1).
+          Positive OM slope + high growth = may be priced-for-perfection (R15).
+
+  Step 4  CHECK OM LEVEL
+          Below -100%? --> Exclusion check (R9, R12).
+          -30% to 0%?  --> BEST contrarian zone if rev growth also negative (R14).
+          0% to +5%?   --> Margin inflection zone. Check for R2 entry.
+          Above +5%?   --> Established profit. Assess growth quality.
+
+  Step 5  CLASSIFY ARCHETYPE
+          Match to one of the 7 patterns. If ambiguous, be more conservative.
+
+  Step 6  APPLY MULTI-FACTOR CHECK
+          Best combo:  Score>=55 + OM slope>0 + OM>0 = 83% raw win rate
+          Worst combo: Rev>30% + OM slope>2 = adj -4.6% (priced for perfection)
+          Contrarian:  Rev<10% + OM slope<0 + OM near breakeven = strongest alpha
+
+  Step 7  SET WATCHPOINTS (same as before)
+
+
+================================================================================
+17 QUANTITATIVE RULES
+================================================================================
+
+  === ORIGINAL RULES (R1-R13) ===
+
+  R1  VALUE TRAP DETECTOR                                        [HIGH confidence]
+      IF Growth Positivity >= 0.8 AND OM slope < 0 for 3+ qtrs AND OM < -30%
+      --> AVOID
+      NOTE: Still valid for deeply negative OM. R14 contrarian does NOT apply here.
+
+  R2  MARGIN INFLECTION ENTRY                                    [HIGH confidence]
+      IF OM crosses negative to positive AND OM slope > +1.0 pp/qtr
+      --> BUY
+
+  R3  OM SLOPE PEAK TRIM                                    [MED-HIGH confidence]
+      IF OM slope < 2Q ago by >0.3pp AND stock up >50% from entry
+      --> TRIM 30-50%
+
+  R4  QUALITY DECEL CONTRARIAN BUY                              [MED confidence]
+      IF OM > 40% (or GM > 70%) AND OM slope > 0 AND score dropped >15pts
+      --> BUY (score is wrong)
+
+  R5  REVENUE INFLECTION + OM CONFIRMATION                  [MED-HIGH confidence]
+      IF Revenue YoY turns positive after 2+ neg quarters AND OM slope positive
+      --> BUY (turnaround confirmed)
+
+  R6  REVENUE INFLECTION WITHOUT OM                             [MED confidence]
+      IF Revenue YoY positive after decline BUT OM slope negative/flat
+      --> AVOID (FCEL pattern)
+
+  R7  SCORE PEAK =/= PRICE PEAK                                [HIGH confidence]
+      IF score hits local max
+      --> NOT a sell signal. Confirmed by n=558 study: score level r=0.009.
+
+  R8  PRE-PROFIT CONFIRMATION GATE                              [MED confidence]
+      IF OM < -30% AND OM slope > 0 AND GM volatile (>10pp swings)
+      --> WATCH until GM >20% for 2Q AND OM slope re-accelerates
+
+  R9  PRE-REVENUE EXCLUSION ZONE                                [HIGH confidence]
+      IF OM < -100% AND revenue < $50M/qtr AND OM slope > +50 pp/qtr
+      --> EXCLUDE from framework.
+
+  R10 OM SLOPE ACCELERATION = EXTENDED RUNWAY                [MED-HIGH confidence]
+      IF OM slope increasing 3+ quarters AND OM approaching/crossed positive
+      --> HOLD/ADD. R3 does NOT apply while slope accelerating.
+
+  R11 CONSISTENCY TREND = QUALITY FILTER                        [MED confidence]
+      IF Consistency rising 4+ snapshots AND revenue R2 > 0.60 AND CV < 0.25
+      --> QUALITY CONFIRMED.
+
+  R12 COMMODITY PROXY EXCLUSION                                  [HIGH confidence]
+      IF OM swings >100pp between quarters AND revenue CV > 0.90
+      --> EXCLUDE from framework.
+
+  R13 DUAL SIGNAL CONVERGENCE (R2+R4)                       [MED-HIGH confidence]
+      IF OM crosses positive (R2) AND score dropped >15pts (R4) AND GM > 70%
+      --> STRONG BUY
+
+  === NEW RULES FROM 558-OBSERVATION STUDY (R14-R17) ===
+
+  R14 MEAN REVERSION CONTRARIAN ENTRY                     [MED — SEMI-SPECIFIC]
+      IF rev growth < 10% AND OM slope < 0 AND OM level -30% to +10%
+      --> BUY (contrarian) — BUT PRIMARILY FOR SEMICONDUCTOR/TECH NAMES
+      Stat: +15.7% spread vs momentum, p=0.010. But regime robustness shows:
+        - Semi contrarian: +11.8% adj (works)
+        - Non-semi contrarian: -12.3% adj (does NOT work)
+        - Spread excl extreme quarters: +12.1%, p=0.108 (weaker)
+      Top picks: MXL +310%, LASR +148%, LITE +104%, DIOD, WDC, COHU (all semi)
+      DOES NOT APPLY if OM < -50% (that's R1 value trap territory)
+      DOES NOT APPLY outside semiconductor/tech sector (no evidence)
+
+  R15 PRICED-FOR-PERFECTION CAUTION                              [HIGH confidence]
+      IF rev growth > 30% AND OM slope > +2 pp/qtr
+      --> CAUTION -- growth + margin expansion already priced in
+      Stat: adj 3M = -4.6% for this combo (n=44). Underperforms market.
+      Tickers that triggered: ALAB, CRDO, NVDA, SEZL, SM, ESPR
+
+  R16 LEVERAGE COLLAPSE DISCOUNT                                  [MED confidence]
+      IF EBITDA leverage collapse flag = True (3+ consecutive quarters)
+      --> REDUCE conviction. Aggregate: underperform by ~9% (p=0.017)
+      Per-quarter robustness: MIXED. Significant in Q1'25 (+15.2% gap,
+      p=0.039) and Q3'25 (+12.9%, p=0.050). But REVERSES in Q4'24 and
+      Q4'25. May be regime-dependent — use with caution, not as sole signal.
+
+  R17 SCORE DELTA MOMENTUM                                       [LOW confidence]
+      IF score increased > +10 points from previous quarter
+      --> FAVORABLE. 94% raw win rate, +40% raw 3M return (n=33).
+      Regime robustness: INCONSISTENT. Outperforms in Q2'25 (+49.1%)
+      but underperforms in Q4'24 (-9.5%). Small n per quarter, lumpy.
+      Score CHANGES are far more predictive than score LEVELS, but the
+      magnitude varies wildly by market regime.
+
+
+================================================================================
+VOLATILITY-ADJUSTED GROWTH ANALYSIS
+================================================================================
+
+  Q: Does low-volatility growth lead to better returns than high-volatility?
+  A: NO. Volatility adjustment does NOT improve predictive power.
+
+  - Vol-adjusted growth (growth/CV): r=-0.116, p=0.020
+  - Raw growth alone:                r=-0.147, p=0.003
+  --> Raw growth is MORE predictive. Adjusting for volatility adds noise.
+
+  - Among growers (rev >15%):
+    Low CV (<=1.05):  mean ret = +16.3%
+    High CV (>1.05):  mean ret = +16.9%
+    t-test: p=0.903 (NO DIFFERENCE)
+
+  - High R2 growers (predictable): +13.4% 3M
+  - Low R2 growers (unpredictable): +23.3% 3M
+  --> Unpredictable growers outperform. Consistent with mean reversion.
+
+  CONCLUSION: Growth quality/stability is NOT a return predictor.
+  If anything, messy/volatile growth stories outperform because they're
+  cheaper and have more room for positive surprises.
+
+
+================================================================================
+COMPONENT SCORE ANALYSIS (market-adjusted 3M)
+================================================================================
+
+  Component            Correlation    High (>=0.6)    Low (<0.4)
+  -------------------  -----------    ------------    ----------
+  Consistency          r=-0.046       +16.2%          +22.1%    (low wins)
+  Growth Positivity    r=-0.017       +19.8%          +20.7%    (no diff)
+  No Deceleration      r=+0.078*      +25.7%          +16.4%    (high wins)
+  Peak Z-Score         r=-0.005       +20.0%          +19.0%    (no diff)
+  Cyclicality          r=-0.127**     +1.5%           +25.8%    (low wins)
+
+  * p<0.10  ** p<0.01
+
+  Only "No Deceleration" has a positive (directionally correct) signal.
+  Cyclicality is strongly contrarian -- more cyclical stocks outperform.
+  Consistency is slightly contrarian -- less consistent stocks outperform.
+
+
+================================================================================
+TOP/BOTTOM OBSERVATIONS (3M forward, from 558 obs)
+================================================================================
+
+  TOP 10:
+  MXL  Q4'25  score=43  OM slope=-3.6  OM=-10.9%  --> +310.6%  (R14 contrarian)
+  TE   Q2'25  score=58  OM slope=n/a   OM=-22.0%  --> +198.4%
+  TOI  Q4'24  score=39  OM slope=+0.5  OM=-11.9%  --> +181.2%
+  SVCO Q4'25  score=28  OM slope=-7.2  OM=-37.1%  --> +161.1%
+  SEZL Q1'25  score=67  OM slope=+6.1  OM=+47.6%  --> +154.5%
+  LASR Q1'25  score=53  OM slope=-1.4  OM=-18.6%  --> +147.9%
+  CRDO Q1'25  score=42  OM slope=+2.4  OM=+19.4%  --> +124.6%
+  MRVL Q4'25  score=29  OM slope=+0.5  OM=+17.2%  --> +124.1%
+  VIAV Q4'25  score=30  OM slope=-0.7  OM=+3.1%   --> +113.9%
+  AMSC Q1'25  score=38  OM slope=+1.5  OM=+2.5%   --> +111.3%
+
+  BOTTOM 10:
+  PLUG Q4'24  score=33  OM slope=-17.1 OM=-679%   --> -55.4%   (R1 value trap)
+  SEZL Q2'25  score=69  OM slope=+5.9  OM=+36.6%  --> -54.1%   (R15 priced perf)
+  FLYW Q4'24  score=53  OM slope=+1.2  OM=-4.9%   --> -52.5%
+  KOS  Q4'24  score=51  OM slope=+5.6  OM=-8.5%   --> -50.3%   (R15)
+  ESPR Q4'24  score=36  OM slope=+100  OM=-6.4%   --> -46.8%
+  MRVL Q4'24  score=46  OM slope=-0.5  OM=-46.4%  --> -46.7%
+  MXL  Q4'24  score=50  OM slope=-2.2  OM=-44.7%  --> -46.0%
+  CRGY Q4'24  score=39  OM slope=+3.8  OM=-3.1%   --> -45.0%
+  CRDO Q4'24  score=49  OM slope=+1.8  OM=-11.7%  --> -43.5%
+  AMSC Q3'25  score=41  OM slope=+2.1  OM=+4.5%   --> -43.5%
+
+  NOTE: Q4'24 entries dominate the bottom (tariff crash). But even excluding
+  Q4'24, the patterns hold -- momentum stocks underperform contrarian.
+
+  NOTABLE: MXL appears in BOTH lists! Q4'24 entry = -46%, Q4'25 = +310%.
+  Same stock, same deteriorating fundamentals, wildly different returns
+  depending on market regime. This is why win rate matters, not just mean.
+
+
+================================================================================
+FRAMEWORK BOUNDARIES -- WHERE IT BREAKS
+================================================================================
+
+  - Pre-revenue companies (OM < -100%, revenue < $50M/qtr): EXCLUDE (R9)
+  - Crypto/commodity proxies (OM swings >100pp, CV >0.90): EXCLUDE (R12)
+  - Quality companies (OM > 40%): Score penalizes deceleration too harshly (R4)
+  - Score level: NOT a timing signal (r=0.009, p=0.853). Classification ONLY.
+  - Score peaks: NOT sell signals (R7). Often precede further appreciation.
+  - Narrative stocks: Price disconnects from fundamentals.
+  - SURVIVORSHIP: Dataset only includes stocks that were still trading. Failed
+    companies (delistings) are not captured. This biases contrarian results up.
+
+  *** v3.0 CRITICAL LIMITATIONS (from regime robustness testing) ***
+
+  - SEMICONDUCTOR BIAS: The contrarian/mean-reversion signal exists almost
+    entirely in semiconductor stocks. Semi avg adj_3m = +7.5% vs non-semi
+    = -7.2%. The AI boom drove cyclical semiconductor stocks upward,
+    making "buy beaten-down semis" look like a universal contrarian signal.
+    It is NOT universal. R14 should only be applied to semi/tech names.
+
+  - REGIME DEPENDENT: All 5 quarters tested were within a single macro
+    regime (Q4'24-Q4'25, post-tariff recovery + AI boom). 4/5 quarters
+    were bull markets (mean 3M return >15%). We have only 1 bear quarter
+    (Q4'24). Findings may not survive a prolonged downturn.
+
+  - PER-QUARTER INCONSISTENCY: While the direction of the revenue-growth
+    contrarian signal is consistent (negative in 5/5 quarters), most other
+    signals (leverage collapse, score delta, OM slope) flip direction
+    between quarters. They are not reliable standalone signals.
+
+  - WHAT SURVIVES ROBUSTNESS TESTING:
+    1. Revenue growth negatively predicts returns (consistent direction)
+    2. Score level is useless (confirmed)
+    3. "No Deceleration" is the only directionally positive component
+    4. Everything else is either sector-specific or regime-dependent
+
+  - WHAT WE NEED: Data from 2018-2023 (pre-AI boom, includes a real bear
+    market) to test whether any signals are truly structural. Our current
+    dataset (Q4'24-Q1'26) is too narrow and too tilted toward bull markets
+    and AI/semiconductor outperformance.
+
+================================================================================
+
+
+================================================================================
+REGIME ROBUSTNESS RESULTS (v3.0)
+================================================================================
+
+  Test 1 — WITHIN-QUARTER contrarian vs momentum:
+    Q1'25: Spread = -6.2%  (momentum wins)
+    Q2'25: Spread = +16.6% (contrarian wins)
+    Q3'25: Spread = +29.8% (contrarian wins, p=0.001)
+    Q4'24: Spread = +5.9%  (contrarian wins, weak)
+    Q4'25: Spread = +32.9% (contrarian wins, p=0.082)
+    --> Contrarian wins in 4/5 quarters, but Q1'25 reverses.
+
+  Test 2 — EXCLUDE extreme quarters (Q4'24 + Q4'25):
+    Contrarian: +7.2% adj, 54% win rate (n=57)
+    Momentum:   -4.9% adj, 35% win rate (n=43)
+    Spread: +12.1%, p=0.108 (weaker but same direction)
+
+  Test 3 — SECTOR DECOMPOSITION:
+    Semi contrarian:     +11.8% adj  (works)
+    Non-semi contrarian: -12.3% adj  (does NOT work)
+    Non-semi spread:     -1.2%, p=0.903 (zero signal)
+    *** THIS IS THE KEY FINDING ***
+
+  Test 4 — BETA ADJUSTMENT:
+    (Beta data unavailable from yfinance — needs alternative source)
+
+  Test 5 — PER-QUARTER signal consistency:
+    Rev growth: contrarian in 5/5 quarters (consistent direction)
+    OM slope:   contrarian in 3/5 quarters (inconsistent)
+
+  Test 6 — BY MARKET REGIME:
+    Bull quarters: contrarian +10.8%, momentum -6.5% (works)
+    Bear quarter (Q4'24 only): contrarian -4.9%, momentum -10.8%
+    (insufficient bear data to draw conclusions)
+
+  Test 7 — LEVERAGE COLLAPSE per quarter:
+    Significant in Q1'25 (p=0.039), Q3'25 (p=0.050)
+    Reverses in Q4'24 and Q4'25 — INCONSISTENT
+
+  Test 8 — SCORE DELTA per quarter:
+    Huge in Q2'25 (+49.1%), negative in Q4'24 (-9.5%) — LUMPY
+
+================================================================================

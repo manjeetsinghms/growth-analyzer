@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: CGNX  |  Q2'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 39/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.76 pp/qtr  (NEGATIVE)
+  OM Level:     22.3%
+  GM Level:     71.1%  (slope: -0.30 pp/qtr)
+  Rev Growth:   +0.5% avg YoY  (R2=0.53, CV=nan)
+  EPS Growth:   +6.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.43  [####......]  (30%)
+  Growth Positivity      0.11  [#.........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.73  [#######...]  (15%)
+  Cyclicality            0.50  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.30 pp/qtr)
+  ! Op Margin Declining (-0.76 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

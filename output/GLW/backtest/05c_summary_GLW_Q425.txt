@@ -1,0 +1,32 @@
+========================================================================
+  TICKER SUMMARY: GLW  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 41/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.10 pp/qtr  (FLAT)
+  OM Level:     15.9%
+  GM Level:     35.5%  (slope: +0.00 pp/qtr)
+  Rev Growth:   +3.3% avg YoY  (R2=0.40, CV=3.82)
+  EPS Growth:   -114.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.21  [##........]  (30%)
+  Growth Positivity      0.06  [..........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.45  [####......]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

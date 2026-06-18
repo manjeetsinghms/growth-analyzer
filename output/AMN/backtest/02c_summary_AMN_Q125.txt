@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: AMN  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 36/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.75 pp/qtr  (NEGATIVE)
+  OM Level:     1.8%
+  GM Level:     28.7%  (slope: -0.15 pp/qtr)
+  Rev Growth:   +10.1% avg YoY  (R2=0.58, CV=4.67)
+  EPS Growth:   -5.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.48  [####......]  (30%)
+  Growth Positivity      0.17  [#.........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.76  [#######...]  (15%)
+  Cyclicality            0.52  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.15 pp/qtr)
+  ! Op Margin Declining (-0.75 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

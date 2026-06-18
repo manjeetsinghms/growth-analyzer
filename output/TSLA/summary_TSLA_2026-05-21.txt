@@ -1,0 +1,53 @@
+========================================================================
+  TICKER SUMMARY: TSLA  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 48/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.69 pp/qtr  (NEGATIVE)
+  OM Level:     4.2%
+  GM Level:     21.1%  (slope: -0.51 pp/qtr)
+  Rev Growth:   +14.1% avg YoY  (R2=0.51, CV=1.50)
+  EPS Growth:   -44.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.30  [##........]  (30%)
+  Growth Positivity      0.23  [##........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.82  [########..]  (15%)
+  Cyclicality            0.47  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.51 pp/qtr)
+  ! Op Margin Declining (-0.69 pp/qtr)
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [PASS] GM Improving 1-2%/yr:      +1.5pp/yr
+  [PASS] FCF Conversion >= 80%:     185%
+  [PASS] Op Leverage Factor > 1.5x: 3.87x
+  [FAIL] ROIC Rebounding:           5.1% (was 7.9%)
+  [FAIL] DSO Trending Down:         16 days
+  [FAIL] WC Turnover Rebounding:    0.6x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest +15.8% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [TRIGGERED] Margin Compression:      GM slope -0.51, OM slope -0.69
+  >> Key Factors: 3/5 passing | Sell Signals: 1/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

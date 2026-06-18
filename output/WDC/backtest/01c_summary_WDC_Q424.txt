@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: WDC  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 35/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.32 pp/qtr  (NEGATIVE)
+  OM Level:     23.2%
+  GM Level:     37.7%  (slope: +0.19 pp/qtr)
+  Rev Growth:   -23.0% avg YoY  (R2=0.03, CV=3.06)
+  EPS Growth:   -350.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.22  [##........]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.76  [#######...]  (15%)
+  Cyclicality            0.51  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Op Margin Declining (-0.32 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

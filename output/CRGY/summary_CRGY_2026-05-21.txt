@@ -1,0 +1,52 @@
+========================================================================
+  TICKER SUMMARY: CRGY  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 45/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -2.05 pp/qtr  (NEGATIVE)
+  OM Level:     27.7%
+  Rev Growth:   +31.1% avg YoY  (R2=0.15, CV=1.78)
+  EPS Growth:   +1401.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.39  [###.......]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.13  [#.........]  (15%)
+  Cyclicality            0.40  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Op Margin Declining (-2.05 pp/qtr)
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [FAIL] Op Leverage Factor > 1.5x: 1.44x
+  [PASS] ROIC Rebounding:           3.1% (was 3.0%)
+  [FAIL] DSO Trending Down:         72 days
+  [FAIL] WC Turnover Rebounding:    1.4x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest +24.5% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [TRIGGERED] Margin Compression
+  >> Key Factors: 1/2 passing | Sell Signals: 1/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

@@ -1,0 +1,31 @@
+========================================================================
+  TICKER SUMMARY: VG  |  Q4'25  |  8 quarters
+  Generated: 2026-05-20  |  Score: 49/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.44 pp/qtr  (POSITIVE)
+  OM Level:     38.7%
+  Rev Growth:   +183.9% avg YoY  (R2=0.48, CV=0.34)
+  EPS Growth:   -53.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.48  [####......]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.50  [####......]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

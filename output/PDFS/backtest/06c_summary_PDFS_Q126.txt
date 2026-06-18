@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: PDFS  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 46/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.41 pp/qtr  (ACCELERATING)
+  OM Level:     10.5%
+  GM Level:     71.8%  (slope: +0.44 pp/qtr)
+  Rev Growth:   +18.3% avg YoY  (R2=0.01, CV=0.62)
+  EPS Growth:   -97.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.59  [#####.....]  (30%)
+  Growth Positivity      0.30  [###.......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.46  [####......]  (15%)
+  Cyclicality            0.38  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.41pp with OM at 10.5% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

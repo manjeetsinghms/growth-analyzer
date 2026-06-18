@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: NESR  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 42/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.23 pp/qtr  (POSITIVE)
+  OM Level:     8.9%
+  GM Level:     12.8%  (slope: -0.00 pp/qtr)
+  Rev Growth:   +17.3% avg YoY  (R2=0.01, CV=1.01)
+  EPS Growth:   +85.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.45  [####......]  (30%)
+  Growth Positivity      0.79  [#######...]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.58  [#####.....]  (15%)
+  Cyclicality            0.27  [##........]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

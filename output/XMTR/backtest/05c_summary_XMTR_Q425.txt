@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: XMTR  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 51/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.20 pp/qtr  (ACCELERATING)
+  OM Level:     -4.6%
+  GM Level:     39.1%  (slope: +0.69 pp/qtr)
+  Rev Growth:   +35.6% avg YoY  (R2=0.47, CV=0.75)
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.63  [######....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.75  [#######...]  (20%)
+  Peak Zscore            0.62  [######....]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.20pp with OM at -4.6% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

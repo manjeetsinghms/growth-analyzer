@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: TOI  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 41/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.52 pp/qtr  (ACCELERATING)
+  OM Level:     -4.4%
+  Rev Growth:   +27.3% avg YoY  (R2=0.02, CV=0.34)
+  EPS Growth:   -15.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.51  [#####.....]  (30%)
+  Growth Positivity      0.45  [####......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.52  [#####.....]  (15%)
+  Cyclicality            0.38  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.52pp with OM at -4.4% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

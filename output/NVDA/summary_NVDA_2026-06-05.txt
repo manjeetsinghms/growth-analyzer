@@ -1,0 +1,65 @@
+========================================================================
+  TICKER SUMMARY: NVDA  |  Q2'26  |  20 quarters
+  Generated: 2026-06-05  |  Score: 45/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +2.47 pp/qtr  (ACCELERATING)
+  OM Level:     65.6%
+  GM Level:     74.9%  (slope: +0.82 pp/qtr)
+  Rev Growth:   +89.2% avg YoY  (R2=0.04, CV=1.00)
+  EPS Growth:   -5.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.53  [#####.....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.21  [##........]  (15%)
+  Cyclicality            0.40  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R10 - OM slope still strongly accelerating. HOLD/ADD.
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R4   BUY          Quality decel: OM 66% + slope +2.47pp but score 45
+  R10  HOLD/ADD     OM slope +2.47pp with OM at 65.6% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [PASS] GM Improving 1-2%/yr:      +3.1pp/yr
+  [PASS] FCF Conversion >= 80%:     102%
+  [FAIL] Op Leverage Factor > 1.5x: 1.12x
+  [FAIL] ROIC Rebounding:           67.2% (was 88.3%)
+  [FAIL] DSO Trending Down:         45 days
+  [PASS] WC Turnover Rebounding:    0.8x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +85.2% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression:      GM slope +0.82, OM slope +2.47
+  >> Key Factors: 2/5 passing | Sell Signals: 0/3 triggered
+
+  ROLLING & INSTITUTIONAL METRICS (8Q)
+  ----------------------------------------
+      EPS:  RollYoY=+136.6% | Slope=+11.03%/q | CV=0.497 | Beat=9(65%) | R²=0.814 | Skew=-0.78/+1.21 | BREAK=2024-07-28
+           Season: Q1=-0.02→Q2=1.88 | MAE: 4Q=73.1%, 8Q=72.5% (best:8Q)
+  Revenue:  RollYoY=+76.1% | Slope=+9.51%/q | CV=0.349 | Beat=13(82%) | R²=0.934 | Skew=+0.35/+1.19 | BREAK=2024-04-28
+           Season: Q2=1.46→Q4=1.53 | MAE: 4Q=32.0%, 8Q=50.2% (best:4Q)
+  Quality:  COST-DRIVEN  (EPS +136.6% / Rev +76.1%, roll YoY, ratio=1.80x)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

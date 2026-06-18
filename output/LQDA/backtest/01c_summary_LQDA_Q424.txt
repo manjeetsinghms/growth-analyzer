@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: LQDA  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 53/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Level:     -1237.8%
+  Rev Growth:   +31.5% avg YoY  (R2=0.35, CV=3.03)
+  EPS Growth:   +66.9% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.54  [#####.....]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.74  [#######...]  (15%)
+  Cyclicality            0.42  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range infpp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

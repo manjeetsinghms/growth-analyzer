@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: ALAB  |  Q4'24  |  8 quarters
+  Generated: 2026-05-20  |  Score: 61/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +15.61 pp/qtr  (ACCELERATING)
+  OM Level:     0.1%
+  GM Level:     74.0%  (slope: +4.15 pp/qtr)
+  Rev Growth:   +318.5% avg YoY  (R2=0.19, CV=0.64)
+  EPS Growth:   +83.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.56  [#####.....]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.44  [####......]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R2   BUY          Margin Inflection: OM crossed positive at 0.1%
+  R10  HOLD/ADD     OM slope +15.61pp with OM at 0.1% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 183pp
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

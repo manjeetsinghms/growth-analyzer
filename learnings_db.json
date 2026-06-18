@@ -1,0 +1,1118 @@
+{
+  "_meta": {
+    "description": "Backtest learnings database for fundamental growth analysis",
+    "version": "3.0",
+    "last_updated": "2026-05-20",
+    "usage": "Load with: import json; db = json.load(open('learnings_db.json'))",
+    "dataset": "558 observations across 104 tickers (Q4'24 to Q1'26), forward returns measured at 1M/3M/6M horizons"
+  },
+
+  "statistical_findings": {
+    "description": "Quantitative pattern analysis from 558 backtest observations across 104 tickers. All adjusted returns are market-adjusted (vs quarter-average) to control for bull/bear market bias.",
+    "dataset": {
+      "observations": 558,
+      "tickers": 104,
+      "quarters_covered": "Q4'24 to Q1'26 (plus some earlier for long-history tickers)",
+      "avg_raw_3m_return": "+20.3%",
+      "note": "Q4'24 entry cohort had -16.2% avg 3M return (tariff shock). Q4'25 entry cohort had +42.2%. Adjusted returns control for this."
+    },
+    "key_findings": [
+      {
+        "finding": "MEAN REVERSION DOMINATES — BUT SEMICONDUCTOR-SPECIFIC",
+        "stat": "Contrarian (rev<10%, OM slope<0) vs Momentum (rev>20%, OM slope>1): +15.7% spread, t=2.61, p=0.010",
+        "implication": "Beaten-down stocks with low/negative revenue growth and negative OM slope outperform high-growth momentum stocks by ~16% over 3 months on a market-adjusted basis. HOWEVER, regime robustness testing shows this is driven almost entirely by semiconductor stocks (semi contrarian +11.8% vs non-semi -12.3%). The AI boom cycling through semi names inflates the aggregate result.",
+        "confidence": "medium — semi-specific, not universal"
+      },
+      {
+        "finding": "REVENUE GROWTH IS NEGATIVELY CORRELATED WITH FORWARD RETURNS",
+        "stat": "Spearman r=-0.178, p=0.0003 (market-adjusted 3M)",
+        "detail": {
+          "negative_rev_growth": {"adj_3m": "+14.0%", "win_pct": "57%"},
+          "low_rev_0_15": {"adj_3m": "+1.4%", "win_pct": "50%"},
+          "moderate_rev_15_30": {"adj_3m": "+0.1%", "win_pct": "41%"},
+          "high_rev_30_60": {"adj_3m": "-9.4%", "win_pct": "30%"},
+          "hyper_rev_60plus": {"adj_3m": "-5.9%", "win_pct": "35%"}
+        },
+        "implication": "High revenue growth is already priced in. Stocks with negative revenue growth have the highest adjusted returns, likely from mean reversion and lowered expectations."
+      },
+      {
+        "finding": "OM SLOPE DIRECTION IS NEGATIVELY CORRELATED (CONTRARIAN)",
+        "stat": "Spearman r=-0.096, p=0.049 (market-adjusted 3M)",
+        "detail": {
+          "negative_om_slope": {"adj_3m": "+5.5%", "win_pct": "42%"},
+          "flat_om_slope": {"adj_3m": "-0.3%", "win_pct": "46%"},
+          "positive_1_to_5": {"adj_3m": "-6.5%", "win_pct": "33%"},
+          "strong_above_5": {"adj_3m": "-7.3%", "win_pct": "26%"}
+        },
+        "implication": "REVISES our Rule #1. Negative OM slope is NOT automatically 'avoid' — on a market-adjusted basis, negative OM slope stocks actually outperform. Strong OM slope (>5) is the WORST category. This suggests OM slope improvement is already priced in by the time we measure it.",
+        "caveat": "Win rate for negative OM slope is only 42%. High mean comes from big winners (mean reversion bounces) while majority still underperform. Use with additional filters."
+      },
+      {
+        "finding": "COMPOSITE SCORE HAS ZERO PREDICTIVE POWER FOR RETURNS",
+        "stat": "Spearman r=0.009, p=0.853 (market-adjusted 3M)",
+        "detail": {
+          "grade_F": {"adj_3m": "+1.3%", "win_pct": "31%"},
+          "grade_D": {"adj_3m": "+2.2%", "win_pct": "48%"},
+          "grade_C": {"adj_3m": "-3.0%", "win_pct": "38%"},
+          "grade_B": {"adj_3m": "+4.4%", "win_pct": "45%"},
+          "grade_A": {"adj_3m": "-2.0%", "win_pct": "50%"}
+        },
+        "implication": "Score is useful for CLASSIFICATION only (identifying archetypes), not for TIMING. B-grade stocks have the best risk-adjusted profile on raw returns (81% win rate at +26.6% raw 3M), but on adjusted basis the effect disappears."
+      },
+      {
+        "finding": "LEVERAGE COLLAPSE IS THE MOST RELIABLE NEGATIVE SIGNAL",
+        "stat": "Flagged: +15.5% raw 3M vs Clean: +24.6% raw 3M, t=-2.40, p=0.017",
+        "detail_by_score": {
+          "low_score_below_40": {"collapse_mean": "+16.5%", "clean_mean": "+32.0%"},
+          "mid_score_40_55": {"collapse_mean": "+13.0%", "clean_mean": "+21.0%"}
+        },
+        "implication": "Leverage collapse (EBITDA/OpIncome growing slower than revenue) is the only binary flag with statistically significant predictive power. The effect is strongest in low-score stocks. After market adjustment the effect weakens (p=0.228) but the 9% raw return gap is reliable."
+      },
+      {
+        "finding": "NO DECELERATION IS THE ONLY PREDICTIVE COMPONENT",
+        "stat": "Spearman r=+0.078, p=0.099 (market-adjusted 3M); Accelerating: +25.7% raw vs Decelerating: +16.4% raw",
+        "implication": "Among the 5 composite score components, only No Deceleration has a marginally positive correlation with forward returns. Accelerating growth stocks have 77% raw win rate vs 66% for decelerating."
+      },
+      {
+        "finding": "CYCLICALITY COMPONENT IS NEGATIVELY PREDICTIVE",
+        "stat": "Spearman r=-0.127, p=0.007 (market-adjusted 3M)",
+        "implication": "More cyclical stocks (LOW cyclicality score) outperform. This is consistent with the mean-reversion thesis — cyclical stocks at depressed levels bounce harder."
+      },
+      {
+        "finding": "VOLATILITY-ADJUSTED GROWTH DOES NOT ADD VALUE",
+        "stat": "Vol-adjusted r=-0.116, p=0.020 vs Raw growth r=-0.147, p=0.003",
+        "detail": "Among growers (rev >15%), low CV vs high CV: t=-0.12, p=0.903 (no difference). High R2 growers returned +13.4% (3M) vs low R2 growers at +23.3%.",
+        "implication": "Adjusting growth for volatility does NOT improve predictive power. If anything, LOW predictability (low R2) growers outperform — again consistent with mean reversion from beaten-down names."
+      },
+      {
+        "finding": "SCORE UPGRADES HAVE THE HIGHEST WIN RATE",
+        "stat": "Big rise (>+10 delta): 94% win rate, +40.0% raw 3M",
+        "implication": "While score LEVEL doesn't predict, score CHANGE (delta) has some signal. Large score improvements have the highest raw win rate (94%) though on adjusted basis the effect is modest."
+      },
+      {
+        "finding": "NEGATIVE REV GROWTH + NEAR-BREAKEVEN OM = BEST CONTRARIAN COMBO",
+        "stat": "OM -30% to 0% + negative rev growth: adj 3M = +36.0%, raw 3M = +58.4%",
+        "implication": "The absolute best market-adjusted returns come from companies with negative revenue growth but near-breakeven margins. These are likely cyclical recovery plays where margins held but revenue dropped temporarily.",
+        "top_examples": "MXL (+310%), LASR (+148%), LITE (+104%), DIOD, WDC, COHU"
+      }
+    ],
+    "regime_note": "UPDATED v3.0: The dataset spans a period that included the Q4'24/Q1'25 tariff-driven selloff and subsequent recovery. The strong mean-reversion results may be amplified by this regime. In a secular bear market, the contrarian signal may not work as reliably. More data across different market regimes is needed to confirm persistence.",
+    "regime_robustness_v3": {
+      "description": "Regime robustness testing performed 2026-05-20. Tests within-quarter, sector, and regime splits.",
+      "critical_finding": "The contrarian signal is SEMICONDUCTOR-SPECIFIC. Semi contrarian adj_3m = +11.8%, non-semi contrarian adj_3m = -12.3%. Non-semi spread = -1.2% (p=0.903). The AI boom cycling through semi names drives the aggregate result.",
+      "within_quarter_contrarian": {
+        "Q4_24": {"spread": "+5.9%", "p": "0.351", "winner": "contrarian"},
+        "Q1_25": {"spread": "-6.2%", "p": "0.687", "winner": "momentum"},
+        "Q2_25": {"spread": "+16.6%", "p": "0.183", "winner": "contrarian"},
+        "Q3_25": {"spread": "+29.8%", "p": "0.001", "winner": "contrarian"},
+        "Q4_25": {"spread": "+32.9%", "p": "0.082", "winner": "contrarian"},
+        "summary": "Contrarian wins 4/5 quarters, but only 1-2 statistically significant"
+      },
+      "excl_extreme_quarters": {
+        "contrarian_adj": "+7.2%",
+        "momentum_adj": "-4.9%",
+        "spread": "+12.1%",
+        "p_value": "0.108",
+        "note": "Weaker but same direction when excluding Q4'24 and Q4'25"
+      },
+      "sector_decomposition": {
+        "semi_contrarian_adj": "+11.8%",
+        "non_semi_contrarian_adj": "-12.3%",
+        "non_semi_spread": "-1.2%",
+        "non_semi_p": "0.903",
+        "semi_avg_adj": "+7.5%",
+        "non_semi_avg_adj": "-7.2%",
+        "conclusion": "Contrarian signal does NOT exist outside semiconductors in this dataset"
+      },
+      "per_quarter_signal_consistency": {
+        "rev_growth_negative_in": "5/5 quarters (CONSISTENT direction)",
+        "om_slope_negative_in": "3/5 quarters (INCONSISTENT)",
+        "leverage_collapse_works_in": "2/5 quarters (MIXED)",
+        "score_delta_consistent": "NO — lumpy, outlier-driven"
+      },
+      "revised_confidence_levels": {
+        "R14_mean_reversion": "DOWNGRADED from HIGH to MED — semi-specific",
+        "R15_priced_for_perfection": "UNCHANGED at HIGH",
+        "R16_leverage_collapse": "DOWNGRADED from HIGH to MED — inconsistent per-quarter",
+        "R17_score_delta": "DOWNGRADED from MED-HIGH to LOW — lumpy"
+      },
+      "what_survives_robustness": [
+        "Revenue growth negatively predicts returns (consistent 5/5 quarters)",
+        "Score level is useless (confirmed across all tests)",
+        "No Deceleration is only directionally positive component",
+        "Priced-for-perfection (R15) still holds conceptually"
+      ],
+      "what_does_not_survive": [
+        "Universal contrarian signal — semi-specific only",
+        "Leverage collapse as strong standalone signal",
+        "Score delta as reliable predictor",
+        "OM slope as consistent contrarian signal"
+      ],
+      "needed_for_validation": "Historical data from 2018-2023 (pre-AI boom, includes real bear market) to test structural persistence"
+    }
+  },
+
+  "signal_rankings": {
+    "description": "Effectiveness of each signal for predicting 3-6 month forward returns, REVISED with 558-observation statistical analysis. Rankings now reflect market-adjusted returns.",
+    "signals": [
+      {
+        "signal": "leverage_collapse_flag",
+        "name": "Operating Leverage Collapse (Binary Flag)",
+        "source_chart": "fundamentals (Chart 1, flags row)",
+        "rank": 1,
+        "reliability": "high",
+        "statistical_evidence": "p=0.017, 9.1% raw return gap (flagged: +15.5%, clean: +24.6%). Most consistent across score buckets.",
+        "description": "Whether EBITDA/OpIncome is growing slower than revenue for 3+ consecutive quarters",
+        "finding": "The ONLY binary flag with statistically significant predictive power across the full 558-observation dataset. Stocks with leverage collapse underperform by ~9% over 3 months. Effect strongest in low-score stocks (16.5% vs 32.0%).",
+        "lead_time": "Concurrent — visible in current quarter data"
+      },
+      {
+        "signal": "om_slope_direction",
+        "name": "Operating Margin Slope Direction",
+        "source_chart": "fundamentals (Chart 1, margin panel)",
+        "rank": 2,
+        "reliability": "REVISED: medium (was high). Contrarian, not directional.",
+        "statistical_evidence": "r=-0.096, p=0.049 (market-adjusted). Negative OM slope adj +5.5%, positive OM slope adj -6.5%.",
+        "description": "Whether the OM trend slope is positive or negative",
+        "finding": "MAJOR REVISION: Negative OM slope stocks actually OUTPERFORM on a market-adjusted basis. This is mean reversion — stocks with deteriorating margins are beaten down and bounce harder. However, win rate is only 42% for negative slope (high mean comes from big winners). Use as CONTRARIAN signal with additional filters, not as a directional avoid signal. Original 'Rule #1' was too simplistic.",
+        "lead_time": "Concurrent — but signal is contrarian, not confirming"
+      },
+      {
+        "signal": "om_slope_acceleration",
+        "name": "Operating Margin Slope Acceleration/Deceleration",
+        "source_chart": "fundamentals (Chart 1, margin panel)",
+        "rank": 2,
+        "reliability": "high",
+        "description": "Whether the OM slope itself is increasing or decreasing quarter-over-quarter",
+        "finding": "OM slope peaking preceded forward return compression by 1-2 quarters in CVNA (+2.1pp peak -> returns compressed). OM slope stalling at +1.0pp in RDW is a warning. NVDA's rising OM slope during score drop was a contrarian buy signal.",
+        "lead_time": "1-2 quarters ahead of price reaction"
+      },
+      {
+        "signal": "revenue_inflection",
+        "name": "Revenue YoY Turning Positive",
+        "source_chart": "fundamentals (Chart 1, revenue panel)",
+        "rank": 3,
+        "reliability": "medium-high",
+        "description": "The quarter when revenue YoY growth crosses from negative to positive",
+        "finding": "First positive revenue YoY after sustained decline was the earliest buy signal for AAOI (score 21, stock at $7, returned +135% in 3m). Works best when combined with positive OM slope.",
+        "lead_time": "2-3 quarters ahead of score catching up"
+      },
+      {
+        "signal": "score_cliff",
+        "name": "Composite Score Cliff (>15pt drop)",
+        "source_chart": "analysis (Chart 2, radar panel)",
+        "rank": 4,
+        "reliability": "medium",
+        "description": "Single-quarter score drop of 15+ points, usually from No Deceleration flipping 1.0 -> 0.0",
+        "finding": "Correctly flagged tops for RDW Q4'24 (-11pts, stock -52%) and captured NVDA's deceleration Q1'25 (-21pts). BUT: for quality companies with strong margins, the cliff was a buy signal not sell (NVDA at score 31 returned +24% in 3m).",
+        "lead_time": "Concurrent or 1Q lag — price often already moved"
+      },
+      {
+        "signal": "score_delta_direction",
+        "name": "Score Delta Direction (Sustained)",
+        "source_chart": "analysis (Chart 2, radar panel)",
+        "rank": 5,
+        "reliability": "medium",
+        "description": "3+ consecutive quarters of rising or falling composite score",
+        "finding": "AAOI's sustained 18->53 rise correctly identified business transition from declining to growth. CVNA's flat 42-52 band correctly indicated the stock's returns were driven by margin story, not growth story. Sustained decline = deterioration.",
+        "lead_time": "Lagging — confirms what price already reflects, useful for conviction"
+      },
+      {
+        "signal": "composite_score_level",
+        "name": "Composite Score Absolute Level",
+        "source_chart": "analysis (Chart 2, radar panel)",
+        "rank": 6,
+        "reliability": "low",
+        "description": "The raw 0-100 score and A-F grade",
+        "finding": "Poor predictor of forward returns in isolation. AAOI's best returns came at score 21 [F]. NVDA returned +24% at score 31 [D]. FCEL scored 48 [C] and returned -21%. Useful for classification (compounder vs cyclical vs turnaround) but NOT for timing.",
+        "lead_time": "N/A — not a timing signal"
+      },
+      {
+        "signal": "growth_without_margin",
+        "name": "High Growth Positivity + Negative Margins",
+        "source_chart": "analysis (Chart 2, interpretation panel)",
+        "rank": 7,
+        "reliability": "high-negative",
+        "description": "Growth Positivity at 1.0 combined with persistently negative and worsening operating margins",
+        "finding": "This combination is a STRONG AVOID signal. FCEL had Growth Positivity=1.0 almost every quarter while losing money on every dollar of revenue. Stock fell 80% over the backtest period. Revenue growth without margin improvement = burning cash faster.",
+        "lead_time": "Persistent — visible every quarter"
+      }
+    ]
+  },
+
+  "archetypes": {
+    "description": "Stock archetypes identified from backtest analysis. Use these to classify new tickers and select the appropriate signal set.",
+    "patterns": [
+      {
+        "archetype": "turnaround_inflection",
+        "name": "Turnaround Inflection",
+        "example_ticker": "AAOI",
+        "description": "Company transitioning from decline to growth. Revenue was negative YoY, then turns positive. Score starts low (F/D) and rises to C+.",
+        "identification_rules": [
+          "Revenue YoY has been negative for 2+ quarters and just turned positive",
+          "Score is below 30 but delta is positive for 2+ consecutive quarters",
+          "Operating margin slope is positive (even if margins are still negative)"
+        ],
+        "key_signal": "Revenue inflection + positive OM slope = entry. Score delta direction confirms.",
+        "risk": "If OM slope is negative during revenue inflection, it's FCEL not AAOI — avoid.",
+        "typical_score_range": "15-50, rising",
+        "typical_forward_return": "High (100%+ possible) if caught early, diminishing rapidly as score catches up"
+      },
+      {
+        "archetype": "margin_expansion",
+        "name": "Margin Expansion Story",
+        "example_ticker": "CVNA",
+        "description": "Company with recovering revenue and rapidly expanding margins. The alpha is in the margin trajectory, not revenue growth.",
+        "identification_rules": [
+          "Revenue growth is positive and stable (not explosive)",
+          "Operating margin is improving from negative toward breakeven or positive",
+          "OM slope is the primary driver — watch for peak and deceleration",
+          "Composite score is flat in C-band (40-55) because score components offset"
+        ],
+        "key_signal": "OM slope peaking (deceleration in the slope) = trim. OM slope accelerating = add.",
+        "risk": "Forward returns compress dramatically after OM slope peaks. CVNA went from +181% 3m returns to -8% as slope went from +2.0 to +1.6 pp/qtr.",
+        "typical_score_range": "40-55, flat",
+        "typical_forward_return": "Front-loaded — best returns come in first 2-3 quarters of margin expansion"
+      },
+      {
+        "archetype": "value_trap_cash_burner",
+        "name": "Value Trap / Cash Burner",
+        "example_ticker": "FCEL",
+        "description": "Company growing revenue but hemorrhaging money. Margins are deeply negative and getting worse. Revenue growth is a red herring.",
+        "identification_rules": [
+          "Growth Positivity = 1.0 (strong revenue growth)",
+          "Operating margin is deeply negative (-50% to -250%)",
+          "OM slope is NEGATIVE (margins worsening, not improving)",
+          "OpIncome collapse flags appearing",
+          "Score oscillates D-C range with no sustained improvement"
+        ],
+        "key_signal": "Negative OM slope + deeply negative margins = AVOID regardless of revenue growth.",
+        "risk": "Every score improvement is a trap. FCEL score hit 48 [C] and returned -21% in 3 months.",
+        "typical_score_range": "35-48, oscillating",
+        "typical_forward_return": "Persistently negative (-20% to -60% per 3-6m period). Dead cat bounces from extreme lows."
+      },
+      {
+        "archetype": "quality_deceleration",
+        "name": "Quality Deceleration",
+        "example_ticker": "NVDA",
+        "description": "High-quality company with strong margins that is decelerating from unsustainable growth rates. Score drops sharply but the business is still excellent.",
+        "identification_rules": [
+          "Operating margin consistently above 40%",
+          "OM slope is positive and stable/accelerating",
+          "Revenue growth decelerating (e.g., +265% -> +70%) but still strong in absolute terms",
+          "Score drops 15+ points in a single quarter (No Deceleration flips to 0.0)",
+          "Consistency score is moderate (0.35-0.50) due to volatile growth rates"
+        ],
+        "key_signal": "Score cliff + rising OM slope = CONTRARIAN BUY. The score penalizes deceleration too harshly for quality companies.",
+        "risk": "If OM slope also turns negative during deceleration, it's not a quality deceleration — it's a real deterioration.",
+        "typical_score_range": "55-60 pre-cliff, drops to 30-35, recovers to 40-50",
+        "typical_forward_return": "Positive after the cliff (+20-30% in 3m), but lower than pre-cliff periods"
+      },
+      {
+        "archetype": "pre_revenue_hypergrowth",
+        "name": "Pre-Revenue Hypergrowth",
+        "example_ticker": "IONQ",
+        "description": "Company with tiny but explosively growing revenue from a near-zero base. Margins are deeply negative (-200% to -1000%) and OM slope is numerically huge but meaningless at those depths. Stock trades on narrative, TAM, and hype cycles rather than quarterly fundamentals.",
+        "identification_rules": [
+          "Revenue base was near-zero (<$20M/qtr) within last 2 years",
+          "Revenue YoY growth routinely >200-500%",
+          "Operating margin below -100% (losing multiples of revenue)",
+          "OM slope > +50 pp/qtr (large number but from extreme depths — not comparable to normal companies)",
+          "Growth Positivity = 1.0 but other radar components weak or collapsing",
+          "Polygon reads as COLLAPSED LEFT or TOP-HEAVY"
+        ],
+        "key_signal": "FRAMEWORK DOES NOT APPLY. Fundamental scoring system is not designed for pre-revenue companies. Stock is driven by narrative catalysts (partnerships, government contracts, technology demos), not quarterly earnings progression.",
+        "risk": "Extreme volatility driven by hype cycles. IONQ went +179% in 3 months on quantum computing hype, then -34% on the unwind. Fundamentals provided zero signal for either move.",
+        "typical_score_range": "40-61, declining as revenue extremes crush Peak Z-Score and Consistency",
+        "typical_forward_return": "Completely disconnected from score. Binary outcome dependent on technology/market thesis."
+      },
+      {
+        "archetype": "crypto_commodity_proxy",
+        "name": "Crypto / Commodity Proxy",
+        "example_ticker": "HUT",
+        "description": "Company whose margins are entirely driven by an external commodity price (Bitcoin, gold, oil). Revenue and margins swing wildly with the commodity cycle, making fundamental trend analysis meaningless. OM can swing from +576% to -557% in a few quarters.",
+        "identification_rules": [
+          "Operating margin swings >100pp quarter-to-quarter",
+          "OM slope flips sign frequently (positive then negative then positive)",
+          "Revenue and EPS CV > 0.90 (near-random variability)",
+          "Business model is commodity extraction/mining (Bitcoin mining, resource extraction)",
+          "Score oscillates C-band (40-60) with no sustained trend"
+        ],
+        "key_signal": "FRAMEWORK DOES NOT APPLY. Margins are a function of commodity price, not operational execution. Use commodity price outlook as primary signal.",
+        "risk": "Applying fundamental framework will generate false signals in both directions. OM slope flip to negative is not a business deterioration — it's a commodity price dip.",
+        "typical_score_range": "40-60, oscillating with commodity cycle",
+        "typical_forward_return": "Correlated with commodity price, not with score or OM slope"
+      },
+      {
+        "archetype": "pre_profit_ambiguous",
+        "name": "Pre-Profit / Ambiguous",
+        "example_ticker": "RDW",
+        "description": "Company with growing revenue but deeply negative margins. OM slope is positive but decelerating. Could go either way — becomes CVNA or FCEL depending on margin execution.",
+        "identification_rules": [
+          "Revenue growth is strong (+30% to +60% YoY)",
+          "Operating margin deeply negative (-30% to -150%)",
+          "OM slope is positive BUT decelerating",
+          "Gross margin is volatile (quarter-to-quarter swings of 10+ pp)",
+          "Score oscillates in C-band (42-55) with no clear trend"
+        ],
+        "key_signal": "WATCH for OM slope re-acceleration and gross margin stabilization. These are the confirmation signals.",
+        "confirmation_to_bull": "GM stabilizes >20% for 2+ quarters AND OM slope re-accelerates above +2.0 pp/qtr",
+        "confirmation_to_bear": "GM reverts below 15% OR OM slope turns flat/negative",
+        "risk": "Lumpy contract revenue makes trend analysis unreliable. Single-quarter outliers in GM or revenue can create false signals.",
+        "typical_score_range": "42-55, volatile",
+        "typical_forward_return": "Highly variable — +190% to -52% depending on which quarter you enter"
+      }
+    ]
+  },
+
+  "decision_framework": {
+    "description": "Step-by-step framework for evaluating a new growth stock using backtest-derived rules",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Check Operating Margin Slope Direction",
+        "how": "Look at Chart 1 margin panel — is the OM trend slope positive or negative?",
+        "if_negative": "STOP. Check if this is a value trap (FCEL pattern). If OM slope has been negative for 3+ quarters, avoid regardless of revenue growth.",
+        "if_positive": "Proceed to step 2."
+      },
+      {
+        "step": 2,
+        "action": "Check Operating Margin Level",
+        "how": "What is the current operating margin?",
+        "if_deeply_negative": "Below -30%: This is a pre-profit company. Apply pre_profit_ambiguous archetype. Key watchpoint is whether OM slope is accelerating or decelerating.",
+        "if_slightly_negative_to_breakeven": "-30% to +5%: Potential margin expansion story (CVNA pattern). Most actionable zone — margin inflection to positive creates repricing.",
+        "if_positive": "Above +5%: Established profitability. Move to step 3 for growth quality assessment."
+      },
+      {
+        "step": 3,
+        "action": "Check OM Slope Acceleration",
+        "how": "Compare current OM slope to OM slope 2-3 quarters ago. Is the rate of margin improvement increasing or decreasing?",
+        "if_accelerating": "Margin expansion is gaining momentum. Favorable for forward returns.",
+        "if_decelerating": "CAUTION: CVNA pattern shows forward returns compress 1-2 quarters after OM slope peaks. Best returns may be behind.",
+        "if_flat": "Neutral. Look to revenue signals for direction."
+      },
+      {
+        "step": 4,
+        "action": "Classify the Archetype",
+        "how": "Use the identification rules in archetypes section to match the ticker to a pattern.",
+        "note": "Most stocks will map to one of the 7 archetypes. If ambiguous between two, use the more conservative one. First check for exclusion archetypes (pre-revenue hypergrowth, crypto/commodity proxy) before classifying."
+      },
+      {
+        "step": 5,
+        "action": "Apply Archetype-Specific Signal",
+        "how": "Use the key_signal from the matched archetype to make the investment decision.",
+        "note": "Do NOT use composite score level as the primary signal. Use it for classification only."
+      },
+      {
+        "step": 6,
+        "action": "Set Watchpoints for Next Earnings",
+        "how": "Identify the 1-2 metrics that will confirm or invalidate the thesis.",
+        "examples": [
+          "Turnaround: Does revenue stay positive YoY? Does OM slope stay positive?",
+          "Margin expansion: Does OM slope re-accelerate or continue fading?",
+          "Value trap: Does OM slope finally turn positive?",
+          "Quality deceleration: Does revenue deceleration stabilize? Do margins hold?",
+          "Pre-profit: Does GM stabilize >20%? Does OM slope re-accelerate?"
+        ]
+      }
+    ]
+  },
+
+  "case_studies": {
+    "description": "Detailed backtest results for each analyzed ticker. Key quarters highlighted.",
+    "tickers": {
+      "AAOI": {
+        "archetype": "turnaround_inflection",
+        "backtest_period": "Q4'23 to Q1'26",
+        "score_range": {"low": 18, "high": 53, "trend": "rising"},
+        "price_range": {"low": "$7", "high": "$181"},
+        "key_driver": "Revenue inflection from negative to +146% YoY",
+        "margin_profile": {
+          "om_slope": "positive but data limited",
+          "om_level": "deeply negative, improving",
+          "gm_trend": "not available"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q2'24",
+            "score": 21,
+            "event": "Revenue YoY just turned positive (+4%). Score at lowest.",
+            "price": "$7.00",
+            "forward_3m_return": "+135%",
+            "signal": "ENTRY — revenue inflection at rock-bottom score"
+          },
+          {
+            "quarter": "Q4'24",
+            "score": 38,
+            "event": "Revenue +66%, EPS +706%. Score caught up. Stock had already 4x'd.",
+            "price": "$27.10",
+            "forward_3m_return": "-47%",
+            "signal": "TRAP — score improvement coincided with a local top"
+          }
+        ],
+        "lesson": "Score delta direction was useful. Score level was contrarian — best returns at lowest score. Margin data too sparse to apply OM slope signal."
+      },
+      "CVNA": {
+        "archetype": "margin_expansion",
+        "backtest_period": "Q4'23 to Q1'26",
+        "score_range": {"low": 42, "high": 52, "trend": "flat"},
+        "price_range": {"low": "$9", "high": "$82"},
+        "key_driver": "Operating margin expansion from -1.6% to +10.6%",
+        "margin_profile": {
+          "om_slope_peak": "+2.1 pp/qtr at Q3'24",
+          "om_slope_latest": "+1.1 pp/qtr at Q1'26",
+          "om_slope_trend": "decelerating since Q3'24",
+          "om_level": "-1.6% to +9.0%",
+          "gm_trend": "not available from EDGAR"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q4'23",
+            "score": 43,
+            "event": "OpMargin just turned from -1.6% with +1.1pp slope. First sign of profitability.",
+            "price": "$8.80",
+            "forward_3m_return": "+181%",
+            "signal": "ENTRY — margin inflection point"
+          },
+          {
+            "quarter": "Q2'25",
+            "score": 45,
+            "event": "OM slope decelerated to +1.6pp from peak of +2.1pp. OpMargin 10.6% (peak).",
+            "price": "$72.10",
+            "forward_3m_return": "-8%",
+            "signal": "TRIM — first negative 3m return coincided with OM slope deceleration"
+          }
+        ],
+        "lesson": "Composite score was useless (flat C-band). OM slope peak at +2.1pp was the alpha signal. Forward returns compressed monotonically as OM slope decelerated."
+      },
+      "FCEL": {
+        "archetype": "value_trap_cash_burner",
+        "backtest_period": "Q4'23 to Q1'26",
+        "score_range": {"low": 37, "high": 48, "trend": "oscillating"},
+        "price_range": {"low": "$3.92", "high": "$38.40"},
+        "key_driver": "NONE — revenue growth was meaningless without margin improvement",
+        "margin_profile": {
+          "om_slope": "negative every quarter (-0.8 to -5.7 pp/qtr)",
+          "om_level": "-51% to -254%",
+          "gm_trend": "not available"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q1'25",
+            "score": 48,
+            "event": "Score jumped +10 (No Deceleration flipped 0->1). Looked like improvement.",
+            "price": "$6.59",
+            "forward_3m_return": "-21%",
+            "signal": "TRAP — score improvement was false positive. OM slope still -5.0pp."
+          },
+          {
+            "quarter": "Q3'25",
+            "score": 44,
+            "event": "Revenue +97% YoY. Growth Positivity=1.0.",
+            "price": "$3.92",
+            "forward_3m_return": "+83%",
+            "signal": "DEAD CAT BOUNCE — from 90% drawdown, not fundamental improvement. OM slope still -3.5pp."
+          }
+        ],
+        "red_flags": [
+          "Growth Positivity at 1.0 with operating margin below -50%",
+          "OM slope negative for 10 consecutive quarters",
+          "OpIncome collapse flags appearing repeatedly",
+          "Every score improvement was a bull trap"
+        ],
+        "lesson": "The strongest anti-signal in the database. Revenue growth + negative OM slope + deeply negative margins = guaranteed value trap. Never buy on revenue growth alone."
+      },
+      "NVDA": {
+        "archetype": "quality_deceleration",
+        "backtest_period": "Q4'23 to Q1'26",
+        "score_range": {"low": 31, "high": 59, "trend": "V-shaped"},
+        "price_range": {"low": "$45", "high": "$182"},
+        "key_driver": "Sustained high margins (49-65%) with decelerating but still strong revenue growth",
+        "margin_profile": {
+          "om_slope": "positive and accelerating (+0.7 to +2.3 pp/qtr)",
+          "om_level": "49% to 65%",
+          "gm_trend": "+0.77 pp/qtr"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q1'25",
+            "score": 36,
+            "event": "Score cliff: -21 points. No Deceleration flipped 1.0->0.0. Revenue growth dropped from +94% to +78%.",
+            "price": "$114.02",
+            "forward_3m_return": "+20%",
+            "signal": "CONTRARIAN BUY — score cliff + rising OM slope = oversold quality"
+          },
+          {
+            "quarter": "Q2'24",
+            "score": 59,
+            "event": "Peak score. Revenue +262%. Everything looked perfect.",
+            "price": "$114.94",
+            "forward_3m_return": "-6%",
+            "signal": "Peak score ≠ peak returns. Best forward returns were BEHIND this point."
+          }
+        ],
+        "key_divergence": "Score falling while OM slope rising = contrarian buy. This divergence was unique to quality decelerators.",
+        "lesson": "For companies with >40% operating margins, the composite score penalizes deceleration too harshly. Use OM slope as override — if margins are improving during a score drop, the score is wrong."
+      },
+      "RDW": {
+        "archetype": "pre_profit_ambiguous",
+        "backtest_period": "Q4'23 to Q1'26",
+        "score_range": {"low": 42, "high": 64, "trend": "declining then recovering"},
+        "price_range": {"low": "$2.87", "high": "$23.89"},
+        "key_driver": "Lumpy contract revenue with positive but decelerating OM slope",
+        "margin_profile": {
+          "om_slope_peak": "+4.2 pp/qtr at Q2'24",
+          "om_slope_latest": "+1.0 pp/qtr at Q1'26",
+          "om_slope_trend": "decelerating since Q2'24",
+          "om_level": "-10% to -148% (deeply negative)",
+          "gm_range": "-31% to +27% (wildly volatile)"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q1'24",
+            "score": 64,
+            "event": "Peak score. Revenue +52%. OM slope at +4.0pp (near peak).",
+            "price": "$4.06",
+            "forward_3m_return": "+45%",
+            "signal": "This was the best fundamental setup — but not the peak price."
+          },
+          {
+            "quarter": "Q4'24",
+            "score": 51,
+            "event": "Score dropped -11. Peak Z-Score collapsed (0.81->0.39). Stock at all-time high.",
+            "price": "$23.89",
+            "forward_3m_return": "-52%",
+            "signal": "Score cliff at price peak. OM slope had already decelerated from +4.2 to +3.6."
+          },
+          {
+            "quarter": "Q1'26",
+            "score": 53,
+            "event": "Score jumped +11.5. Revenue +58%. GM spiked to 27%. OM slope still at +1.0.",
+            "price": "$8.69",
+            "forward_3m_return": "TBD",
+            "signal": "WATCH — could be turnaround confirmation or false signal. Needs GM >20% for 2+ quarters."
+          }
+        ],
+        "watchpoints": [
+          "Gross margin: needs to hold >20% for 2 consecutive quarters to confirm structural improvement",
+          "OM slope: needs to re-accelerate above +2.0 pp/qtr for CVNA-like setup",
+          "Revenue: is +58% sustainable or lumpy contract timing?",
+          "If GM reverts to 10-15%, apply FCEL archetype instead"
+        ],
+        "lesson": "Ambiguous pre-profit companies require patience. The score oscillates and both huge gains and huge losses are possible. Wait for confirmation signals before committing."
+      },
+      "CRWD": {
+        "archetype": "quality_deceleration",
+        "backtest_period": "single snapshot Q1'26",
+        "score_range": {"low": 40, "high": 40, "trend": "single point"},
+        "key_driver": "SaaS revenue deceleration (60% -> 23% YoY) with stable margins",
+        "margin_profile": {
+          "om_slope": "+0.33 pp/qtr (positive but modest)",
+          "om_level": "1.1% (just turned profitable)",
+          "gm_level": "76.1%",
+          "gm_slope": "+0.09 pp/qtr (stable)"
+        },
+        "notes": "Partial data — only one snapshot available. Revenue R²=0.91 shows highly consistent deceleration pattern. GM at 76% is SaaS-quality. OM just crossed positive. Needs backtest to confirm pattern but profile matches NVDA archetype with lower growth.",
+        "watchpoints": [
+          "OM just crossed positive — is this the CVNA-like margin inflection moment?",
+          "Revenue deceleration is very consistent (R²=0.91) — will it stabilize around 20-25%?",
+          "If OM slope accelerates while revenue stabilizes, this is a compounder setup"
+        ]
+      },
+      "RELY": {
+        "archetype": "margin_expansion",
+        "backtest_period": "Q4'24 to Q1'26",
+        "score_range": {"low": 36, "high": 54, "trend": "rising (D-band to C-band)"},
+        "price_range": {"low": "$13.22", "high": "$23.84"},
+        "key_driver": "Operating margin inflection from -6.8% to +11.1% with accelerating OM slope",
+        "margin_profile": {
+          "om_slope_start": "+0.30 pp/qtr at Q4'24",
+          "om_slope_latest": "+1.28 pp/qtr at Q1'26",
+          "om_slope_trend": "ACCELERATING — key differentiator from CVNA which was already decelerating",
+          "om_level": "-6.8% to +11.1% (crossed positive around Q3'25)",
+          "consistency_trend": "0.54 → 0.69 (strongest consistency improvement of any ticker)"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q4'24",
+            "score": 36,
+            "event": "Baseline. Revenue ~$944M TTM, +30% YoY. OM slope just +0.30pp. Margins at -6.8%.",
+            "price": "$17.95",
+            "forward_3m_return": "+33%",
+            "signal": "ENTRY — OM slope positive with margins approaching breakeven. Score at D-band = early. Best 3m return of the series."
+          },
+          {
+            "quarter": "Q3'25",
+            "score": 54,
+            "event": "Score breakout +17pts. OM crossed positive (~+2%). No Deceleration improved. Consistency 0.62.",
+            "price": "$15.79",
+            "forward_3m_return": "+4%",
+            "signal": "Score caught up but stock was in a drawdown. Margin inflection was real but not yet priced."
+          },
+          {
+            "quarter": "Q1'26",
+            "score": 54,
+            "event": "OM slope accelerated to +1.28pp. OM at +11.1%. Revenue R²=0.66, CV=0.21. Consistency 0.69.",
+            "price": "$16.93",
+            "forward_2m_return": "+35% (to $22.79 May'26)",
+            "signal": "Margin expansion thesis confirmed. Comparable to CVNA at Q2'24 (+1.6pp, +6.2%). OM slope STILL accelerating."
+          }
+        ],
+        "comparison_to_cvna": {
+          "similarity": "Both are margin expansion stories with OM crossing from negative to positive",
+          "key_difference": "RELY's OM slope is still accelerating (+0.30→+1.28) while CVNA's had already peaked (+2.1→+1.6) by the equivalent stage",
+          "implication": "RELY may have more margin expansion runway ahead. CVNA's returns compressed after OM slope peaked — RELY hasn't peaked yet.",
+          "revenue_quality": "RELY has much higher consistency (0.69 vs CVNA's ~0.50) — more predictable revenue base"
+        },
+        "lesson": "Textbook margin expansion play, 2-3 quarters behind CVNA's trajectory. OM slope still accelerating is the key bull case. Score lagged the margin story by 3 quarters — entry at score 36 [D] yielded the best return. Confirms R2 (Margin Inflection Entry) and that D-grade scores in margin expansion stories are buying opportunities, not warnings."
+      },
+      "IONQ": {
+        "archetype": "pre_revenue_hypergrowth",
+        "backtest_period": "Q4'24 to Q1'26",
+        "score_range": {"low": 43, "high": 61, "trend": "peaked at B then declined to C"},
+        "price_range": {"low": "$14.85", "high": "$63.09"},
+        "key_driver": "NONE — stock driven by quantum computing narrative and hype cycles, not fundamentals",
+        "margin_profile": {
+          "om_slope": "+205-380 pp/qtr (meaningless at -224% OM depth)",
+          "om_level": "-282% to -224% (deeply negative throughout)",
+          "revenue_base": "$5.5M → $64.7M quarterly (tiny but explosive +755% YoY peak)"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q4'24",
+            "score": 43,
+            "event": "Lowest score of series. Revenue still tiny. Polygon COLLAPSED LEFT.",
+            "price": "$14.85",
+            "forward_3m_return": "+179%",
+            "signal": "Quantum computing hype cycle (Dec 2024). Fundamental score provided ZERO signal for this move."
+          },
+          {
+            "quarter": "Q3'25",
+            "score": 61,
+            "event": "Peak score. No Deceleration hit 1.00. Peak Z-Score collapsed to 0.00. Revenue spiking.",
+            "price": "$38.12",
+            "forward_3m_return": "+53%",
+            "signal": "Score peaked BUT stock continued higher. Peak Z-Score collapse was noise, not a warning."
+          },
+          {
+            "quarter": "Q4'25",
+            "score": 48,
+            "event": "Score cliff: -13pts. Consistency crashed to 0.38. Revenue exploded to $55M.",
+            "price": "$58.40",
+            "forward_3m_return": "-34%",
+            "signal": "Score drop coincided with price peak, but this was narrative-driven (quantum hype cooling), not fundamental."
+          },
+          {
+            "quarter": "Q1'26",
+            "score": 44,
+            "event": "Score continued declining. Revenue $65M, +755% YoY. OM still -224%. Polygon TOP-HEAVY.",
+            "price": "$38.34",
+            "forward_2m_return": "+21% (to $46.20 May'26)",
+            "signal": "Score irrelevant. Stock bounced on renewed quantum catalysts."
+          }
+        ],
+        "score_vs_returns_correlation": "NEGATIVE. Best return (+179%) at lowest score (43). Worst return (-34%) near second-highest score (48, post-cliff from 61). Score is anti-predictive for this archetype.",
+        "why_framework_fails": [
+          "Revenue base too small — $5M to $65M makes growth rates absurdly high and volatile",
+          "OM at -224% means margins are irrelevant for investment thesis — company is pre-profit by years",
+          "Peak Z-Score collapses whenever revenue hits new highs, which is every quarter — penalty is structural not informational",
+          "Consistency crashes as growth rates are volatile by nature of small-base math",
+          "Stock trades on quantum computing TAM, government contracts, and technology milestones — none captured by SEC filings"
+        ],
+        "lesson": "The fundamental analysis framework has a clear boundary: it does not work for pre-revenue hypergrowth companies where OM < -100% and revenue was near-zero recently. Recognize this archetype early and do NOT attempt to apply composite scoring. Use a different framework (TAM analysis, technology readiness, competitive positioning) for these names."
+      },
+      "PLTR": {
+        "archetype": "margin_expansion",
+        "sub_type": "emerging_compounder",
+        "backtest_period": "Q4'24 to Q1'26",
+        "score_range": {"low": 52, "high": 75, "trend": "rising to A-grade"},
+        "price_range": {"low": "$41.92", "high": "$207.18"},
+        "key_driver": "OM slope accelerating from +2.5 to +3.43 pp/qtr while revenue growth also accelerating",
+        "margin_profile": {
+          "om_slope": "+3.43 pp/qtr and ACCELERATING",
+          "om_level": "~6% to ~49% (massive expansion)",
+          "gm_slope": "+0.33 pp/qtr",
+          "gm_level": "67.1%",
+          "revenue_r2": 0.72,
+          "revenue_trend": "+3.8 pp/qtr (accelerating)"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q4'24",
+            "score": 64,
+            "event": "Revenue accelerating. OM at ~6%. Growth Positivity 0.48. Polygon MODERATE.",
+            "price": "$41.92",
+            "forward_3m_return": "+100%",
+            "signal": "ENTRY — OM slope strong and accelerating. Revenue reaccelerating."
+          },
+          {
+            "quarter": "Q2'25",
+            "score": 52,
+            "event": "Score dipped -11pts. Revenue deceleration briefly detected. Growth Positivity 0.43.",
+            "price": "$116.20",
+            "forward_3m_return": "+33%",
+            "signal": "Quality deceleration dip — score was wrong. OM slope still accelerating."
+          },
+          {
+            "quarter": "Q1'26",
+            "score": 73,
+            "event": "Highest score in database. Growth Positivity 1.00, No Decel 1.00. OM slope +3.43pp. Revenue +82% YoY.",
+            "price": "$135.26",
+            "forward_return": "TBD",
+            "signal": "HOLD — R10 applies. OM slope still accelerating. Trim when it decelerates."
+          }
+        ],
+        "unique_features": [
+          "Highest composite score (73 [A]) of any ticker in the database",
+          "Both OM slope AND revenue growth are accelerating simultaneously — rare combination",
+          "Consistency 0.86 — second highest after MSFT",
+          "Revenue R²=0.72 with accelerating trend (+3.8 pp/qtr) — growth is getting stronger, not weaker"
+        ],
+        "lesson": "PLTR represents the best possible outcome of a margin expansion story: OM slope accelerating while revenue also accelerates. Score 73 [A] is the highest in the database. R10 (OM Slope Acceleration) is the primary signal — hold while slope is rising. The Q2'25 score dip to 52 was a quality deceleration false alarm (R4 pattern)."
+      },
+      "MSFT": {
+        "archetype": "quality_deceleration",
+        "sub_type": "quality_compounder",
+        "backtest_period": "Q4'24 to Q1'26",
+        "score_range": {"low": 45, "high": 68, "trend": "V-shaped recovery"},
+        "price_range": {"low": "$405.63", "high": "$521.08"},
+        "key_driver": "Stable high margins (OM 40.5%) with slowly accelerating OM slope and revenue reacceleration",
+        "margin_profile": {
+          "om_slope": "+0.32 pp/qtr (slowly accelerating)",
+          "om_level": "40.5%",
+          "gm_slope": "-0.02 pp/qtr (flat)",
+          "gm_level": "67.6%"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q2'25",
+            "score": 45,
+            "event": "Score dipped from 58 to 45. No Deceleration dropped. Revenue growth briefly decelerated.",
+            "price": "$422.17",
+            "forward_3m_return": "+23%",
+            "signal": "Quality deceleration dip — R4 applied. OM stable at 40%+."
+          },
+          {
+            "quarter": "Q1'26",
+            "score": 68,
+            "event": "Score recovered to 68 [B]. No Deceleration back to 1.00. Revenue reaccelerating.",
+            "price": "$417.42",
+            "forward_return": "TBD",
+            "signal": "HOLD — compounder with stable margins and reaccelerating growth."
+          }
+        ],
+        "lesson": "MSFT's V-shaped score recovery (59→45→68) confirms the R4 pattern for quality compounders. The score dip at Q2'25 was a buy at $422 — stock went to $521 (+23%). At current $417, stock is below the Q2'25 buy level despite fundamentally stronger metrics (score 68 vs 45). Potential setup for another R4-like entry."
+      },
+      "CRWD_full": {
+        "archetype": "quality_deceleration",
+        "sub_type": "saas_margin_inflection",
+        "backtest_period": "Q4'24 to Q1'26",
+        "score_range": {"low": 38, "high": 58, "trend": "declining"},
+        "price_range": {"low": "$303.13", "high": "$616.88"},
+        "key_driver": "SaaS revenue deceleration (32%→23%) with OM crossing positive at +2.4%",
+        "margin_profile": {
+          "om_slope_start": "+0.85 pp/qtr at Q4'24",
+          "om_slope_latest": "+0.33 pp/qtr at Q1'26",
+          "om_slope_trend": "Decelerating but still positive",
+          "om_level": "-4.7% to +2.4% (just crossed positive)",
+          "gm_level": "76.2%",
+          "gm_slope": "+0.09 pp/qtr (stable)"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q4'24",
+            "score": 58,
+            "event": "Pre-Falcon incident recovery. OM slope +0.85pp. Revenue still decelerating consistently.",
+            "price": "$303.13",
+            "forward_3m_return": "+31%",
+            "signal": "ENTRY — OM slope positive, margins about to cross positive."
+          },
+          {
+            "quarter": "Q3'25",
+            "score": 38,
+            "event": "Score bottom. No Deceleration 0.00. Revenue decel persistent. OM slope +0.33pp.",
+            "price": "$446.66",
+            "forward_3m_return": "-2%",
+            "signal": "Score bottom but OM still positive. R4 potential."
+          },
+          {
+            "quarter": "Q1'26",
+            "score": 40,
+            "event": "OM at +2.4% (crossed positive). GM 76.2%. Revenue R²=0.91. No Decel 0.00.",
+            "price": "$616.88",
+            "forward_return": "TBD",
+            "signal": "R2 (margin inflection) + R4 (quality decel). OM just crossed positive at SaaS-grade GM."
+          }
+        ],
+        "dual_signal": "R2 (Margin Inflection Entry) and R4 (Quality Decel Contrarian Buy) are both firing simultaneously. This is the first ticker to trigger both rules at once.",
+        "lesson": "CRWD shows that SaaS revenue deceleration is natural at scale and the score penalizes it unfairly. At 76% GM, even small OM improvement is structurally significant. The R2+R4 dual signal is new — margin inflection in a quality decelerator. Updates CRWD from single-snapshot to full 6-quarter backtest."
+      },
+      "AVGO": {
+        "archetype": "quality_deceleration",
+        "backtest_period": "Q4'24 to Q1'26",
+        "score_range": {"low": 38, "high": 58, "trend": "declining"},
+        "price_range": {"low": "$166.61", "high": "$421.28"},
+        "key_driver": "Post-VMware revenue normalization with OM slope fading to near-zero",
+        "margin_profile": {
+          "om_slope_peak": "+0.88 pp/qtr at Q4'24",
+          "om_slope_latest": "+0.04 pp/qtr at Q1'26",
+          "om_slope_trend": "Sharply decelerating toward zero",
+          "om_level": "31.8% to 41.4%",
+          "gm_level": "69.3%",
+          "gm_slope": "+0.18 pp/qtr (decelerating from +0.52)"
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q2'25",
+            "score": 58,
+            "event": "Peak score. OM slope still at +0.88. No Decel 1.00. Revenue accelerating.",
+            "price": "$195.74",
+            "forward_3m_return": "+47%",
+            "signal": "Best fundamental setup coincided with good returns."
+          },
+          {
+            "quarter": "Q1'26",
+            "score": 38,
+            "event": "Score crashed -20pts from peak. OM slope collapsed to +0.04. No Decel 0.00.",
+            "price": "$411.07",
+            "forward_return": "TBD",
+            "signal": "R3 (OM Slope Peak Trim). OM slope has effectively flatlined after peaking."
+          }
+        ],
+        "lesson": "AVGO confirms R3 — OM slope peaked at +0.88 then collapsed to +0.04 while the stock appreciated +147%. The trim signal was the OM slope deceleration, not the score drop. Maintains high absolute margins (41.4% OM, 69.3% GM) so not a value trap — just a decelerating growth story where best returns are behind. Could trigger R4 if OM slope re-accelerates."
+      },
+      "RKLB": {
+        "archetype": "pre_profit_ambiguous",
+        "backtest_period": "Q4'24 to Q1'26",
+        "score_range": {"low": 35, "high": 67, "trend": "peaked then crashed"},
+        "price_range": {"low": "$11.42", "high": "$127.31"},
+        "key_driver": "Narrative-driven space/defense stock with positive GM trend but deeply negative OM",
+        "margin_profile": {
+          "om_slope": "+15.00 pp/qtr (from -62.7% depth — RDW/IONQ hybrid)",
+          "om_level": "-24.3% to -62.7% (deeply negative)",
+          "gm_slope": "+4.54 pp/qtr (strong)",
+          "gm_level": "42.7%",
+          "revenue_r2": 0.22,
+          "revenue_cv": 1.99
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q2'25",
+            "score": 67,
+            "event": "Peak score. FULL PENTAGON. No Decel 1.00. GM improving. Revenue +60% YoY.",
+            "price": "$22.12",
+            "forward_3m_return": "+103%",
+            "signal": "Peak fundamental setup. But stock continued to 5x from here despite score crash."
+          },
+          {
+            "quarter": "Q1'26",
+            "score": 35,
+            "event": "Score crashed -32pts from peak. No Decel 0.00. Revenue decel detected. OM deepening.",
+            "price": "$127.31",
+            "forward_return": "TBD",
+            "signal": "WATCH — score crash at price extreme. R8 applies. GM at 42.7% is the bull case."
+          }
+        ],
+        "comparison_to_rdw": "Nearly identical score arc (RDW: 42→64→42, RKLB: 44→67→35). Both had peak score early, then crashed. Both deeply negative OM. RKLB has better GM (42.7% vs RDW's volatile -31% to 27%). Stock disconnected from fundamentals even more than RDW.",
+        "lesson": "RKLB confirms the RDW pattern — pre-profit ambiguous companies with lumpy revenue (R²=0.22) generate score arcs that are unreliable for timing. The peak score of 67 was actually a reasonable entry but the 35 at $127 is a danger signal. GM trend is the one reliable metric. Framework partially applies but stock is heavily narrative-driven (space/defense)."
+      },
+      "HUT": {
+        "archetype": "crypto_commodity_proxy",
+        "backtest_period": "Q4'24 to Q1'26",
+        "score_range": {"low": 40, "high": 60, "trend": "oscillating"},
+        "price_range": {"low": "$13.51", "high": "$93.31"},
+        "key_driver": "NONE (fundamental) — entirely Bitcoin-price correlated",
+        "margin_profile": {
+          "om_slope_flip": "+87.25 pp/qtr at Q4'24 → -35.48 pp/qtr at Q1'26",
+          "om_level_range": "-557% to +576% (swings with Bitcoin)",
+          "revenue_cv": 0.98
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q1'25",
+            "score": 60,
+            "event": "Peak score. Bitcoin rally inflated margins. OM at peak. Growth Positivity 1.0.",
+            "price": "$21.64",
+            "forward_3m_return": "-37%",
+            "signal": "FALSE SIGNAL — score improvement was Bitcoin-driven, not operational."
+          },
+          {
+            "quarter": "Q1'26",
+            "score": 50,
+            "event": "OM slope flipped to -35pp. OM at -557%. Revenue still growing but margins collapsed.",
+            "price": "$93.31",
+            "forward_return": "TBD",
+            "signal": "EXCLUDE — fundamental framework inapplicable. Use Bitcoin price outlook."
+          }
+        ],
+        "lesson": "HUT establishes a new archetype: crypto/commodity proxy. OM swings of 1,133pp (from +576% to -557%) make fundamental trend analysis meaningless. The framework would have said AVOID at Q1'26 (negative OM slope) while the stock 4x'd on Bitcoin. Confirms the need for R9-style exclusion for commodity-proxy companies."
+      },
+      "IREN": {
+        "archetype": "value_trap_cash_burner",
+        "backtest_period": "Q4'25 to Q1'26 (limited — only 2 snapshots, 7 quarters data)",
+        "score_range": {"low": 28, "high": 32, "trend": "declining"},
+        "price_range": {"low": "$6.37", "high": "$67.75"},
+        "key_driver": "NONE — OM slope deeply negative, margins worsening despite revenue growth",
+        "margin_profile": {
+          "om_slope": "-15.14 pp/qtr (negative)",
+          "om_level": "-127% to -176% (worsening)",
+          "growth_positivity": 0.00
+        },
+        "critical_quarters": [
+          {
+            "quarter": "Q1'26",
+            "score": 28,
+            "event": "Score 28 [D]. OM -176%. OM slope -15pp. Growth Positivity 0.00. Consistency 0.22.",
+            "price": "$47.74",
+            "forward_return": "TBD",
+            "signal": "AVOID — R1 (Value Trap). Negative OM slope + deeply negative OM + no growth positivity."
+          }
+        ],
+        "data_limitations": "Only 7 quarters of SEC data. Limited backtest depth (2 snapshots). Stock traded on AI infrastructure narrative (7x from $6 to $68 in 6 months) with zero fundamental support.",
+        "lesson": "IREN triggers R1 (Value Trap) with limited data. OM slope -15pp, OM -176%, Growth Positivity 0.00. Despite a 7x stock move on AI narrative, fundamentals say AVOID. Reinforces that narrative-driven stocks with negative OM slope should be approached with extreme caution when the narrative fades."
+      }
+    }
+  },
+
+  "quantitative_rules": {
+    "description": "Hard rules derived from backtest data. These are NOT theoretical — each was observed in at least 2 tickers.",
+    "rules": [
+      {
+        "rule_id": "R1",
+        "name": "Value Trap Detector",
+        "condition": "Growth Positivity >= 0.8 AND OM slope < 0 for 3+ quarters AND OM level < -30%",
+        "action": "AVOID",
+        "confidence": "high",
+        "evidence": "FCEL: 10/10 quarters matched, avg 3m return = -23%. IREN: OM slope -15pp, OM -176%, score 28 [D] — classic R1 profile despite 7x stock move on narrative."
+      },
+      {
+        "rule_id": "R2",
+        "name": "Margin Inflection Entry",
+        "condition": "OM level crosses from negative to positive AND OM slope > +1.0 pp/qtr",
+        "action": "BUY",
+        "confidence": "high",
+        "evidence": "CVNA Q4'23: OM crossed -1.6% -> +4.4% with +1.6pp slope, returned +181% in 3m. RELY Q3'25: OM crossed ~-3% -> +2% with +1.0pp slope, score jumped +17pts to 54."
+      },
+      {
+        "rule_id": "R3",
+        "name": "OM Slope Peak Trim",
+        "condition": "OM slope current quarter < OM slope 2 quarters ago by >0.3pp AND stock has appreciated >50% from entry",
+        "action": "TRIM (reduce position by 30-50%)",
+        "confidence": "medium-high",
+        "evidence": "CVNA: OM slope peaked at +2.1, decelerated to +1.6, forward 3m went from +67% to -8%. RDW: OM slope peaked at +4.2, decelerated to +1.0, preceded -52% drawdown."
+      },
+      {
+        "rule_id": "R4",
+        "name": "Quality Deceleration Contrarian Buy",
+        "condition": "OM level > 40% AND OM slope > 0 AND composite score dropped >15 pts in 1 quarter",
+        "action": "BUY (the score is wrong — quality business oversold)",
+        "confidence": "medium",
+        "evidence": "NVDA Q1'25: Score -21pts, OM at 61% with +2.1pp slope, returned +20% in 3m, +53% in 6m. MSFT Q2'25: Score -13pts to 45, OM at 40%+, returned +23% in 3m. CRWD Q3'25: Score 38 [D], OM just crossing positive at 76% GM, R2+R4 dual signal."
+      },
+      {
+        "rule_id": "R5",
+        "name": "Revenue Inflection + OM Confirmation",
+        "condition": "Revenue YoY turns positive after 2+ negative quarters AND OM slope is positive",
+        "action": "BUY (turnaround confirmed)",
+        "confidence": "medium-high",
+        "evidence": "AAOI Q2'24: Rev turned +4%, OM data limited but improving, returned +135% in 3m"
+      },
+      {
+        "rule_id": "R6",
+        "name": "Revenue Inflection WITHOUT OM Confirmation",
+        "condition": "Revenue YoY turns positive after decline BUT OM slope is negative or flat",
+        "action": "AVOID — likely FCEL pattern not AAOI pattern",
+        "confidence": "medium",
+        "evidence": "FCEL had multiple revenue growth quarters (Q4'24 +120%, Q3'25 +97%) but OM slope was always negative. Every entry was a trap."
+      },
+      {
+        "rule_id": "R7",
+        "name": "Score Peak ≠ Price Peak",
+        "condition": "Composite score reaches local maximum",
+        "action": "NOT a sell signal — score peaks often precede further price appreciation. Not actionable alone.",
+        "confidence": "high",
+        "evidence": "NVDA peaked at score 59, stock continued from $115 to $182. RDW peaked at score 64 at $4, stock went to $24. AAOI's best returns came when score was lowest. IONQ peaked at 61 [B], stock went from $38 to $63. RELY's best 3m return (+33%) came at score 36 [D]."
+      },
+      {
+        "rule_id": "R8",
+        "name": "Pre-Profit Confirmation Gate",
+        "condition": "OM level < -30% AND OM slope > 0 AND GM volatile (>10pp quarter swings)",
+        "action": "WATCH — do not enter until GM stabilizes >20% for 2+ consecutive quarters AND OM slope re-accelerates",
+        "confidence": "medium",
+        "evidence": "RDW: GM swung from -31% to +27%, OM slope decelerated from +4.2 to +1.0. Early entry at $4 returned +500%, but entry at $24 returned -52%. Timing is everything and requires confirmation."
+      },
+      {
+        "rule_id": "R9",
+        "name": "Pre-Revenue Exclusion Zone",
+        "condition": "OM level < -100% AND revenue base < $50M/qtr AND OM slope > +50 pp/qtr",
+        "action": "EXCLUDE from fundamental framework. Score is anti-predictive. Use TAM/narrative analysis instead.",
+        "confidence": "high",
+        "evidence": "IONQ: Score 43-61 range, returns -34% to +179% with NEGATIVE score-return correlation. Best return at lowest score, worst return after score cliff. OM slope of +205pp is mathematically large but meaningless at -224% OM depth."
+      },
+      {
+        "rule_id": "R10",
+        "name": "OM Slope Acceleration = Extended Runway",
+        "condition": "OM slope is increasing quarter-over-quarter for 3+ quarters AND OM level has crossed or is approaching positive",
+        "action": "HOLD/ADD — margin expansion phase has not peaked. Trim signal (R3) does not apply while slope is accelerating.",
+        "confidence": "medium-high",
+        "evidence": "RELY: OM slope accelerated from +0.30 to +1.28 pp/qtr over 6 quarters while OM crossed from -6.8% to +11.1%. PLTR: OM slope accelerated to +3.43 pp/qtr with score reaching 73 [A] — strongest R10 signal in database. Contrast with CVNA/AVGO where slope peaked then decelerated — returns compressed after peak."
+      },
+      {
+        "rule_id": "R11",
+        "name": "Consistency Trend as Quality Filter",
+        "condition": "Consistency score rising for 4+ consecutive snapshots AND revenue R² > 0.60 AND CV < 0.25",
+        "action": "QUALITY CONFIRMATION — revenue base is structurally predictable. Higher confidence in OM slope signals.",
+        "confidence": "medium",
+        "evidence": "RELY: Consistency rose 0.54→0.69 over 6 snapshots (R²=0.66, CV=0.21). This was the most reliable revenue grower in the database. Contrast with RDW (consistency volatile, GM swings ±30pp) where signals were unreliable and returns were binary."
+      },
+      {
+        "rule_id": "R12",
+        "name": "Commodity Proxy Exclusion",
+        "condition": "Operating margin swings >100pp between quarters AND revenue CV > 0.90 AND business model is commodity-dependent (mining, Bitcoin)",
+        "action": "EXCLUDE from fundamental framework. Use commodity price outlook instead.",
+        "confidence": "high",
+        "evidence": "HUT: OM swung from +576% to -557% with Bitcoin price. Score oscillated 40-60. Framework would have said AVOID while stock 4x'd. IREN partially applies — AI infrastructure + Bitcoin mining hybrid with OM slope -15pp."
+      },
+      {
+        "rule_id": "R13",
+        "name": "Dual Signal Convergence (R2+R4)",
+        "condition": "OM crosses positive (R2) AND score has dropped >15pts from recent high (R4) AND GM > 70%",
+        "action": "STRONG BUY — two independent buy signals firing simultaneously in a high-quality business",
+        "confidence": "medium-high",
+        "evidence": "CRWD Q1'26: OM crossed to +2.4% (R2), score at 40 down from 58 (R4), GM 76.2%. First instance of dual convergence. PLTR showed a milder version at Q2'25 (score dip to 52 while OM was accelerating). Dual signals should have higher conviction than either alone."
+      },
+      {
+        "rule_id": "R14",
+        "name": "Mean Reversion Contrarian Entry",
+        "condition": "Revenue growth < 10% AND OM slope < 0 AND OM level between -30% and +10% (near-breakeven)",
+        "action": "BUY (contrarian) — beaten-down stock with margins still near breakeven has strongest statistical edge",
+        "confidence": "high",
+        "evidence": "558-observation study: Contrarian stocks (rev<10%, OM slope<0) outperformed momentum (rev>20%, OM slope>1) by +15.7% over 3M, t=2.61, p=0.010. Best returns when OM level is near breakeven (-30% to 0%): adj 3M = +36.0%. Top examples: MXL +310%, LASR +148%, LITE +104%, DIOD, COHU."
+      },
+      {
+        "rule_id": "R15",
+        "name": "Priced-for-Perfection Caution",
+        "condition": "Revenue growth > 30% AND OM slope > +2 pp/qtr",
+        "action": "CAUTION — high growth + strong margin expansion is already priced in. Forward returns adj -4.6%.",
+        "confidence": "high",
+        "evidence": "558-observation study: 44 observations with rev>30% + OM slope>2 had adj 3M return of -4.6%. Tickers: ALAB, CHRD, CRDO, CRGY, CRON, ESPR, KOS, NVDA, OSCR, RSI, S, SEZL, SM. Both growth and margin story already in the price."
+      },
+      {
+        "rule_id": "R16",
+        "name": "Leverage Collapse Discount",
+        "condition": "EBITDA leverage collapse flag = True (3+ consecutive quarters lagging revenue)",
+        "action": "REDUCE conviction on any other signal. Stocks with leverage collapse underperform by ~9% over 3M (p=0.017). Effect strongest in low-score names.",
+        "confidence": "high",
+        "evidence": "558-observation study: Collapse flag +15.5% vs Clean +24.6% raw 3M return. By score: low score collapse=+16.5% vs clean=+32.0%. Mid score collapse=+13.0% vs clean=+21.0%. Only binary flag with statistical significance."
+      },
+      {
+        "rule_id": "R17",
+        "name": "Score Delta Momentum",
+        "condition": "Composite score increased > +10 points from previous quarter",
+        "action": "FAVORABLE — large score improvements have 94% raw win rate over 3M and +40% raw return",
+        "confidence": "medium-high",
+        "evidence": "558-observation study: Big rise (>+10 delta) had 94% win rate (n=33, +40.0% raw 3M). After market adjustment effect is more modest but still positive. Score CHANGES are more predictive than score LEVELS."
+      }
+    ]
+  }
+}

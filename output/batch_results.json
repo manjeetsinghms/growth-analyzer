@@ -1,0 +1,716 @@
+[
+  {
+    "ticker": "SIMO",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 12.7
+  },
+  {
+    "ticker": "AMD",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "MU",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "TTMI",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "LQDA",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "SNDK",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "MTSI",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "MRVL",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "SANM",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "ARW",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "KLIC",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "BTSG",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  13Q window  |  Score: 48 [C]",
+    "time": 13.9
+  },
+  {
+    "ticker": "MCHP",
+    "mode": "backtest-6",
+    "score_line": "[Q4'25]  20Q window  |  Score: 32 [D]",
+    "time": 15.8
+  },
+  {
+    "ticker": "AVT",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 38 [D]",
+    "time": 15.2
+  },
+  {
+    "ticker": "LSCC",
+    "mode": "backtest-6",
+    "score_line": "[Q2'26]  20Q window  |  Score: 41 [C]",
+    "time": 15.3
+  },
+  {
+    "ticker": "ASX",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 12.4
+  },
+  {
+    "ticker": "DELL",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 37 [D]",
+    "time": 18.7
+  },
+  {
+    "ticker": "RELY",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 54 [C]",
+    "time": 14.8
+  },
+  {
+    "ticker": "FLYW",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 45 [C]",
+    "time": 15.8
+  },
+  {
+    "ticker": "ADI",
+    "mode": "backtest-6",
+    "score_line": "[Q2'26]  20Q window  |  Score: 39 [D]",
+    "time": 17.5
+  },
+  {
+    "ticker": "CIEN",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 42 [C]",
+    "time": 15.3
+  },
+  {
+    "ticker": "SM",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 22 [F]",
+    "time": 17.0
+  },
+  {
+    "ticker": "AMKR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 41 [C]",
+    "time": 22.0
+  },
+  {
+    "ticker": "COHR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 30 [D]",
+    "time": 17.8
+  },
+  {
+    "ticker": "LFST",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 69 [B]",
+    "time": 16.3
+  },
+  {
+    "ticker": "STM",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 14.0
+  },
+  {
+    "ticker": "ACMR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 52 [C]",
+    "time": 17.4
+  },
+  {
+    "ticker": "ESPR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 40 [D]",
+    "time": 15.5
+  },
+  {
+    "ticker": "KNSA",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 39 [D]",
+    "time": 14.9
+  },
+  {
+    "ticker": "NBIX",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 62 [B]",
+    "time": 15.9
+  },
+  {
+    "ticker": "DIOD",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 50 [C]",
+    "time": 17.9
+  },
+  {
+    "ticker": "MPWR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 43 [C]",
+    "time": 16.8
+  },
+  {
+    "ticker": "VIST",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.3
+  },
+  {
+    "ticker": "PDFS",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 46 [C]",
+    "time": 16.0
+  },
+  {
+    "ticker": "NVDA",
+    "mode": "backtest-6",
+    "score_line": "[Q2'26]  20Q window  |  Score: 45 [C]",
+    "time": 15.3
+  },
+  {
+    "ticker": "ROKU",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 26 [D]",
+    "time": 15.3
+  },
+  {
+    "ticker": "CSTM",
+    "mode": "backtest-2",
+    "score_line": "[Q1'26]  9Q window  |  Score: 59 [B]",
+    "time": 14.6
+  },
+  {
+    "ticker": "MRX",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.9
+  },
+  {
+    "ticker": "NEXA",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.9
+  },
+  {
+    "ticker": "SNEX",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 49 [C]",
+    "time": 16.2
+  },
+  {
+    "ticker": "AVGO",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 38 [D]",
+    "time": 15.0
+  },
+  {
+    "ticker": "NESR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 42 [C]",
+    "time": 15.9
+  },
+  {
+    "ticker": "WBI",
+    "mode": "plain",
+    "score_line": "",
+    "time": 18.2
+  },
+  {
+    "ticker": "CRDO",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 44 [C]",
+    "time": 15.3
+  },
+  {
+    "ticker": "B",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.3
+  },
+  {
+    "ticker": "PAAS",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 12.2
+  },
+  {
+    "ticker": "RERE",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.2
+  },
+  {
+    "ticker": "STRL",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 58 [B]",
+    "time": 16.0
+  },
+  {
+    "ticker": "STX",
+    "mode": "backtest-6",
+    "score_line": "[Q2'26]  20Q window  |  Score: 38 [D]",
+    "time": 15.4
+  },
+  {
+    "ticker": "ARM",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "ALAB",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  13Q window  |  Score: 44 [C]",
+    "time": 14.5
+  },
+  {
+    "ticker": "WDC",
+    "mode": "backtest-6",
+    "score_line": "[Q2'26]  20Q window  |  Score: 42 [C]",
+    "time": 18.3
+  },
+  {
+    "ticker": "RSI",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 56 [B]",
+    "time": 15.4
+  },
+  {
+    "ticker": "AAON",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 44 [C]",
+    "time": 16.0
+  },
+  {
+    "ticker": "PWR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 73 [A]",
+    "time": 15.6
+  },
+  {
+    "ticker": "COCO",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 60 [B]",
+    "time": 15.2
+  },
+  {
+    "ticker": "SEZL",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 52 [C]",
+    "time": 17.7
+  },
+  {
+    "ticker": "GLW",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 49 [C]",
+    "time": 17.6
+  },
+  {
+    "ticker": "AMSC",
+    "mode": "backtest-6",
+    "score_line": "[Q4'25]  20Q window  |  Score: 50 [C]",
+    "time": 16.5
+  },
+  {
+    "ticker": "NVT",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 54 [C]",
+    "time": 16.2
+  },
+  {
+    "ticker": "MTZ",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 57 [B]",
+    "time": 16.5
+  },
+  {
+    "ticker": "VG",
+    "mode": "backtest-2",
+    "score_line": "[Q1'26]  9Q window  |  Score: 41 [C]",
+    "time": 15.0
+  },
+  {
+    "ticker": "KEYS",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 22 [F]",
+    "time": 18.4
+  },
+  {
+    "ticker": "GOOGL",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 70 [B]",
+    "time": 17.2
+  },
+  {
+    "ticker": "SEI",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 47 [C]",
+    "time": 15.6
+  },
+  {
+    "ticker": "GOOG",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 70 [B]",
+    "time": 15.9
+  },
+  {
+    "ticker": "CGNX",
+    "mode": "backtest-6",
+    "score_line": "[Q2'26]  20Q window  |  Score: 39 [D]",
+    "time": 16.1
+  },
+  {
+    "ticker": "NUE",
+    "mode": "backtest-6",
+    "score_line": "[Q2'26]  20Q window  |  Score: 53 [C]",
+    "time": 16.8
+  },
+  {
+    "ticker": "SUN",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 54 [C]",
+    "time": 16.7
+  },
+  {
+    "ticker": "LITE",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 37 [D]",
+    "time": 16.1
+  },
+  {
+    "ticker": "CAT",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 53 [C]",
+    "time": 16.4
+  },
+  {
+    "ticker": "MXL",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 42 [C]",
+    "time": 15.9
+  },
+  {
+    "ticker": "AMBQ",
+    "mode": "backtest-2",
+    "score_line": "[Q1'26]  7Q window  |  Score: 40 [C]",
+    "time": 12.6
+  },
+  {
+    "ticker": "AIP",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 38 [D]",
+    "time": 17.5
+  },
+  {
+    "ticker": "OSCR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 45 [C]",
+    "time": 16.4
+  },
+  {
+    "ticker": "BRCC",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 58 [B]",
+    "time": 14.9
+  },
+  {
+    "ticker": "WEST",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  19Q window  |  Score: 47 [C]",
+    "time": 14.5
+  },
+  {
+    "ticker": "SEDG",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "XMTR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 51 [C]",
+    "time": 15.6
+  },
+  {
+    "ticker": "AMN",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 33 [D]",
+    "time": 17.0
+  },
+  {
+    "ticker": "VIAV",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 42 [C]",
+    "time": 17.3
+  },
+  {
+    "ticker": "TE",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  13Q window  |  Score: 42 [C]",
+    "time": 13.7
+  },
+  {
+    "ticker": "PTRN",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 16.2
+  },
+  {
+    "ticker": "CERS",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 31 [D]",
+    "time": 14.8
+  },
+  {
+    "ticker": "LINC",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 49 [C]",
+    "time": 15.3
+  },
+  {
+    "ticker": "PLUG",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 34 [D]",
+    "time": 16.4
+  },
+  {
+    "ticker": "KOS",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 22 [F]",
+    "time": 15.4
+  },
+  {
+    "ticker": "CMBT",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.5
+  },
+  {
+    "ticker": "COHU",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 39 [D]",
+    "time": 15.3
+  },
+  {
+    "ticker": "CRGY",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 45 [C]",
+    "time": 21.4
+  },
+  {
+    "ticker": "STAA",
+    "mode": "backtest-6",
+    "score_line": "[Q2'26]  20Q window  |  Score: 34 [D]",
+    "time": 17.8
+  },
+  {
+    "ticker": "FN",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 69 [B]",
+    "time": 17.5
+  },
+  {
+    "ticker": "CHRD",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 32 [D]",
+    "time": 15.9
+  },
+  {
+    "ticker": "SRTA",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 26 [D]",
+    "time": 15.6
+  },
+  {
+    "ticker": "AMBA",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 28 [D]",
+    "time": 16.5
+  },
+  {
+    "ticker": "FSLR",
+    "mode": "already_done",
+    "score_line": "",
+    "time": 0
+  },
+  {
+    "ticker": "ALGM",
+    "mode": "backtest-6",
+    "score_line": "[Q4'25]  20Q window  |  Score: 43 [C]",
+    "time": 16.8
+  },
+  {
+    "ticker": "S",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 48 [C]",
+    "time": 17.0
+  },
+  {
+    "ticker": "SVCO",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  13Q window  |  Score: 37 [D]",
+    "time": 15.4
+  },
+  {
+    "ticker": "TTWO",
+    "mode": "backtest-6",
+    "score_line": "[Q4'25]  20Q window  |  Score: 36 [D]",
+    "time": 15.6
+  },
+  {
+    "ticker": "SU",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 17.3
+  },
+  {
+    "ticker": "VNET",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 12.7
+  },
+  {
+    "ticker": "WELL",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 46 [C]",
+    "time": 14.4
+  },
+  {
+    "ticker": "TOI",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 41 [C]",
+    "time": 15.8
+  },
+  {
+    "ticker": "TRMD",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.6
+  },
+  {
+    "ticker": "LASR",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 34 [D]",
+    "time": 16.8
+  },
+  {
+    "ticker": "CVI",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 24 [F]",
+    "time": 17.5
+  },
+  {
+    "ticker": "SVM",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.8
+  },
+  {
+    "ticker": "TECK",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.2
+  },
+  {
+    "ticker": "CRON",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 40 [D]",
+    "time": 17.4
+  },
+  {
+    "ticker": "ERO",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.4
+  },
+  {
+    "ticker": "CDNA",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 41 [C]",
+    "time": 15.8
+  },
+  {
+    "ticker": "CWAN",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 45 [C]",
+    "time": 17.6
+  },
+  {
+    "ticker": "RNST",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 17.6
+  },
+  {
+    "ticker": "BVN",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 13.5
+  },
+  {
+    "ticker": "BUSE",
+    "mode": "backtest-6",
+    "score_line": "[Q1'26]  20Q window  |  Score: 61 [B]",
+    "time": 24.5
+  },
+  {
+    "ticker": "TNK",
+    "mode": "backtest-6",
+    "score_line": "[Q3'21]  17Q window  |  Score: 40 [D]",
+    "time": 15.5
+  },
+  {
+    "ticker": "SCZM",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 14.1
+  },
+  {
+    "ticker": "EXK",
+    "mode": "FAILED",
+    "score_line": "No SEC data",
+    "time": 16.0
+  }
+]

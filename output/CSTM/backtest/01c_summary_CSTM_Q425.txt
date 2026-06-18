@@ -1,0 +1,31 @@
+========================================================================
+  TICKER SUMMARY: CSTM  |  Q4'25  |  8 quarters
+  Generated: 2026-05-20  |  Score: 59/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.62 pp/qtr  (ACCELERATING)
+  OM Level:     7.5%
+  Rev Growth:   +15.6% avg YoY  (R2=0.97, CV=0.67)
+  EPS Growth:   +207.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.62  [######....]  (30%)
+  Growth Positivity      0.76  [#######...]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.54  [#####.....]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

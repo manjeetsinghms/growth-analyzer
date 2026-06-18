@@ -1,0 +1,57 @@
+========================================================================
+  TICKER SUMMARY: NVDA  |  Q2'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 45/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +2.47 pp/qtr  (ACCELERATING)
+  OM Level:     65.6%
+  GM Level:     74.9%  (slope: +0.82 pp/qtr)
+  Rev Growth:   +89.2% avg YoY  (R2=0.04, CV=1.00)
+  EPS Growth:   -5.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.53  [#####.....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.21  [##........]  (15%)
+  Cyclicality            0.40  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R10 - OM slope still strongly accelerating. HOLD/ADD.
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R4   BUY          Quality decel: OM 66% + slope +2.47pp but score 45
+  R10  HOLD/ADD     OM slope +2.47pp with OM at 65.6% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [PASS] GM Improving 1-2%/yr:      +3.1pp/yr
+  [PASS] FCF Conversion >= 80%:     102%
+  [FAIL] Op Leverage Factor > 1.5x: 1.12x
+  [FAIL] ROIC Rebounding:           67.2% (was 88.3%)
+  [FAIL] DSO Trending Down:         45 days
+  [PASS] WC Turnover Rebounding:    0.8x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +85.2% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression:      GM slope +0.82, OM slope +2.47
+  >> Key Factors: 2/5 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

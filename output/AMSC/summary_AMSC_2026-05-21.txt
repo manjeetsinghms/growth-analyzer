@@ -1,0 +1,56 @@
+========================================================================
+  TICKER SUMMARY: AMSC  |  Q4'25  |  20 quarters
+  Generated: 2026-05-21  |  Score: 50/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +2.04 pp/qtr  (ACCELERATING)
+  OM Level:     4.5%
+  GM Level:     30.7%  (slope: +1.24 pp/qtr)
+  Rev Growth:   +25.9% avg YoY  (R2=0.30, CV=1.43)
+  EPS Growth:   +210.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.33  [###.......]  (30%)
+  Growth Positivity      0.93  [#########.]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.32  [###.......]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +2.04pp with OM at 4.5% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [PASS] GM Improving 1-2%/yr:      +2.9pp/yr
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [PASS] Op Leverage Factor > 1.5x: 15.36x
+  [PASS] ROIC Rebounding:           2.7% (was -3.3%)
+  [FAIL] DSO Trending Down:         76 days
+  [FAIL] WC Turnover Rebounding:    0.4x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest +21.4% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression:      GM slope +1.24, OM slope +2.04
+  >> Key Factors: 3/4 passing | Sell Signals: 1/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

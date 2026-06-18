@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: MRVL  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 29/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.52 pp/qtr  (ACCELERATING)
+  OM Level:     17.2%
+  GM Level:     51.6%  (slope: -0.16 pp/qtr)
+  Rev Growth:   +22.7% avg YoY  (R2=0.01, CV=1.36)
+  EPS Growth:   -149.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.39  [###.......]  (30%)
+  Growth Positivity      0.38  [###.......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.18  [#.........]  (15%)
+  Cyclicality            0.43  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.16 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: TTWO  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 37/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -7.14 pp/qtr  (NEGATIVE)
+  OM Level:     -238.7%
+  GM Level:     50.8%  (slope: -0.41 pp/qtr)
+  Rev Growth:   +15.6% avg YoY  (R2=0.04, CV=1.50)
+  EPS Growth:   -138.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.57  [#####.....]  (30%)
+  Growth Positivity      0.26  [##........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.24  [##........]  (15%)
+  Cyclicality            0.35  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 269pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.41 pp/qtr)
+  ! Op Margin Declining (-7.14 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

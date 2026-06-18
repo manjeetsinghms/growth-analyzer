@@ -1,0 +1,31 @@
+========================================================================
+  TICKER SUMMARY: STX  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 43/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.37 pp/qtr  (POSITIVE)
+  OM Level:     26.4%
+  Rev Growth:   +0.1% avg YoY  (R2=0.34, CV=nan)
+  EPS Growth:   -176.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.17  [#.........]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.70  [#######...]  (15%)
+  Cyclicality            0.49  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

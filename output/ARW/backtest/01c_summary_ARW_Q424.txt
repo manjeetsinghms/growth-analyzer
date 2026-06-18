@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: ARW  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 45/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.01 pp/qtr  (FLAT)
+  OM Level:     2.7%
+  GM Level:     11.0%  (slope: +0.04 pp/qtr)
+  Rev Growth:   +0.7% avg YoY  (R2=0.84, CV=nan)
+  EPS Growth:   +30.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.76  [#######...]  (30%)
+  Growth Positivity      0.51  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.71  [#######...]  (15%)
+  Cyclicality            0.62  [######....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

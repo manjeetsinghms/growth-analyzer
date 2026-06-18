@@ -1,0 +1,56 @@
+========================================================================
+  TICKER SUMMARY: META  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 47/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.67 pp/qtr  (ACCELERATING)
+  OM Level:     40.6%
+  Rev Growth:   +16.3% avg YoY  (R2=0.66, CV=0.73)
+  EPS Growth:   +36.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.65  [######....]  (30%)
+  Growth Positivity      0.77  [#######...]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.32  [###.......]  (15%)
+  Cyclicality            0.39  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Quality Deceleration (NVDA/CRWD/MSFT pattern)
+  Signal: R4 potential - score cliff + rising OM
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R4   BUY          Quality decel: OM 41% + slope +0.67pp but score 47
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [PASS] FCF Conversion >= 80%:     146%
+  [FAIL] Op Leverage Factor > 1.5x: 1.21x
+  [FAIL] ROIC Rebounding:           25.1% (was 33.1%)
+  [PASS] DSO Trending Down:         28 days
+  [PASS] WC Turnover Rebounding:    0.9x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +33.1% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression
+  >> Key Factors: 2/4 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue deceleration stabilize?
+  - Does OM slope stay positive? If yes + score dip = R4 buy.
+
+========================================================================

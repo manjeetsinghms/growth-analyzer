@@ -1,0 +1,30 @@
+========================================================================
+  TICKER SUMMARY: AMBQ  |  Q1'26  |  7 quarters
+  Generated: 2026-05-20  |  Score: 40/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.25 pp/qtr  (POSITIVE)
+  OM Level:     -46.6%
+  GM Level:     43.5%  (slope: +1.59 pp/qtr)
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.44  [####......]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.63  [######....]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Pre-Profit Ambiguous (RDW/RKLB pattern)
+  Signal: WATCH (R8) - wait for GM confirmation
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does GM hold above 20% for 2+ consecutive quarters?
+  - Does OM slope re-accelerate above +2.0 pp/qtr?
+
+========================================================================

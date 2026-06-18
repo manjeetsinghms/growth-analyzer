@@ -1,0 +1,47 @@
+========================================================================
+  TICKER SUMMARY: NFLX  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 56/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.70 pp/qtr  (ACCELERATING)
+  OM Level:     32.3%
+  Rev Growth:   +11.6% avg YoY  (R2=0.69, CV=0.48)
+  EPS Growth:   -447.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.49  [####......]  (30%)
+  Growth Positivity      0.19  [#.........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.68  [######....]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [PASS] FCF Conversion >= 80%:     95% (trending up)
+  [FAIL] Op Leverage Factor > 1.5x: 1.41x
+  [FAIL] ROIC Rebounding:           27.9% (was 52.3%)
+  [N/A]  DSO Trending Down:         no AR data
+  [FAIL] WC Turnover Rebounding:    2.5x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest +16.2% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression
+  >> Key Factors: 1/3 passing | Sell Signals: 1/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

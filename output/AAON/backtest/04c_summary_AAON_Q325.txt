@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: AAON  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 41/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.12 pp/qtr  (NEGATIVE)
+  OM Level:     11.3%
+  GM Level:     27.8%  (slope: +0.25 pp/qtr)
+  Rev Growth:   +28.9% avg YoY  (R2=0.44, CV=0.94)
+  EPS Growth:   -14.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.50  [####......]  (30%)
+  Growth Positivity      0.48  [####......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.72  [#######...]  (15%)
+  Cyclicality            0.52  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Op Margin Declining (-0.12 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

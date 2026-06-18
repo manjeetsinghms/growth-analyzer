@@ -1,0 +1,55 @@
+========================================================================
+  TICKER SUMMARY: ATOM  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 38/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Level:     -57490.9%
+  GM Level:     -1045.5%
+  Rev Growth:   +1185.4% avg YoY  (R2=0.06, CV=3.07)
+  EPS Growth:   -2.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.19  [#.........]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.86  [########..]  (15%)
+  Cyclicality            0.42  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range infpp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [FAIL] GM Improving 1-2%/yr:      -infpp/yr
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [FAIL] Op Leverage Factor > 1.5x: 0.25x
+  [N/A]  ROIC Rebounding:           no equity/debt data
+  [FAIL] DSO Trending Down:         339 days
+  [FAIL] WC Turnover Rebounding:    0.0x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +175.0% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 1Q
+  [CLEAR] Margin Compression
+  >> Key Factors: 0/3 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

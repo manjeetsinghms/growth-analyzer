@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: NUE  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 44/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -1.20 pp/qtr  (NEGATIVE)
+  OM Level:     6.5%
+  GM Level:     8.9%  (slope: -1.41 pp/qtr)
+  Rev Growth:   -1.0% avg YoY  (R2=0.05, CV=nan)
+  EPS Growth:   -4.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.41  [####......]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.68  [######....]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-1.41 pp/qtr)
+  ! Op Margin Declining (-1.20 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

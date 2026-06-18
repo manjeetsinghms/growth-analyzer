@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: CVI  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 33/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.28 pp/qtr  (POSITIVE)
+  OM Level:     26.3%
+  Rev Growth:   +9.7% avg YoY  (R2=0.56, CV=3.91)
+  EPS Growth:   -360.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.32  [###.......]  (30%)
+  Growth Positivity      0.16  [#.........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.59  [#####.....]  (15%)
+  Cyclicality            0.50  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

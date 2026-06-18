@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: AVT  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 56/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.01 pp/qtr  (FLAT)
+  OM Level:     2.4%
+  GM Level:     10.4%  (slope: -0.07 pp/qtr)
+  Rev Growth:   +3.5% avg YoY  (R2=0.55, CV=4.29)
+  EPS Growth:   +47.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.48  [####......]  (30%)
+  Growth Positivity      0.56  [#####.....]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.83  [########..]  (15%)
+  Cyclicality            0.55  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

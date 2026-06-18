@@ -1,0 +1,30 @@
+========================================================================
+  TICKER SUMMARY: TTMI  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 44/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Level:     7.7%
+  GM Level:     20.2%
+  EPS Growth:   +25.9% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.19  [#.........]  (30%)
+  Growth Positivity      0.43  [####......]  (20%)
+  Deceleration           0.75  [#######...]  (20%)
+  Peak Zscore            0.51  [#####.....]  (15%)
+  Cyclicality            0.49  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

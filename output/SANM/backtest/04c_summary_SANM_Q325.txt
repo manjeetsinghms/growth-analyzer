@@ -1,0 +1,32 @@
+========================================================================
+  TICKER SUMMARY: SANM  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 48/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.03 pp/qtr  (POSITIVE)
+  OM Level:     3.7%
+  GM Level:     9.1%  (slope: +0.06 pp/qtr)
+  Rev Growth:   +6.2% avg YoY  (R2=0.14, CV=2.82)
+  EPS Growth:   +13.9% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.14  [#.........]  (30%)
+  Growth Positivity      0.33  [###.......]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.80  [#######...]  (15%)
+  Cyclicality            0.38  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: SANM  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 39/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.01 pp/qtr  (FLAT)
+  OM Level:     2.3%
+  GM Level:     7.6%  (slope: +0.05 pp/qtr)
+  Rev Growth:   +9.8% avg YoY  (R2=0.01, CV=2.21)
+  EPS Growth:   +11.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.20  [##........]  (30%)
+  Growth Positivity      0.36  [###.......]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.40  [####......]  (15%)
+  Cyclicality            0.43  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

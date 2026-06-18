@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: CAT  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 44/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.28 pp/qtr  (POSITIVE)
+  OM Level:     13.9%
+  Rev Growth:   +7.7% avg YoY  (R2=0.28, CV=1.38)
+  EPS Growth:   +17.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.60  [######....]  (30%)
+  Growth Positivity      0.42  [####......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.56  [#####.....]  (15%)
+  Cyclicality            0.44  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

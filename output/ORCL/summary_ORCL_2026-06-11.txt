@@ -1,0 +1,55 @@
+========================================================================
+  TICKER SUMMARY: ORCL  |  Q1'26  |  20 quarters
+  Generated: 2026-06-11  |  Score: 55/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.21 pp/qtr  (POSITIVE)
+  OM Level:     31.8%
+  Rev Growth:   +11.4% avg YoY  (R2=0.00, CV=0.50)
+  EPS Growth:   -0.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.57  [#####.....]  (30%)
+  Growth Positivity      0.19  [#.........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.55  [#####.....]  (15%)
+  Cyclicality            0.39  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [PASS] FCF Conversion >= 80%:     295%
+  [PASS] Op Leverage Factor > 1.5x: 1.95x
+  [N/A]  ROIC Rebounding:           no equity/debt data
+  [FAIL] DSO Trending Down:         57 days
+  [FAIL] WC Turnover Rebounding:    1.2x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest +21.7% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression
+  >> Key Factors: 2/3 passing | Sell Signals: 1/3 triggered
+
+  ROLLING & INSTITUTIONAL METRICS (8Q)
+  ----------------------------------------
+      EPS:  RollYoY=+22.0% | Slope=+4.07%/q | CV=0.296 | Beat=2(71%) | R²=0.261 | Skew=+1.58/+1.87 | BREAK=2023-11-30
+           Season: Q3=1.04→Q2=1.45 | MAE: 4Q=13.9%, 8Q=16.5% (best:4Q)
+  Revenue:  RollYoY=+10.7% | Slope=+1.94%/q | CV=0.086 | Beat=17(100%) | R²=0.749 | Skew=+0.54/+0.15 | BREAK=2023-05-31
+           Season: Q3=1.04→Q2=1.14 | MAE: 4Q=6.2%, 8Q=9.2% (best:4Q)
+  Quality:  COST-DRIVEN  (EPS +22.0% / Rev +10.7%, roll YoY, ratio=2.06x)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

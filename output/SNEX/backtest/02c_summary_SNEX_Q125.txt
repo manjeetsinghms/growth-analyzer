@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: SNEX  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 40/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.01 pp/qtr  (POSITIVE)
+  OM Level:     -0.0%
+  GM Level:     2.6%  (slope: -0.01 pp/qtr)
+  Rev Growth:   +35.4% avg YoY  (R2=0.12, CV=1.02)
+  EPS Growth:   -38.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.44  [####......]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.50  [####......]  (15%)
+  Cyclicality            0.39  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

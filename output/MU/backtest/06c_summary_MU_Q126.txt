@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: MU  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 59/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.06 pp/qtr  (ACCELERATING)
+  OM Level:     67.6%
+  GM Level:     74.4%  (slope: +0.76 pp/qtr)
+  Rev Growth:   +31.7% avg YoY  (R2=0.55, CV=2.11)
+  EPS Growth:   +57.9% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.42  [####......]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.00  [..........]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.06pp with OM at 67.6% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 130pp
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

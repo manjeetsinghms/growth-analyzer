@@ -1,0 +1,56 @@
+========================================================================
+  TICKER SUMMARY: RDW  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 53/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.02 pp/qtr  (ACCELERATING)
+  OM Level:     -71.9%
+  GM Level:     26.6%  (slope: -0.77 pp/qtr)
+  Rev Growth:   +31.2% avg YoY  (R2=0.01, CV=1.00)
+  EPS Growth:   +82.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.43  [####......]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.73  [#######...]  (15%)
+  Cyclicality            0.33  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 249pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.77 pp/qtr)
+  ! EPS Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [FAIL] GM Improving 1-2%/yr:      -8.5pp/yr
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [PASS] Op Leverage Factor > 1.5x: 60.49x
+  [N/A]  ROIC Rebounding:           no equity/debt data
+  [N/A]  DSO Trending Down:         no AR data
+  [N/A]  WC Turnover Rebounding:    no CA/CL data
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +57.9% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [TRIGGERED] Margin Compression:      GM slope -0.77, OM slope +1.02
+  >> Key Factors: 1/2 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

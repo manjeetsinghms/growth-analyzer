@@ -1,0 +1,62 @@
+========================================================================
+  TICKER SUMMARY: CRWD  |  Q2'26  |  20 quarters
+  Generated: 2026-06-11  |  Score: 36/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.31 pp/qtr  (POSITIVE)
+  OM Level:     -2.2%
+  GM Level:     75.3%  (slope: +0.10 pp/qtr)
+  Rev Growth:   +33.5% avg YoY  (R2=0.85, CV=0.35)
+  EPS Growth:   -85.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.53  [#####.....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.54  [#####.....]  (15%)
+  Cyclicality            0.51  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [FAIL] GM Improving 1-2%/yr:      +0.4pp/yr
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [N/A]  Op Leverage Factor > 1.5x: no EBITDA data
+  [FAIL] ROIC Rebounding:           -19.6%
+  [FAIL] DSO Trending Down:         61 days
+  [PASS] WC Turnover Rebounding:    0.6x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +25.6% YoY
+  [N/A]     Leverage Collapse
+  [CLEAR] Margin Compression:      GM slope +0.10, OM slope +0.31
+  >> Key Factors: 0/2 passing | Sell Signals: 0/3 triggered
+
+  ROLLING & INSTITUTIONAL METRICS (8Q)
+  ----------------------------------------
+      EPS:  Slope=-24.43%/q | CV=2.611 | Beat=2(59%) | R²=0.036 | Skew=-0.77/+0.06 | BREAK=2024-07-31
+           Season: Q1=-3.95→Q3=3.13 | MAE: 4Q=161.2%, 8Q=134.1% (best:8Q)
+  Revenue:  RollYoY=+24.4% | Slope=+4.74%/q | CV=0.128 | Beat=17(100%) | R²=0.989 | Skew=-1.09/+1.08 | BREAK=2023-07-31
+           Season: Q4=1.24→Q1=1.25 | MAE: 4Q=15.0%, 8Q=23.6% (best:4Q)
+  Quality:  MARGIN-EROSION  (EPS -24.4% / Rev +24.4%, slope%, ratio=-1.00x)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

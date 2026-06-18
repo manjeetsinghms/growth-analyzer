@@ -1,0 +1,34 @@
+========================================================================
+  TICKER SUMMARY: SEI  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 52/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.52 pp/qtr  (NEGATIVE)
+  OM Level:     23.8%
+  Rev Growth:   +52.4% avg YoY  (R2=0.13, CV=1.53)
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.64  [######....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.75  [#######...]  (20%)
+  Peak Zscore            0.50  [####......]  (15%)
+  Cyclicality            0.44  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Op Margin Declining (-0.52 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: DELL  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 43/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.16 pp/qtr  (POSITIVE)
+  OM Level:     9.0%
+  GM Level:     23.7%  (slope: -0.00 pp/qtr)
+  Rev Growth:   +3.3% avg YoY  (R2=0.15, CV=3.93)
+  EPS Growth:   +79.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.11  [#.........]  (30%)
+  Growth Positivity      0.56  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.85  [########..]  (15%)
+  Cyclicality            0.38  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

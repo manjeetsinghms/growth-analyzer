@@ -1,0 +1,53 @@
+========================================================================
+  TICKER SUMMARY: CRWD  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 40/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.33 pp/qtr  (POSITIVE)
+  OM Level:     1.1%
+  GM Level:     76.1%  (slope: +0.09 pp/qtr)
+  Rev Growth:   +35.7% avg YoY  (R2=0.91, CV=0.37)
+  EPS Growth:   -82.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.54  [#####.....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.43  [####......]  (15%)
+  Cyclicality            0.51  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [FAIL] GM Improving 1-2%/yr:      -0.4pp/yr
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [N/A]  Op Leverage Factor > 1.5x: no EBITDA data
+  [N/A]  ROIC Rebounding:           no equity/debt data
+  [FAIL] DSO Trending Down:         95 days
+  [FAIL] WC Turnover Rebounding:    0.4x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest +23.3% YoY
+  [N/A]     Leverage Collapse
+  [CLEAR] Margin Compression:      GM slope +0.09, OM slope +0.33
+  >> Key Factors: 0/2 passing | Sell Signals: 1/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

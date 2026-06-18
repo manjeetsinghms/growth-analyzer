@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: SVCO  |  Q1'25  |  9 quarters
+  Generated: 2026-05-20  |  Score: 36/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -15.80 pp/qtr  (NEGATIVE)
+  OM Level:     -139.3%
+  GM Level:     78.6%  (slope: -0.74 pp/qtr)
+  Rev Growth:   +7.2% avg YoY  (R2=0.02, CV=3.79)
+  EPS Growth:   +1195.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.12  [#.........]  (30%)
+  Growth Positivity      0.62  [######....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.86  [########..]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 268pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.74 pp/qtr)
+  ! Op Margin Declining (-15.80 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

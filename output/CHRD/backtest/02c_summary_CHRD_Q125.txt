@@ -1,0 +1,35 @@
+========================================================================
+  TICKER SUMMARY: CHRD  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 65/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +17.89 pp/qtr  (ACCELERATING)
+  OM Level:     27.8%
+  Rev Growth:   +58.5% avg YoY  (R2=0.21, CV=1.06)
+  EPS Growth:   -549.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.52  [#####.....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.81  [########..]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +17.89pp with OM at 27.8% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 1343pp
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

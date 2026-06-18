@@ -1,0 +1,53 @@
+========================================================================
+  TICKER SUMMARY: AA  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 26/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.02 pp/qtr  (POSITIVE)
+  OM Level:     15.6%
+  Rev Growth:   +1.6% avg YoY  (R2=0.08, CV=11.17)
+  EPS Growth:   -54.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.08  [..........]  (30%)
+  Growth Positivity      0.03  [..........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.78  [#######...]  (15%)
+  Cyclicality            0.40  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [FAIL] FCF Conversion >= 80%:     -100%
+  [N/A]  Op Leverage Factor > 1.5x: no EBITDA data
+  [FAIL] ROIC Rebounding:           11.3% (was 21.2%)
+  [FAIL] DSO Trending Down:         34 days
+  [FAIL] WC Turnover Rebounding:    1.7x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest -5.2% YoY
+  [TRIGGERED] Leverage Collapse:       EBITDA lag 3Q
+  [CLEAR] Margin Compression
+  >> Key Factors: 0/3 passing | Sell Signals: 2/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

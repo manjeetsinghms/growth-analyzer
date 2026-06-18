@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: DIOD  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 41/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.60 pp/qtr  (NEGATIVE)
+  OM Level:     0.4%
+  GM Level:     31.5%  (slope: -0.16 pp/qtr)
+  Rev Growth:   +3.4% avg YoY  (R2=0.53, CV=8.27)
+  EPS Growth:   +10.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.72  [#######...]  (30%)
+  Growth Positivity      0.23  [##........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.58  [#####.....]  (15%)
+  Cyclicality            0.58  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.16 pp/qtr)
+  ! Op Margin Declining (-0.60 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: STAA  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 42/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -4.52 pp/qtr  (NEGATIVE)
+  OM Level:     -67.6%
+  GM Level:     74.0%  (slope: -0.63 pp/qtr)
+  Rev Growth:   +17.8% avg YoY  (R2=0.03, CV=4.73)
+  EPS Growth:   +41.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.18  [#.........]  (30%)
+  Growth Positivity      0.80  [#######...]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.66  [######....]  (15%)
+  Cyclicality            0.37  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 156pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.63 pp/qtr)
+  ! Op Margin Declining (-4.52 pp/qtr)
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

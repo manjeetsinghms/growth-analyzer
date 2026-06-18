@@ -1,0 +1,153 @@
+================================================================================
+  REGIME ROBUSTNESS ANALYSIS
+  Date: 2026-05-20
+  Observations: 441 across 94 tickers
+  Quarters: ["Q1'25", "Q2'25", "Q3'25", "Q4'24", "Q4'25"]
+================================================================================
+
+================================================================================
+TEST 1: CONTRARIAN vs MOMENTUM — WITHIN EACH QUARTER
+================================================================================
+
+If the contrarian signal is structural, it should hold WITHIN each quarter,
+not just across quarters. Within-quarter analysis controls for market regime.
+
+  Q1'25: Contrarian n=18, adj=+5.2% | Momentum n=16, adj=+11.5% | Spread=-6.2% | t=-0.41, p=0.687
+  Q2'25: Contrarian n=21, adj=+4.8% | Momentum n=14, adj=-11.8% | Spread=+16.6% | t=1.37, p=0.183
+  Q3'25: Contrarian n=18, adj=+15.1% | Momentum n=13, adj=-14.8% | Spread=+29.8% | t=3.70, p=0.001
+  Q4'24: Contrarian n=14, adj=-4.2% | Momentum n=16, adj=-10.0% | Spread=+5.9% | t=0.95, p=0.351
+  Q4'25: Contrarian n=19, adj=+19.9% | Momentum n=14, adj=-13.0% | Spread=+32.9% | t=1.80, p=0.082
+
+  OVERALL (market-adjusted): Contrarian adj_3m=+8.3% (n=90) | Momentum adj_3m=-7.4% (n=73) | t=2.63, p=0.009
+  Contrarian win rate: 53%
+  Momentum win rate: 32%
+
+================================================================================
+TEST 2: EXCLUDE EXTREME QUARTERS (Q4'24 + Q4'25)
+================================================================================
+
+Q4'24 was a tariff crash, Q4'25 was AI euphoria. Excluding both tests
+whether findings hold in 'normal' quarters (Q1'25, Q2'25, Q3'25).
+
+  Observations (excl Q4'24,Q4'25): 234
+  Contrarian: n=57, adj_3m=+7.2%, median=+5.9%, win_rate=54%
+  Momentum:   n=43, adj_3m=-4.9%, median=-12.1%, win_rate=35%
+  Spread: +12.1% | t=1.62, p=0.108
+
+  Revenue growth vs adj_3m (excl extremes): r=-0.140, p=0.032
+  OM slope vs adj_3m (excl extremes): r=-0.126, p=0.054
+
+================================================================================
+TEST 3: SECTOR DECOMPOSITION
+================================================================================
+
+The AI boom disproportionately benefited semiconductors. Testing whether
+contrarian signal exists outside of semis.
+
+  SEMI (n=184):
+    Contrarian: n=77, adj_3m=+11.8%
+    Momentum:   n=20, adj_3m=+2.2%
+    Spread: +9.6% | p=0.344
+    Rev growth vs adj_3m: r=-0.118, p=0.112
+  NON-SEMI (n=211):
+    Contrarian: n=13, adj_3m=-12.3%
+    Momentum:   n=53, adj_3m=-11.1%
+    Spread: -1.2% | p=0.903
+    Rev growth vs adj_3m: r=-0.056, p=0.417
+
+  Semi avg adj_3m: +7.5% (n=184)
+  Non-semi avg adj_3m: -7.2% (n=211)
+
+================================================================================
+TEST 4: BETA ADJUSTMENT
+================================================================================
+
+Beaten-down stocks tend to have higher beta, so they mechanically
+outperform in bull markets. Testing with beta-adjusted returns.
+
+  Fetching betas for unique tickers (this takes a moment)...
+  Betas fetched for 0/94 tickers
+
+================================================================================
+TEST 5: PER-QUARTER SIGNAL CONSISTENCY
+================================================================================
+
+For each quarter, compute the Spearman correlation of rev_growth and
+om_slope vs adj_3m. A structural signal should be consistently negative.
+
+  Rev Growth vs adj_3m by quarter:
+    Q1'25: r=-0.045, p=0.687 (contrarian) n=81
+    Q2'25: r=-0.115, p=0.303 (contrarian) n=82
+    Q3'25: r=-0.275, p=0.014 (contrarian) n=79
+    Q4'24: r=-0.165, p=0.147 (contrarian) n=79
+    Q4'25: r=-0.339, p=0.001 (contrarian) n=87
+    Negative in 5/5 quarters (consistent)
+
+  OM Slope vs adj_3m by quarter:
+    Q1'25: r=+0.058, p=0.607 (momentum) n=81
+    Q2'25: r=-0.097, p=0.386 (contrarian) n=82
+    Q3'25: r=-0.302, p=0.006 (contrarian) n=80
+    Q4'24: r=+0.088, p=0.441 (momentum) n=79
+    Q4'25: r=-0.181, p=0.096 (contrarian) n=86
+    Negative in 3/5 quarters (consistent)
+
+
+================================================================================
+TEST 6: MARKET REGIME CLASSIFICATION
+================================================================================
+
+Classify quarters as BULL (mean >15%), BEAR (mean <0%), or NEUTRAL.
+
+  Q1'25: mean=+31.4%, regime=BULL
+  Q2'25: mean=+26.6%, regime=BULL
+  Q3'25: mean=+17.0%, regime=BULL
+  Q4'24: mean=-16.2%, regime=BEAR
+  Q4'25: mean=+42.2%, regime=BULL
+
+  BULL quarters (Q1'25, Q2'25, Q3'25, Q4'25):
+    n=319, rev_growth vs adj_3m: r=-0.190, p=0.001
+    Contrarian: n=76, adj_3m=+10.8%
+    Momentum:   n=57, adj_3m=-6.5%
+
+  BEAR quarters (Q4'24):
+    n=76, rev_growth vs adj_3m: r=-0.173, p=0.134
+    Contrarian: n=14, adj_3m=-4.9%
+    Momentum:   n=16, adj_3m=-10.8%
+
+  NEUTRAL: n=0 (insufficient)
+
+================================================================================
+TEST 7: LEVERAGE COLLAPSE — REGIME ROBUSTNESS
+================================================================================
+
+Test whether leverage collapse signal is consistent across quarters.
+
+  Q1'25: Clean adj=+7.3% (n=46) | Collapse adj=-8.0% (n=42) | Gap=+15.2% | p=0.039
+  Q2'25: Clean adj=+4.3% (n=43) | Collapse adj=-4.0% (n=46) | Gap=+8.3% | p=0.262
+  Q3'25: Clean adj=+5.8% (n=47) | Collapse adj=-7.0% (n=39) | Gap=+12.9% | p=0.050
+  Q4'24: Clean adj=-2.7% (n=39) | Collapse adj=+2.3% (n=47) | Gap=-5.0% | p=0.394
+  Q4'25: Clean adj=-4.1% (n=60) | Collapse adj=+7.6% (n=32) | Gap=-11.7% | p=0.342
+
+================================================================================
+TEST 8: SCORE DELTA — REGIME ROBUSTNESS
+================================================================================
+
+Test if score increases predict outperformance within each quarter.
+
+  Q2'25: Big rise (>+10) n=6, adj_3m=+49.1% | Others n=82, adj_3m=-3.4%
+  Q3'25: Big rise (>+10) n=8, adj_3m=+11.7% | Others n=78, adj_3m=-1.2%
+  Q4'24: Big rise (>+10) n=21, adj_3m=-9.5% | Others n=65, adj_3m=+3.1%
+  Q4'25: Big rise (>+10) n=17, adj_3m=+1.6% | Others n=70, adj_3m=-0.3%
+
+================================================================================
+SUMMARY & CONCLUSIONS
+================================================================================
+
+The tests above answer: 'Are our findings regime-specific or structural?'
+
+Interpretation guide:
+  - If contrarian signal holds WITHIN each quarter (Test 1): STRUCTURAL
+  - If it only holds across quarters: REGIME ARTIFACT (buy crash, sell boom)
+  - If beta adjustment eliminates the spread: BETA ARTIFACT (not alpha)
+  - If it only works in semis: SECTOR-SPECIFIC (AI boom artifact)
+  - If leverage collapse is consistent per-quarter: STRUCTURAL signal

@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: VIAV  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 30/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.68 pp/qtr  (NEGATIVE)
+  OM Level:     3.1%
+  GM Level:     57.0%  (slope: -0.18 pp/qtr)
+  Rev Growth:   +0.9% avg YoY  (R2=0.40, CV=nan)
+  EPS Growth:   -4.9% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.24  [##........]  (30%)
+  Growth Positivity      0.01  [..........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.29  [##........]  (15%)
+  Cyclicality            0.49  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.18 pp/qtr)
+  ! Op Margin Declining (-0.68 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

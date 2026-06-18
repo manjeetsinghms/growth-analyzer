@@ -1,0 +1,51 @@
+========================================================================
+  TICKER SUMMARY: FCX  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 47/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.60 pp/qtr  (NEGATIVE)
+  OM Level:     34.3%
+  Rev Growth:   +2.4% avg YoY  (R2=0.15, CV=5.10)
+  EPS Growth:   -5.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.36  [###.......]  (30%)
+  Growth Positivity      0.04  [..........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.89  [########..]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Op Margin Declining (-0.60 pp/qtr)
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [N/A]  Op Leverage Factor > 1.5x: no EBITDA data
+  [PASS] ROIC Rebounding:           23.1% (was 22.5%)
+  [PASS] DSO Trending Down:         10 days
+  [PASS] WC Turnover Rebounding:    0.8x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest +8.8% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [TRIGGERED] Margin Compression
+  >> Key Factors: 2/2 passing | Sell Signals: 1/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

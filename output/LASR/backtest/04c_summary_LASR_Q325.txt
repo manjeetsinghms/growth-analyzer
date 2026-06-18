@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: LASR  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 32/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.77 pp/qtr  (NEGATIVE)
+  OM Level:     -10.9%
+  GM Level:     31.1%  (slope: -0.35 pp/qtr)
+  Rev Growth:   -3.3% avg YoY  (R2=0.30, CV=4.18)
+  EPS Growth:   +18.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.28  [##........]  (30%)
+  Growth Positivity      0.30  [##........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.69  [######....]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.35 pp/qtr)
+  ! Op Margin Declining (-0.77 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

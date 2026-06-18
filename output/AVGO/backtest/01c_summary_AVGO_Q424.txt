@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: AVGO  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 46/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.88 pp/qtr  (ACCELERATING)
+  OM Level:     32.9%
+  GM Level:     64.1%  (slope: +0.52 pp/qtr)
+  Rev Growth:   +22.0% avg YoY  (R2=0.35, CV=0.66)
+  EPS Growth:   +3.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.65  [######....]  (30%)
+  Growth Positivity      0.42  [####......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.62  [######....]  (15%)
+  Cyclicality            0.42  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

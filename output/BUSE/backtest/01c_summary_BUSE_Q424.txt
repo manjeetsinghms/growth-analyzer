@@ -1,0 +1,34 @@
+========================================================================
+  TICKER SUMMARY: BUSE  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 40/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.41 pp/qtr  (POSITIVE)
+  OM Level:     32.0%
+  EPS Growth:   +8.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.40  [####......]  (30%)
+  Growth Positivity      0.13  [#.........]  (20%)
+  Deceleration           0.25  [##........]  (20%)
+  Peak Zscore            0.89  [########..]  (15%)
+  Cyclicality            0.43  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

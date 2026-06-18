@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: DELL  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 38/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.16 pp/qtr  (POSITIVE)
+  OM Level:     7.8%
+  GM Level:     20.7%  (slope: -0.06 pp/qtr)
+  Rev Growth:   +2.3% avg YoY  (R2=0.05, CV=5.26)
+  EPS Growth:   +29.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.06  [..........]  (30%)
+  Growth Positivity      0.54  [#####.....]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.68  [######....]  (15%)
+  Cyclicality            0.37  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

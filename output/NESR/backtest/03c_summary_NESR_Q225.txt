@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: NESR  |  Q2'25  |  19 quarters
+  Generated: 2026-05-20  |  Score: 43/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.13 pp/qtr  (NEGATIVE)
+  OM Level:     8.3%
+  GM Level:     13.4%  (slope: -0.54 pp/qtr)
+  Rev Growth:   +20.7% avg YoY  (R2=0.06, CV=0.81)
+  EPS Growth:   +88.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.50  [#####.....]  (30%)
+  Growth Positivity      0.85  [########..]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.73  [#######...]  (15%)
+  Cyclicality            0.26  [##........]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.54 pp/qtr)
+  ! Op Margin Declining (-0.13 pp/qtr)
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

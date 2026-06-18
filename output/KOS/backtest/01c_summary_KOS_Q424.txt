@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: KOS  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 51/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +5.55 pp/qtr  (ACCELERATING)
+  OM Level:     -8.5%
+  Rev Growth:   +43.6% avg YoY  (R2=0.21, CV=2.12)
+  EPS Growth:   -43.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.29  [##........]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.99  [#########.]  (15%)
+  Cyclicality            0.42  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +5.55pp with OM at -8.5% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 266pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

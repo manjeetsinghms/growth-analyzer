@@ -1,0 +1,52 @@
+========================================================================
+  TICKER SUMMARY: MRVL  |  Q1'26  |  20 quarters
+  Generated: 2026-05-28  |  Score: 43/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.88 pp/qtr  (ACCELERATING)
+  OM Level:     18.2%
+  GM Level:     51.7%  (slope: +0.02 pp/qtr)
+  Rev Growth:   +19.8% avg YoY  (R2=0.01, CV=1.43)
+  EPS Growth:   -141.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.42  [####......]  (30%)
+  Growth Positivity      0.33  [###.......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.53  [#####.....]  (15%)
+  Cyclicality            0.42  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [PASS] GM Improving 1-2%/yr:      +9.7pp/yr
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [N/A]  Op Leverage Factor > 1.5x: no EBITDA data
+  [PASS] ROIC Rebounding:           6.5% (was -3.4%)
+  [FAIL] DSO Trending Down:         90 days
+  [FAIL] WC Turnover Rebounding:    0.7x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest +22.1% YoY
+  [N/A]     Leverage Collapse
+  [CLEAR] Margin Compression:      GM slope +0.02, OM slope +0.88
+  >> Key Factors: 2/3 passing | Sell Signals: 1/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

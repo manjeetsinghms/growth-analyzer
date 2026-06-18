@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: CVI  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 24/100 [F] Cyclical Peak Risk
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.50 pp/qtr  (NEGATIVE)
+  OM Level:     -7.3%
+  Rev Growth:   +1.1% avg YoY  (R2=0.18, CV=25.76)
+  EPS Growth:   -343.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.15  [#.........]  (30%)
+  Growth Positivity      0.02  [..........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.66  [######....]  (15%)
+  Cyclicality            0.44  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! Op Margin Declining (-0.50 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

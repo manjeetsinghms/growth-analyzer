@@ -1,0 +1,32 @@
+========================================================================
+  TICKER SUMMARY: PDFS  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 62/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.19 pp/qtr  (POSITIVE)
+  OM Level:     2.2%
+  GM Level:     71.2%  (slope: +0.62 pp/qtr)
+  Rev Growth:   +19.9% avg YoY  (R2=0.36, CV=0.65)
+  EPS Growth:   -82.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.61  [######....]  (30%)
+  Growth Positivity      0.33  [###.......]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.65  [######....]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

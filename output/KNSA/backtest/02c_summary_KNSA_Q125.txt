@@ -1,0 +1,33 @@
+========================================================================
+  TICKER SUMMARY: KNSA  |  Q1'25  |  17 quarters
+  Generated: 2026-05-20  |  Score: 24/100 [F] Cyclical Peak Risk
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Level:     9.6%
+  EPS Growth:   -100.9% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.03  [..........]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           0.25  [##........]  (20%)
+  Peak Zscore            0.73  [#######...]  (15%)
+  Cyclicality            0.50  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

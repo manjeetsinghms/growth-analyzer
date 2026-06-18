@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: PWR  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 46/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.02 pp/qtr  (FLAT)
+  OM Level:     5.5%
+  GM Level:     14.9%  (slope: -0.06 pp/qtr)
+  Rev Growth:   +22.8% avg YoY  (R2=0.17, CV=0.50)
+  EPS Growth:   +19.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.62  [######....]  (30%)
+  Growth Positivity      0.70  [#######...]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.58  [#####.....]  (15%)
+  Cyclicality            0.33  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

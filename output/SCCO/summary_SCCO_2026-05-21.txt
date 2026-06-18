@@ -1,0 +1,57 @@
+========================================================================
+  TICKER SUMMARY: SCCO  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 32/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.17 pp/qtr  (POSITIVE)
+  OM Level:     58.3%
+  Rev Growth:   +8.3% avg YoY  (R2=0.54, CV=2.36)
+  EPS Growth:   +16.9% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.47  [####......]  (30%)
+  Growth Positivity      0.42  [####......]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.12  [#.........]  (15%)
+  Cyclicality            0.49  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Quality Deceleration (NVDA/CRWD/MSFT pattern)
+  Signal: R4 potential - score cliff + rising OM
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R3   TRIM         OM slope faded to +0.17pp - near peak
+  R4   BUY          Quality decel: OM 58% + slope +0.17pp but score 32
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [FAIL] Op Leverage Factor > 1.5x: 1.43x
+  [PASS] ROIC Rebounding:           46.1% (was 39.8%)
+  [FAIL] DSO Trending Down:         43 days
+  [FAIL] WC Turnover Rebounding:    0.6x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +36.2% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression
+  >> Key Factors: 1/3 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue deceleration stabilize?
+  - Does OM slope stay positive? If yes + score dip = R4 buy.
+
+========================================================================

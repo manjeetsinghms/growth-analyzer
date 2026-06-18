@@ -1,0 +1,30 @@
+========================================================================
+  TICKER SUMMARY: SEI  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 46/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.77 pp/qtr  (ACCELERATING)
+  OM Level:     22.2%
+  Rev Growth:   +37.7% avg YoY  (R2=0.35, CV=1.40)
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.29  [##........]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.75  [#######...]  (20%)
+  Peak Zscore            0.38  [###.......]  (15%)
+  Cyclicality            0.45  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

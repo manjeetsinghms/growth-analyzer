@@ -1,0 +1,56 @@
+========================================================================
+  TICKER SUMMARY: RDDT  |  Q1'26  |  13 quarters
+  Generated: 2026-05-21  |  Score: 63/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +7.74 pp/qtr  (ACCELERATING)
+  OM Level:     27.6%
+  Rev Growth:   +65.2% avg YoY  (R2=0.47, CV=0.14)
+  EPS Growth:   +190.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.53  [#####.....]  (30%)
+  Growth Positivity      1.00  [##########]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.68  [######....]  (15%)
+  Cyclicality            0.45  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +7.74pp with OM at 27.6% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 274pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [PASS] FCF Conversion >= 80%:     124% (trending down)
+  [PASS] Op Leverage Factor > 1.5x: 18.69x
+  [N/A]  ROIC Rebounding:           no equity/debt data
+  [PASS] DSO Trending Down:         72 days
+  [PASS] WC Turnover Rebounding:    0.2x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +69.1% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression
+  >> Key Factors: 3/3 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

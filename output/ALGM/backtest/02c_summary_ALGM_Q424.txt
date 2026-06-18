@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: ALGM  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 29/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.01 pp/qtr  (POSITIVE)
+  OM Level:     -0.0%
+  GM Level:     45.7%  (slope: +0.06 pp/qtr)
+  Rev Growth:   +10.6% avg YoY  (R2=0.73, CV=2.58)
+  EPS Growth:   -39.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.37  [###.......]  (30%)
+  Growth Positivity      0.18  [#.........]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.83  [########..]  (15%)
+  Cyclicality            0.45  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

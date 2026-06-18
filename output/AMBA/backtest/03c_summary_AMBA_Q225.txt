@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: AMBA  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 29/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -2.20 pp/qtr  (NEGATIVE)
+  OM Level:     -30.1%
+  GM Level:     60.0%  (slope: -0.13 pp/qtr)
+  Rev Growth:   +14.0% avg YoY  (R2=0.00, CV=2.83)
+  EPS Growth:   -123.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.15  [#.........]  (30%)
+  Growth Positivity      0.23  [##........]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.84  [########..]  (15%)
+  Cyclicality            0.44  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.13 pp/qtr)
+  ! Op Margin Declining (-2.20 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

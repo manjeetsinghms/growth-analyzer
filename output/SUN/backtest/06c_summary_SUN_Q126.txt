@@ -1,0 +1,32 @@
+========================================================================
+  TICKER SUMMARY: SUN  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 54/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.07 pp/qtr  (POSITIVE)
+  OM Level:     8.1%
+  GM Level:     8.0%  (slope: +0.02 pp/qtr)
+  Rev Growth:   +15.6% avg YoY  (R2=0.01, CV=2.37)
+  EPS Growth:   +427.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.19  [#.........]  (30%)
+  Growth Positivity      0.76  [#######...]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.45  [####......]  (15%)
+  Cyclicality            0.44  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

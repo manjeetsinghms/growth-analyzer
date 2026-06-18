@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: LFST  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 54/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.83 pp/qtr  (ACCELERATING)
+  OM Level:     2.0%
+  Rev Growth:   +25.5% avg YoY  (R2=0.50, CV=0.70)
+  EPS Growth:   +203.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.65  [######....]  (30%)
+  Growth Positivity      0.92  [#########.]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.55  [#####.....]  (15%)
+  Cyclicality            0.49  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.83pp with OM at 2.0% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

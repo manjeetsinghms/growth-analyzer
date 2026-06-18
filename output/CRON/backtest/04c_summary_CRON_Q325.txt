@@ -1,0 +1,42 @@
+========================================================================
+  TICKER SUMMARY: CRON  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 43/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +27.63 pp/qtr  (ACCELERATING)
+  OM Level:     -1.4%
+  GM Level:     50.4%  (slope: +4.77 pp/qtr)
+  Rev Growth:   +22.3% avg YoY  (R2=0.00, CV=1.25)
+  EPS Growth:   -18.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.64  [######....]  (30%)
+  Growth Positivity      0.37  [###.......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.53  [#####.....]  (15%)
+  Cyclicality            0.38  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +27.63pp with OM at -1.4% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 2563pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

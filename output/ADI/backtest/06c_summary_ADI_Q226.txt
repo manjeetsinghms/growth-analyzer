@@ -1,0 +1,32 @@
+========================================================================
+  TICKER SUMMARY: ADI  |  Q2'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 39/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.31 pp/qtr  (POSITIVE)
+  OM Level:     38.1%
+  GM Level:     67.3%  (slope: +0.09 pp/qtr)
+  Rev Growth:   +10.9% avg YoY  (R2=0.00, CV=2.68)
+  EPS Growth:   -135.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.11  [#.........]  (30%)
+  Growth Positivity      0.18  [#.........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.37  [###.......]  (15%)
+  Cyclicality            0.47  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

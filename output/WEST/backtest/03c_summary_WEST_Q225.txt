@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: WEST  |  Q2'25  |  16 quarters
+  Generated: 2026-05-20  |  Score: 42/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.61 pp/qtr  (NEGATIVE)
+  OM Level:     -5.3%
+  GM Level:     14.7%  (slope: -0.28 pp/qtr)
+  Rev Growth:   +8.3% avg YoY  (R2=0.02, CV=1.86)
+  EPS Growth:   +62.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.27  [##........]  (30%)
+  Growth Positivity      0.64  [######....]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.56  [#####.....]  (15%)
+  Cyclicality            0.39  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! Gross Margin Declining (-0.28 pp/qtr)
+  ! Op Margin Declining (-0.61 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

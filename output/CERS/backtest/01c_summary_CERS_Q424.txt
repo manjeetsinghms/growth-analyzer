@@ -1,0 +1,33 @@
+========================================================================
+  TICKER SUMMARY: CERS  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 29/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Level:     -88.3%
+  EPS Growth:   -22.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.38  [###.......]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           0.25  [##........]  (20%)
+  Peak Zscore            0.49  [####......]  (15%)
+  Cyclicality            0.35  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

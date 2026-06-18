@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: CWAN  |  Q2'25  |  19 quarters
+  Generated: 2026-05-20  |  Score: 36/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -1.07 pp/qtr  (NEGATIVE)
+  OM Level:     -8.0%
+  GM Level:     65.1%  (slope: -0.19 pp/qtr)
+  Rev Growth:   +25.5% avg YoY  (R2=0.16, CV=0.51)
+  EPS Growth:   -914.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.52  [#####.....]  (30%)
+  Growth Positivity      0.43  [####......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.45  [####......]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.19 pp/qtr)
+  ! Op Margin Declining (-1.07 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

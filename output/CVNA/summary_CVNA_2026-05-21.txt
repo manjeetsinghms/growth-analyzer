@@ -1,0 +1,51 @@
+========================================================================
+  TICKER SUMMARY: CVNA  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 49/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.06 pp/qtr  (ACCELERATING)
+  OM Level:     9.0%
+  GM Level:     19.8%  (slope: +0.59 pp/qtr)
+  Rev Growth:   +16.4% avg YoY  (R2=0.70, CV=1.88)
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.39  [###.......]  (30%)
+  Growth Positivity      0.27  [##........]  (20%)
+  Deceleration           0.75  [#######...]  (20%)
+  Peak Zscore            0.55  [#####.....]  (15%)
+  Cyclicality            0.55  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.06pp with OM at 9.0% - expansion runway
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [FAIL] GM Improving 1-2%/yr:      -1.4pp/yr
+  [PASS] FCF Conversion >= 80%:     112%
+  [N/A]  Op Leverage Factor > 1.5x: no EBITDA data
+  [FAIL] ROIC Rebounding:           26.2% (was 41.4%)
+  [PASS] DSO Trending Down:         5 days
+  [FAIL] WC Turnover Rebounding:    1.2x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +52.0% YoY
+  [N/A]     Leverage Collapse
+  [CLEAR] Margin Compression:      GM slope +0.59, OM slope +1.06
+  >> Key Factors: 2/4 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

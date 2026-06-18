@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: PWR  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 59/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.06 pp/qtr  (POSITIVE)
+  OM Level:     6.2%
+  GM Level:     15.5%  (slope: +0.02 pp/qtr)
+  Rev Growth:   +22.3% avg YoY  (R2=0.28, CV=0.48)
+  EPS Growth:   +22.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.75  [#######...]  (30%)
+  Growth Positivity      0.74  [#######...]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.44  [####......]  (15%)
+  Cyclicality            0.35  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

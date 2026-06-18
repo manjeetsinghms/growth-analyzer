@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: ALGM  |  Q3'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 27/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.31 pp/qtr  (POSITIVE)
+  OM Level:     2.2%
+  GM Level:     45.7%  (slope: +0.36 pp/qtr)
+  Rev Growth:   +13.1% avg YoY  (R2=0.54, CV=1.92)
+  EPS Growth:   -47.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.30  [###.......]  (30%)
+  Growth Positivity      0.22  [##........]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.81  [########..]  (15%)
+  Cyclicality            0.45  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

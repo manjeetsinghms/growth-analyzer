@@ -1,0 +1,48 @@
+========================================================================
+  TICKER SUMMARY: MSFT  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 68/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.32 pp/qtr  (POSITIVE)
+  OM Level:     46.3%
+  GM Level:     67.6%  (slope: -0.02 pp/qtr)
+  Rev Growth:   +13.5% avg YoY  (R2=0.50, CV=0.35)
+  EPS Growth:   +16.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.86  [########..]  (30%)
+  Growth Positivity      0.49  [####......]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.42  [####......]  (15%)
+  Cyclicality            0.38  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Quality Deceleration (NVDA/CRWD/MSFT pattern)
+  Signal: Quality compounder - HOLD
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [FAIL] GM Improving 1-2%/yr:      -0.8pp/yr
+  [PASS] FCF Conversion >= 80%:     136% (trending up)
+  [FAIL] Op Leverage Factor > 1.5x: 1.45x
+  [FAIL] ROIC Rebounding:           27.9% (was 28.7%)
+  [FAIL] DSO Trending Down:         66 days
+  [FAIL] WC Turnover Rebounding:    2.1x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [TRIGGERED] Rev Decel 2Q+ or <25%:  Latest +18.3% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [CLEAR] Margin Compression:      GM slope -0.02, OM slope +0.32
+  >> Key Factors: 1/5 passing | Sell Signals: 1/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue deceleration stabilize?
+  - Does OM slope stay positive? If yes + score dip = R4 buy.
+
+========================================================================

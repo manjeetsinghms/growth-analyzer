@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: MRVL  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 46/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.12 pp/qtr  (NEGATIVE)
+  OM Level:     12.9%
+  GM Level:     50.5%  (slope: -0.51 pp/qtr)
+  Rev Growth:   +20.9% avg YoY  (R2=0.42, CV=1.42)
+  EPS Growth:   -90.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.35  [###.......]  (30%)
+  Growth Positivity      0.35  [###.......]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.39  [###.......]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.51 pp/qtr)
+  ! Op Margin Declining (-0.12 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

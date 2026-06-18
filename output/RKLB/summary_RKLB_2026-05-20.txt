@@ -1,0 +1,57 @@
+========================================================================
+  TICKER SUMMARY: RKLB  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 35/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +15.00 pp/qtr  (ACCELERATING)
+  OM Level:     -27.9%
+  GM Level:     38.2%  (slope: +4.54 pp/qtr)
+  Rev Growth:   +135.9% avg YoY  (R2=0.22, CV=1.99)
+  EPS Growth:   -2.9% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.55  [#####.....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.57  [#####.....]  (15%)
+  Cyclicality            0.41  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R12  EXCLUDE      Commodity proxy: OM range 961pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [PASS] GM Improving 1-2%/yr:      +9.1pp/yr
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [FAIL] Op Leverage Factor > 1.5x: 0.28x
+  [N/A]  ROIC Rebounding:           no equity/debt data
+  [N/A]  DSO Trending Down:         no AR data
+  [N/A]  WC Turnover Rebounding:    no CA/CL data
+
+  SELL SIGNALS
+  ----------------------------------------
+  [CLEAR] Rev Decel 2Q+ or <25%:  Latest +63.5% YoY
+  [CLEAR] Leverage Collapse:       EBITDA lag 1Q
+  [CLEAR] Margin Compression:      GM slope +4.54, OM slope +15.00
+  >> Key Factors: 1/2 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

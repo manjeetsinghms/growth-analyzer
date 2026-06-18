@@ -1,0 +1,40 @@
+Trend Break Detection
+This is a Chow test — it splits the rolling average series at every possible point and asks: "do two separate regression lines fit significantly better than one?" The F-statistic measures how much explanatory power you gain from allowing the slope to change at that point.
+
+How to think about it: A significant break (F > 3.0) means the company's fundamental trajectory changed structurally, not just noise. For AFRM:
+
+Revenue break at 2024-03-31 (slope +4.3%/qtr → +8.2%/qtr): Revenue was already growing, but the rate of growth nearly doubled. This is the BNPL market share acceleration / Amazon partnership kicking in.
+EPS break at 2024-06-30 (slope +0.4%/qtr → +43.0%/qtr): EPS was flat for years, then inflected violently upward. This is the margin expansion story — operating leverage finally converting revenue into earnings.
+What to watch for:
+
+A break where the post-break slope is lower than pre-break = growth regime is ending, even if absolute levels are still high. That's the "quality deceleration" archetype.
+No break detected = the company has been on a consistent trajectory. That's either good (steady compounder) or bad (steady decline) depending on the slope direction.
+The break date itself is useful for attribution — you can ask "what happened in Q2 2024?" and map it to a business event.
+Limitation: The test finds the most statistically significant single break. It won't detect gradual S-curve deceleration — that's what rolling R² catches instead.
+
+Rolling R²
+This is the R² of a linear fit computed over a trailing 8Q window, recalculated at each quarter. It answers: "how well does a straight line describe the last 2 years of this metric?"
+
+How to think about it: It measures predictability, not direction.
+
+High R² (>0.8) like AFRM Revenue at 0.861: The last 8 quarters sit almost perfectly on a line. You can extrapolate with confidence. Analyst consensus estimates are likely to be accurate. Surprises will be small.
+Medium R² (0.4-0.8) like AFRM EPS at 0.672: There's a clear trend but with noise. The trajectory is visible but any single quarter can deviate materially. This is typical for EPS during margin inflection — the direction is right but the magnitude per quarter is unpredictable.
+Low R² (<0.4): No linear trend in the trailing window. Either the company is range-bound, volatile, or mid-transition. The rolling average becomes a less useful predictor.
+The average vs latest distinction matters. AFRM's EPS has avg R²=0.534 but latest R²=0.672 — the trajectory is becoming more predictable as EPS stabilizes above zero. If latest R² is dropping while average is high, the trend may be breaking down.
+
+For portfolio construction: High rolling R² stocks are suitable for systematic strategies that extrapolate trends. Low R² stocks require event-driven or discretionary judgment. A quant screen might require rolling R² > 0.6 for revenue before including a name in a momentum factor.
+
+Forecast Error Decay
+This measures how accurate the N-quarter rolling average is as a naive predictor of the next quarter's actual value, expressed as mean absolute error (MAE) as a percentage of the actual.
+
+How to think about it: It answers two questions:
+
+1. How forecastable is this company? AFRM Revenue has 4Q MAE of 15.7% — meaning if you used the trailing 4Q average as your estimate, you'd be off by ~16% on average. That's reasonable for a 30%+ grower. EPS has 4Q MAE of 189% — the rolling average is nearly useless as a predictor for EPS. This tells you that any EPS model needs more than just trend extrapolation (it needs margin assumptions, seasonal adjustment, etc.).
+
+2. Which window is optimal? Both AFRM metrics show 4Q beats 8Q. This means recent data is more informative than older data — the company is in a changing regime where distant quarters are misleading. For a steady-state company (Coca-Cola, Microsoft), 8Q often wins because it smooths out noise. When 4Q wins decisively, it's confirming the trend break finding — something changed, and older data is dragging the average in the wrong direction.
+
+The practical application: If you're building an earnings model, this tells you how much to weight recent vs historical data. 4Q optimal = weight recent quarters heavily. 8Q optimal = use the full history. For AFRM, the revenue MAE of 15.7% also sets a floor on how precise your estimate can be — don't pretend you have more precision than the data supports.
+
+Cross-reading all three together for AFRM:
+
+The trend break says the regime changed in mid-2024. Rolling R² says revenue is now highly predictable (0.86) but EPS less so (0.67). Forecast error decay confirms this — revenue is forecastable at ~16% error, EPS is not. So for AFRM, anchor your model on revenue (which you can forecast), apply a margin assumption for the OM expansion trajectory, and accept that EPS will be volatile quarter-to-quarter even if the direction is right.

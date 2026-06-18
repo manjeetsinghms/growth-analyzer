@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: MXL  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 50/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -2.17 pp/qtr  (NEGATIVE)
+  OM Level:     -44.7%
+  GM Level:     55.6%  (slope: +0.36 pp/qtr)
+  Rev Growth:   +18.9% avg YoY  (R2=0.67, CV=4.70)
+  EPS Growth:   +235.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.41  [####......]  (30%)
+  Growth Positivity      0.82  [########..]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.62  [######....]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R1   AVOID        Value Trap: Growth + negative OM slope + deep losses
+  R12  EXCLUDE      Commodity proxy: OM range 101pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Op Margin Declining (-2.17 pp/qtr)
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

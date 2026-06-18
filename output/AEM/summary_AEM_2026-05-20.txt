@@ -1,0 +1,48 @@
+========================================================================
+  TICKER SUMMARY: AEM  |  Q2'14  |  20 quarters
+  Generated: 2026-05-20  |  Score: 23/100 [F] Cyclical Peak Risk
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  EPS Growth:   -168.9% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.01  [..........]  (30%)
+  Growth Positivity      0.00  [..........]  (20%)
+  Deceleration           0.25  [##........]  (20%)
+  Peak Zscore            0.71  [#######...]  (15%)
+  Cyclicality            0.49  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [N/A]  Op Leverage Factor > 1.5x: no EBITDA data
+  [N/A]  ROIC Rebounding:           no equity/debt data
+  [N/A]  DSO Trending Down:         no AR data
+  [N/A]  WC Turnover Rebounding:    no CA/CL data
+
+  SELL SIGNALS
+  ----------------------------------------
+  [N/A]     Rev Decel 2Q+ or <25%
+  [CLEAR] Leverage Collapse:       EBITDA lag 0Q
+  [N/A]     Margin Compression
+  >> Key Factors: 0/0 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: SNDK  |  Q2'26  |  9 quarters
+  Generated: 2026-05-20  |  Score: 55/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +6.74 pp/qtr  (ACCELERATING)
+  OM Level:     69.1%
+  GM Level:     78.4%  (slope: +5.37 pp/qtr)
+  Rev Growth:   +69.6% avg YoY  (R2=0.70, CV=1.49)
+  EPS Growth:   +26.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.50  [#####.....]  (30%)
+  Growth Positivity      0.94  [#########.]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.23  [##........]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +6.74pp with OM at 69.1% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 180pp
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

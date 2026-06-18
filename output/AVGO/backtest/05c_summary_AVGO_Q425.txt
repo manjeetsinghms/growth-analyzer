@@ -1,0 +1,41 @@
+========================================================================
+  TICKER SUMMARY: AVGO  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 48/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.08 pp/qtr  (POSITIVE)
+  OM Level:     41.7%
+  GM Level:     68.0%  (slope: +0.24 pp/qtr)
+  Rev Growth:   +24.2% avg YoY  (R2=0.14, CV=0.58)
+  EPS Growth:   -28.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.48  [####......]  (30%)
+  Growth Positivity      0.40  [####......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.64  [######....]  (15%)
+  Cyclicality            0.39  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Quality Deceleration (NVDA/CRWD/MSFT pattern)
+  Signal: R4 potential - score cliff + rising OM
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R3   TRIM         OM slope faded to +0.08pp - near peak
+  R4   BUY          Quality decel: OM 42% + slope +0.08pp but score 48
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue deceleration stabilize?
+  - Does OM slope stay positive? If yes + score dip = R4 buy.
+
+========================================================================

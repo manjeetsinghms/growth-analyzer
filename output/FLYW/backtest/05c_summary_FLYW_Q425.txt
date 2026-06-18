@@ -1,0 +1,31 @@
+========================================================================
+  TICKER SUMMARY: FLYW  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 66/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.81 pp/qtr  (ACCELERATING)
+  OM Level:     -0.6%
+  Rev Growth:   +33.5% avg YoY  (R2=0.53, CV=0.35)
+  EPS Growth:   -73.5% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.51  [#####.....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.73  [#######...]  (15%)
+  Cyclicality            0.64  [######....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

@@ -1,0 +1,32 @@
+========================================================================
+  TICKER SUMMARY: MPWR  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 67/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.43 pp/qtr  (POSITIVE)
+  OM Level:     26.3%
+  GM Level:     55.4%  (slope: -0.01 pp/qtr)
+  Rev Growth:   +29.3% avg YoY  (R2=0.36, CV=0.77)
+  EPS Growth:   +107.1% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.56  [#####.....]  (30%)
+  Growth Positivity      0.99  [#########.]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.21  [##........]  (15%)
+  Cyclicality            0.47  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Turnaround Inflection (AAOI pattern)
+  Signal: R5 - revenue inflection + positive OM
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does revenue stay positive YoY?
+  - Does OM slope stay positive? (R5 vs R6)
+
+========================================================================

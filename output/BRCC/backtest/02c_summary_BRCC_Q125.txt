@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: BRCC  |  Q1'25  |  17 quarters
+  Generated: 2026-05-20  |  Score: 35/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.63 pp/qtr  (ACCELERATING)
+  OM Level:     -6.0%
+  GM Level:     36.1%  (slope: +0.04 pp/qtr)
+  Rev Growth:   +18.2% avg YoY  (R2=0.69, CV=0.98)
+  EPS Growth:   -145.6% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.50  [#####.....]  (30%)
+  Growth Positivity      0.30  [###.......]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.89  [########..]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: AMSC  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 50/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +2.04 pp/qtr  (ACCELERATING)
+  OM Level:     4.5%
+  GM Level:     30.7%  (slope: +1.24 pp/qtr)
+  Rev Growth:   +25.9% avg YoY  (R2=0.30, CV=1.43)
+  EPS Growth:   +210.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.33  [###.......]  (30%)
+  Growth Positivity      0.93  [#########.]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.32  [###.......]  (15%)
+  Cyclicality            0.48  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +2.04pp with OM at 4.5% - expansion runway
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

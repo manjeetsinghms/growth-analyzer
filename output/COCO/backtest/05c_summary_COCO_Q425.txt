@@ -1,0 +1,32 @@
+========================================================================
+  TICKER SUMMARY: COCO  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 67/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.64 pp/qtr  (ACCELERATING)
+  OM Level:     8.0%
+  GM Level:     34.9%  (slope: +0.67 pp/qtr)
+  Rev Growth:   +13.1% avg YoY  (R2=0.00, CV=0.81)
+  EPS Growth:   +96.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.44  [####......]  (30%)
+  Growth Positivity      0.72  [#######...]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.88  [########..]  (15%)
+  Cyclicality            0.38  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

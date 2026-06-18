@@ -1,0 +1,38 @@
+========================================================================
+  TICKER SUMMARY: MU  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 34/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -1.28 pp/qtr  (NEGATIVE)
+  OM Level:     22.0%
+  GM Level:     36.8%  (slope: -1.08 pp/qtr)
+  Rev Growth:   +18.9% avg YoY  (R2=0.11, CV=2.61)
+  EPS Growth:   +2.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.13  [#.........]  (30%)
+  Growth Positivity      0.36  [###.......]  (20%)
+  Deceleration           0.50  [#####.....]  (20%)
+  Peak Zscore            0.74  [#######...]  (15%)
+  Cyclicality            0.35  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-1.08 pp/qtr)
+  ! Op Margin Declining (-1.28 pp/qtr)
+  ! EPS Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

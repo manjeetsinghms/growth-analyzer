@@ -1,0 +1,39 @@
+========================================================================
+  TICKER SUMMARY: NESR  |  Q4'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 33/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.05 pp/qtr  (POSITIVE)
+  OM Level:     7.7%
+  GM Level:     12.1%  (slope: -0.26 pp/qtr)
+  Rev Growth:   +17.5% avg YoY  (R2=0.10, CV=1.01)
+  EPS Growth:   +78.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.44  [####......]  (30%)
+  Growth Positivity      0.79  [#######...]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.65  [######....]  (15%)
+  Cyclicality            0.28  [##........]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.26 pp/qtr)
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

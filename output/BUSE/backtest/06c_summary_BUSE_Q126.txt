@@ -1,0 +1,31 @@
+========================================================================
+  TICKER SUMMARY: BUSE  |  Q1'26  |  20 quarters
+  Generated: 2026-05-20  |  Score: 61/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +0.47 pp/qtr  (POSITIVE)
+  OM Level:     32.4%
+  Rev Growth:   +55.5% avg YoY  (R2=0.33, CV=0.44)
+  EPS Growth:   -20.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.48  [####......]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.75  [#######...]  (20%)
+  Peak Zscore            0.81  [########..]  (15%)
+  Cyclicality            0.61  [######....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Mixed / Unclassified
+  Signal: Mixed signals - classify manually
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Monitor OM slope direction and acceleration.
+  - Watch for archetype clarification as more data arrives.
+
+========================================================================

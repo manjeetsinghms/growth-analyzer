@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: PDFS  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 61/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.09 pp/qtr  (ACCELERATING)
+  OM Level:     8.5%
+  GM Level:     72.3%  (slope: +0.57 pp/qtr)
+  Rev Growth:   +19.6% avg YoY  (R2=0.26, CV=0.65)
+  EPS Growth:   -83.7% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.62  [######....]  (30%)
+  Growth Positivity      0.33  [###.......]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.60  [######....]  (15%)
+  Cyclicality            0.47  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +1.09pp with OM at 8.5% - expansion runway
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

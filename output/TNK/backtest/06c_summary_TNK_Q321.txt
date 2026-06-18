@@ -1,0 +1,42 @@
+========================================================================
+  TICKER SUMMARY: TNK  |  Q3'21  |  17 quarters
+  Generated: 2026-05-20  |  Score: 40/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -5.10 pp/qtr  (NEGATIVE)
+  OM Level:     -35.8%
+  Rev Growth:   +26.3% avg YoY  (R2=0.90, CV=2.42)
+  EPS Growth:   +180.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.52  [#####.....]  (30%)
+  Growth Positivity      0.94  [#########.]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.69  [######....]  (15%)
+  Cyclicality            0.50  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Crypto / Commodity Proxy (HUT pattern)
+  Signal: EXCLUDE from framework (R12)
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R1   AVOID        Value Trap: Growth + negative OM slope + deep losses
+  R12  EXCLUDE      Commodity proxy: OM range 134pp
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EBITDA Leverage Collapse
+  ! Op Margin Declining (-5.10 pp/qtr)
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Framework does not apply. Use alternative analysis.
+
+========================================================================

@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: ADI  |  Q1'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 27/100 [D] Likely Cyclical
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.29 pp/qtr  (NEGATIVE)
+  OM Level:     20.3%
+  GM Level:     59.0%  (slope: -0.43 pp/qtr)
+  Rev Growth:   +17.8% avg YoY  (R2=0.55, CV=2.09)
+  EPS Growth:   -163.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.28  [##........]  (30%)
+  Growth Positivity      0.30  [##........]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.89  [########..]  (15%)
+  Cyclicality            0.52  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.43 pp/qtr)
+  ! Op Margin Declining (-0.29 pp/qtr)
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

@@ -1,0 +1,37 @@
+========================================================================
+  TICKER SUMMARY: ADI  |  Q3'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 49/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.21 pp/qtr  (NEGATIVE)
+  OM Level:     28.4%
+  GM Level:     62.1%  (slope: -0.34 pp/qtr)
+  Rev Growth:   +17.8% avg YoY  (R2=0.46, CV=2.09)
+  EPS Growth:   -162.0% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.25  [##........]  (30%)
+  Growth Positivity      0.30  [##........]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.87  [########..]  (15%)
+  Cyclicality            0.51  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Gross Margin Declining (-0.34 pp/qtr)
+  ! Op Margin Declining (-0.21 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

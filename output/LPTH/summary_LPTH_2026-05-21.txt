@@ -1,0 +1,51 @@
+========================================================================
+  TICKER SUMMARY: LPTH  |  Q1'26  |  20 quarters
+  Generated: 2026-05-21  |  Score: 52/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +1.89 pp/qtr  (ACCELERATING)
+  OM Level:     -22.2%
+  GM Level:     36.3%  (slope: +3.87 pp/qtr)
+  EPS Growth:   +37.2% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.59  [#####.....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           0.25  [##........]  (20%)
+  Peak Zscore            0.80  [#######...]  (15%)
+  Cyclicality            0.49  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! EPS Decelerating
+
+  KEY FACTORS CHECKLIST
+  ----------------------------------------
+  [N/A]  GM Improving 1-2%/yr:      insufficient data
+  [N/A]  FCF Conversion >= 80%:     no CFO/NI data
+  [FAIL] Op Leverage Factor > 1.5x: 1.48x
+  [PASS] ROIC Rebounding:           -45.6% (was -53.8%)
+  [FAIL] DSO Trending Down:         51 days
+  [FAIL] WC Turnover Rebounding:    0.3x
+
+  SELL SIGNALS
+  ----------------------------------------
+  [N/A]     Rev Decel 2Q+ or <25%
+  [CLEAR] Leverage Collapse:       EBITDA lag 1Q
+  [CLEAR] Margin Compression:      GM slope +3.87, OM slope +1.89
+  >> Key Factors: 1/2 passing | Sell Signals: 0/3 triggered
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

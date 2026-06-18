@@ -1,0 +1,35 @@
+========================================================================
+  TICKER SUMMARY: COHR  |  Q4'24  |  20 quarters
+  Generated: 2026-05-20  |  Score: 51/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.92 pp/qtr  (NEGATIVE)
+  OM Level:     4.8%
+  Rev Growth:   +19.2% avg YoY  (R2=0.00, CV=1.40)
+  EPS Growth:   -55.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.55  [#####.....]  (30%)
+  Growth Positivity      0.32  [###.......]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.62  [######....]  (15%)
+  Cyclicality            0.33  [###.......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Op Margin Declining (-0.92 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

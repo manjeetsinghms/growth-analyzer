@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: OSCR  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 69/100 [B] Probable Genuine Growth
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     +3.70 pp/qtr  (ACCELERATING)
+  OM Level:     -8.0%
+  Rev Growth:   +94.9% avg YoY  (R2=0.59, CV=0.86)
+  EPS Growth:   -110.3% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.64  [######....]  (30%)
+  Growth Positivity      0.50  [#####.....]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.71  [#######...]  (15%)
+  Cyclicality            0.58  [#####.....]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Margin Expansion (CVNA/RELY/PLTR pattern)
+  Signal: R2/R10 - watch OM inflection
+
+  RULES TRIGGERED
+  ----------------------------------------
+  R10  HOLD/ADD     OM slope +3.70pp with OM at -8.0% - expansion runway
+  R12  EXCLUDE      Commodity proxy: OM range 128pp
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope continue to accelerate or has it peaked? (R3 vs R10)
+  - Has OM crossed/stayed positive?
+
+========================================================================

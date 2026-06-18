@@ -1,0 +1,36 @@
+========================================================================
+  TICKER SUMMARY: AMD  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 54/100 [C] Mixed / Sector-Dependent
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.91 pp/qtr  (NEGATIVE)
+  OM Level:     -1.7%
+  GM Level:     39.8%  (slope: +0.08 pp/qtr)
+  Rev Growth:   +24.8% avg YoY  (R2=0.19, CV=1.06)
+  EPS Growth:   -4.8% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.48  [####......]  (30%)
+  Growth Positivity      0.41  [####......]  (20%)
+  Deceleration           1.00  [##########]  (20%)
+  Peak Zscore            0.67  [######....]  (15%)
+  Cyclicality            0.46  [####......]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! Op Margin Declining (-0.91 pp/qtr)
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================

@@ -1,0 +1,40 @@
+========================================================================
+  TICKER SUMMARY: CIEN  |  Q2'25  |  20 quarters
+  Generated: 2026-05-20  |  Score: 21/100 [F] Cyclical Peak Risk
+========================================================================
+
+  KEY METRICS
+  ----------------------------------------
+  OM Slope:     -0.60 pp/qtr  (NEGATIVE)
+  OM Level:     2.9%
+  GM Level:     40.2%  (slope: -0.36 pp/qtr)
+  Rev Growth:   +6.9% avg YoY  (R2=0.03, CV=2.15)
+  EPS Growth:   -9.4% avg YoY
+
+  COMPOSITE SCORE BREAKDOWN
+  ----------------------------------------
+  Consistency            0.36  [###.......]  (30%)
+  Growth Positivity      0.12  [#.........]  (20%)
+  Deceleration           0.00  [..........]  (20%)
+  Peak Zscore            0.63  [######....]  (15%)
+  Cyclicality            0.30  [##........]  (15%)
+
+  ARCHETYPE CLASSIFICATION
+  ----------------------------------------
+  Type:   Value Trap / Cash Burner (FCEL pattern)
+  Signal: CAUTION - negative OM slope
+
+  FLAGS & WARNINGS
+  ----------------------------------------
+  ! OpIncome Leverage Collapse
+  ! Gross Margin Declining (-0.36 pp/qtr)
+  ! Op Margin Declining (-0.60 pp/qtr)
+  ! EPS Decelerating
+  ! Revenue Decelerating
+
+  WATCHPOINTS FOR NEXT EARNINGS
+  ----------------------------------------
+  - Does OM slope finally turn positive?
+  - If not, continue to AVOID regardless of revenue growth.
+
+========================================================================
